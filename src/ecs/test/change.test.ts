@@ -1,12 +1,12 @@
-import type { Change } from "@/shared/ecs/change";
+import type { Change } from "../ecs/change";
 import {
   applyProposedChange,
   changedBiomesId,
   mergeChange,
-} from "@/shared/ecs/change";
-import { SerializeForServer } from "@/shared/ecs/gen/json_serde";
-import { ChangeSerde } from "@/shared/ecs/serde";
-import { generateTestId } from "@/shared/test_helpers";
+} from "../ecs/change";
+import { SerializeForServer } from "../ecs/gen/json_serde";
+import { ChangeSerde } from "../ecs/serde";
+import { generateTestId } from "../test_helpers";
 import assert from "assert";
 
 const TEST_ID = generateTestId();

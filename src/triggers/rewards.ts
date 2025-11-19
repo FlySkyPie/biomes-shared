@@ -1,7 +1,7 @@
-import { itemBagToString, stringToItemBag } from "@/shared/game/items_serde";
-import type { ItemBag } from "@/shared/game/types";
-import type { StoredRewards } from "@/shared/triggers/base_schema";
-import type { CustomSerializedType } from "@/shared/zrpc/custom_types";
+import { itemBagToString, stringToItemBag } from "../game/items_serde";
+import type { ItemBag } from "../game/types";
+import type { StoredRewards } from "../triggers/base_schema";
+import type { CustomSerializedType } from "../zrpc/custom_types";
 
 export class Rewards implements CustomSerializedType<Rewards> {
   constructor(public items?: ItemBag) {}

@@ -1,13 +1,13 @@
 import {
   getNeighborFaceHashes,
   neighborHashesMatch,
-} from "@/shared/game/resources/tensor_boundary_hashes";
-import type { ShardId } from "@/shared/game/shard";
-import { shardEncode, shardNeighborsWithDiagonals } from "@/shared/game/shard";
-import { add } from "@/shared/math/linear";
-import type { Vec3 } from "@/shared/math/types";
-import { Dir } from "@/shared/wasm/types/common";
-import type { TensorBoundaryHashes } from "@/shared/wasm/types/tensors";
+} from "../game/resources/tensor_boundary_hashes";
+import type { ShardId } from "../game/shard";
+import { shardEncode, shardNeighborsWithDiagonals } from "../game/shard";
+import { add } from "../math/linear";
+import type { Vec3 } from "../math/types";
+import { Dir } from "../wasm/types/common";
+import type { TensorBoundaryHashes } from "../wasm/types/tensors";
 import assert from "assert";
 
 function baseBoundaryHashes(): TensorBoundaryHashes[] {

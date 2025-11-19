@@ -1,20 +1,20 @@
-import type { Permute, Reflect } from "@/shared/asset_defs/shapes";
+import type { Permute, Reflect } from "../asset_defs/shapes";
 import {
   getIsomorphism,
   getPermuteReflect,
   getShapeName,
-} from "@/shared/asset_defs/shapes";
-import type { TerrainID } from "@/shared/asset_defs/terrain";
-import { BikkieIds } from "@/shared/bikkie/ids";
-import { attribs } from "@/shared/bikkie/schema/attributes";
-import { using } from "@/shared/deletable";
-import type { ReadonlyBox } from "@/shared/ecs/gen/components";
-import { Box } from "@/shared/ecs/gen/components";
+} from "../asset_defs/shapes";
+import type { TerrainID } from "../asset_defs/terrain";
+import { BikkieIds } from "../bikkie/ids";
+import { attribs } from "../bikkie/schema/attributes";
+import { using } from "../deletable";
+import type { ReadonlyBox } from "../ecs/gen/components";
+import { Box } from "../ecs/gen/components";
 
-import type { Item } from "@/shared/ecs/gen/types";
-import { fromBlockId, fromFloraId, fromGlassId } from "@/shared/game/ids";
-import { anItem } from "@/shared/game/item";
-import type { BiomesId } from "@/shared/ids";
+import type { Item } from "../ecs/gen/types";
+import { fromBlockId, fromFloraId, fromGlassId } from "../game/ids";
+import { anItem } from "../game/item";
+import type { BiomesId } from "../ids";
 import {
   add,
   containsAABB,
@@ -24,15 +24,15 @@ import {
   round,
   sizeAABB,
   sub,
-} from "@/shared/math/linear";
-import { Rotation } from "@/shared/math/rotation";
-import type { ReadonlyAABB, ReadonlyVec3, Vec3 } from "@/shared/math/types";
-import { assertNever } from "@/shared/util/type_helpers";
-import type { DataType } from "@/shared/wasm/tensors";
-import { Tensor, TensorUpdate } from "@/shared/wasm/tensors";
-import type { VoxelooModule } from "@/shared/wasm/types";
-import type { SparseMap } from "@/shared/wasm/types/biomes";
-import type { EmptyGroupEntry } from "@/shared/wasm/types/galois";
+} from "../math/linear";
+import { Rotation } from "../math/rotation";
+import type { ReadonlyAABB, ReadonlyVec3, Vec3 } from "../math/types";
+import { assertNever } from "../util/type_helpers";
+import type { DataType } from "../wasm/tensors";
+import { Tensor, TensorUpdate } from "../wasm/tensors";
+import type { VoxelooModule } from "../wasm/types";
+import type { SparseMap } from "../wasm/types/biomes";
+import type { EmptyGroupEntry } from "../wasm/types/galois";
 import {
   isBlockGroupEntry,
   isEmptyGroupEntry,
@@ -44,7 +44,7 @@ import {
   type GroupEntry,
   type GroupTensor,
   type GroupTensorBuilder,
-} from "@/shared/wasm/types/galois";
+} from "../wasm/types/galois";
 
 export function setGroupEntry(
   builder: GroupTensorBuilder,

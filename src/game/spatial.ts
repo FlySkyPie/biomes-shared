@@ -1,14 +1,14 @@
-import type { Isomorphism } from "@/shared/asset_defs/shapes";
-import type { TerrainID } from "@/shared/asset_defs/terrain";
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import { CollideableSelector } from "@/shared/ecs/gen/selectors";
-import type { Table } from "@/shared/ecs/table";
-import { getAabbForEntity } from "@/shared/game/entity_sizes";
-import type { BiomesId } from "@/shared/ids";
-import type { RayIntersection } from "@/shared/math/linear";
-import { add, intersectRayAabb, scale } from "@/shared/math/linear";
-import type { ReadonlyVec3, Vec3 } from "@/shared/math/types";
-import { Dir } from "@/shared/wasm/types/common";
+import type { Isomorphism } from "../asset_defs/shapes";
+import type { TerrainID } from "../asset_defs/terrain";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
+import { CollideableSelector } from "../ecs/gen/selectors";
+import type { Table } from "../ecs/table";
+import { getAabbForEntity } from "../game/entity_sizes";
+import type { BiomesId } from "../ids";
+import type { RayIntersection } from "../math/linear";
+import { add, intersectRayAabb, scale } from "../math/linear";
+import type { ReadonlyVec3, Vec3 } from "../math/types";
+import { Dir } from "../wasm/types/common";
 import type { Camera } from "three";
 import { Vector3 } from "three";
 

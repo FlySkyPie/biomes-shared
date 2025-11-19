@@ -5,11 +5,11 @@ import {
   scale,
   shiftAABB,
   zeroVector,
-} from "@/shared/math/linear";
-import { absMax, absMin } from "@/shared/math/math";
-import type { AABB, Vec3 } from "@/shared/math/types";
-import type { Body, CollisionIndex, Force } from "@/shared/physics/types";
-import { intersecting, viewVector, yawVector } from "@/shared/physics/utils";
+} from "../math/linear";
+import { absMax, absMin } from "../math/math";
+import type { AABB, Vec3 } from "../math/types";
+import type { Body, CollisionIndex, Force } from "../physics/types";
+import { intersecting, viewVector, yawVector } from "../physics/utils";
 import { clamp } from "lodash";
 
 export function gravityForce(k: number): Force {

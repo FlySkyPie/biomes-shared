@@ -1,10 +1,10 @@
 import type {
   ReadonlyEntity,
   ReadonlyEntityWith,
-} from "@/shared/ecs/gen/entities";
-import { Entity } from "@/shared/ecs/gen/entities";
-import type { MultiQuery, PointQuery } from "@/shared/ecs/selectors/selector";
-import type { BiomesId } from "@/shared/ids";
+} from "../ecs/gen/entities";
+import { Entity } from "../ecs/gen/entities";
+import type { MultiQuery, PointQuery } from "../ecs/selectors/selector";
+import type { BiomesId } from "../ids";
 
 export class ComponentSelectorQuery<C extends keyof Entity = "id"> {
   constructor(protected readonly components: C[]) {}

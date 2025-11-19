@@ -1,4 +1,4 @@
-import type { TileKey } from "@/shared/map/types";
+import type { TileKey } from "../map/types";
 import { brotliCompress, brotliDecompress, constants } from "zlib";
 
 async function compress(data: Uint8Array): Promise<Uint8Array> {

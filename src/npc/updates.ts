@@ -1,5 +1,5 @@
-import type { AsDelta, Npc } from "@/shared/ecs/gen/entities";
-import type { AnyEvent } from "@/shared/ecs/gen/events";
+import type { AsDelta, Npc } from "../ecs/gen/entities";
+import type { AnyEvent } from "../ecs/gen/events";
 
 export class TickUpdates {
   constructor(

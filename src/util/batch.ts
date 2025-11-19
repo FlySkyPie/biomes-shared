@@ -1,5 +1,5 @@
-import type { BiomesId } from "@/shared/ids";
-import { MultiMap } from "@/shared/util/collections";
+import type { BiomesId } from "../ids";
+import { MultiMap } from "../util/collections";
 import { ok } from "assert";
 import { zip } from "lodash";
 

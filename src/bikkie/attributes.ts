@@ -1,6 +1,6 @@
-import type { Id } from "@/shared/bikkie/util";
-import type { AsyncDefault } from "@/shared/zfs/async_default";
-import { withAsyncDefault } from "@/shared/zfs/async_default";
+import type { Id } from "../bikkie/util";
+import type { AsyncDefault } from "../zfs/async_default";
+import { withAsyncDefault } from "../zfs/async_default";
 import { ok } from "assert";
 import { isInteger } from "lodash";
 import type { ZodType, ZodTypeAny, z } from "zod";

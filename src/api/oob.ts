@@ -1,11 +1,11 @@
-import type { Entity } from "@/shared/ecs/gen/entities";
-import { zEntity } from "@/shared/ecs/zod";
-import type { BiomesId } from "@/shared/ids";
-import { zBiomesId } from "@/shared/ids";
-import { log } from "@/shared/logging";
-import { binaryPost } from "@/shared/util/fetch_helpers";
-import { asyncBackoffOnAllErrors } from "@/shared/util/retry_helpers";
-import { zrpcDeserialize } from "@/shared/zrpc/serde";
+import type { Entity } from "../ecs/gen/entities";
+import { zEntity } from "../ecs/zod";
+import type { BiomesId } from "../ids";
+import { zBiomesId } from "../ids";
+import { log } from "../logging";
+import { binaryPost } from "../util/fetch_helpers";
+import { asyncBackoffOnAllErrors } from "../util/retry_helpers";
+import { zrpcDeserialize } from "../zrpc/serde";
 import { z } from "zod";
 
 export const zOobRequest = z.object({

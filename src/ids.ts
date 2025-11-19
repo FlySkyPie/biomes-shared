@@ -1,4 +1,4 @@
-import { biomesIdSymbol } from "@/shared/game/zod_symbols";
+import { biomesIdSymbol } from "../game/zod_symbols";
 import type { ZodType } from "zod";
 import { z, ZodIssueCode } from "zod";
 

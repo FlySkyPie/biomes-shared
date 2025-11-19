@@ -1,5 +1,5 @@
-import type { LogMessage, Sink } from "@/shared/logging";
-import { addSink, log, removeSink } from "@/shared/logging";
+import type { LogMessage, Sink } from "../logging";
+import { addSink, log, removeSink } from "../logging";
 import assert from "assert";
 
 function withLogSink(sink: Sink, fn: () => void) {

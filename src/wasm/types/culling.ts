@@ -1,5 +1,5 @@
-import type { Vec2, Vec3 } from "@/shared/math/types";
-import type { DynamicBuffer } from "@/shared/wasm/buffers";
+import type { Vec2, Vec3 } from "../math/types";
+import type { DynamicBuffer } from "../wasm/buffers";
 
 type AABB = [Vec3, Vec3];
 

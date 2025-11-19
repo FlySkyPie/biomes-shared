@@ -1,6 +1,6 @@
-import type { Vec2f } from "@/shared/ecs/gen/types";
-import { modulo } from "@/shared/math/linear";
-import type { ReadonlyVec2 } from "@/shared/math/types";
+import type { Vec2f } from "../ecs/gen/types";
+import { modulo } from "../math/linear";
+import type { ReadonlyVec2 } from "../math/types";
 
 // Rotation can also mean a discrete direction where something is facing horizontally.
 export enum Rotation {

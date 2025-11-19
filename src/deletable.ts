@@ -1,4 +1,4 @@
-import type { Optional } from "@/shared/util/type_helpers";
+import type { Optional } from "../util/type_helpers";
 
 export interface Deletable {
   delete(): void;

@@ -1,21 +1,21 @@
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import type { ExtentsContext } from "@/shared/game/entity_sizes";
-import { anItem } from "@/shared/game/item";
-import type { BiomesId } from "@/shared/ids";
-import { normalizeAngle } from "@/shared/math/angles";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { ExtentsContext } from "../game/entity_sizes";
+import { anItem } from "../game/item";
+import type { BiomesId } from "../ids";
+import { normalizeAngle } from "../math/angles";
 import {
   ceil,
   discreteRotation,
   discreteRotationWithReflection,
   squareVector,
-} from "@/shared/math/linear";
+} from "../math/linear";
 import type {
   AABB,
   ReadonlyVec2,
   ReadonlyVec3,
   Vec2,
   Vec3,
-} from "@/shared/math/types";
+} from "../math/types";
 import { ok } from "assert";
 
 export function getSizeForPlacable(

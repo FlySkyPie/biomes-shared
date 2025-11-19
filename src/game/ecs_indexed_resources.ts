@@ -2,22 +2,22 @@ import type {
   Entity,
   EntityWith,
   ReadonlyEntityWith,
-} from "@/shared/ecs/gen/entities";
+} from "../ecs/gen/entities";
 import {
   ProtectionByTeamIdSelector,
   RobotsByCreatorIdSelector,
   RobotsByLandmarkNameSelector,
   TerrainShardSelector,
-} from "@/shared/ecs/gen/selectors";
-import type { KeyIndex } from "@/shared/ecs/key_index";
-import type { SpecifiedComponentSelector } from "@/shared/ecs/selectors/helper";
-import type { Table } from "@/shared/ecs/table";
-import type { ShardId } from "@/shared/game/shard";
-import type { BiomesId } from "@/shared/ids";
-import type { BiomesResourcesBuilder } from "@/shared/resources/biomes";
-import type { PathDef } from "@/shared/resources/path_map";
-import type { TypedResources } from "@/shared/resources/types";
-import type { Optional } from "@/shared/util/type_helpers";
+} from "../ecs/gen/selectors";
+import type { KeyIndex } from "../ecs/key_index";
+import type { SpecifiedComponentSelector } from "../ecs/selectors/helper";
+import type { Table } from "../ecs/table";
+import type { ShardId } from "../game/shard";
+import type { BiomesId } from "../ids";
+import type { BiomesResourcesBuilder } from "../resources/biomes";
+import type { PathDef } from "../resources/path_map";
+import type { TypedResources } from "../resources/types";
+import type { Optional } from "../util/type_helpers";
 
 type IndexedResourcePathMap<P, TKey extends string | number> = {
   [K in keyof P]: PathDef<[TKey], any>;

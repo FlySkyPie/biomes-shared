@@ -1,6 +1,6 @@
-import type { MetaState } from "@/shared/triggers/base_schema";
-import { zMetaState } from "@/shared/triggers/base_schema";
-import { prepare } from "@/shared/zrpc/serde";
+import type { MetaState } from "../triggers/base_schema";
+import { zMetaState } from "../triggers/base_schema";
+import { prepare } from "../zrpc/serde";
 import { FLOAT32_OPTIONS, Packr } from "msgpackr";
 import type { ZodTypeAny, z } from "zod";
 

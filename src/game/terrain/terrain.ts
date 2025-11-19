@@ -1,21 +1,21 @@
-import { type DyeID } from "@/shared/asset_defs/blocks";
-import type { ShapeID } from "@/shared/asset_defs/shapes";
-import type { TerrainID } from "@/shared/asset_defs/terrain";
-import type { ReadonlyBox } from "@/shared/ecs/gen/components";
-import { PatchableEntity } from "@/shared/ecs/gen/delta";
-import type { Entity, ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import { TerrainRestorationDiffWriter } from "@/shared/game/restoration";
-import { voxelShard, type ShardId } from "@/shared/game/shard";
-import type { OnDemandBufferedTerrain } from "@/shared/game/terrain/on_demand_buffers";
+import { type DyeID } from "../asset_defs/blocks";
+import type { ShapeID } from "../asset_defs/shapes";
+import type { TerrainID } from "../asset_defs/terrain";
+import type { ReadonlyBox } from "../ecs/gen/components";
+import { PatchableEntity } from "../ecs/gen/delta";
+import type { Entity, ReadonlyEntity } from "../ecs/gen/entities";
+import { TerrainRestorationDiffWriter } from "../game/restoration";
+import { voxelShard, type ShardId } from "../game/shard";
+import type { OnDemandBufferedTerrain } from "../game/terrain/on_demand_buffers";
 import {
   ON_DEMAND_TERRAIN_SPECS,
   makeOnDemandTerrainBuffers,
-} from "@/shared/game/terrain/on_demand_buffers";
-import { INVALID_BIOMES_ID, type BiomesId } from "@/shared/ids";
-import { centerAABB } from "@/shared/math/linear";
-import type { ReadonlyVec3 } from "@/shared/math/types";
-import { getLazyObjectMaterializedValues, lazy } from "@/shared/util/lazy";
-import type { VoxelooModule } from "@/shared/wasm/types";
+} from "../game/terrain/on_demand_buffers";
+import { INVALID_BIOMES_ID, type BiomesId } from "../ids";
+import { centerAABB } from "../math/linear";
+import type { ReadonlyVec3 } from "../math/types";
+import { getLazyObjectMaterializedValues, lazy } from "../util/lazy";
+import type { VoxelooModule } from "../wasm/types";
 import { ok } from "assert";
 import { capitalize } from "lodash";
 

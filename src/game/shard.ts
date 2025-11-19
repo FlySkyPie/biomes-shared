@@ -1,5 +1,5 @@
-import { ceil, div, floor, mul } from "@/shared/math/linear";
-import type { ReadonlyVec3, Vec3 } from "@/shared/math/types";
+import { ceil, div, floor, mul } from "../math/linear";
+import type { ReadonlyVec3, Vec3 } from "../math/types";
 import { ok } from "assert";
 import type { ZodType } from "zod";
 import { z } from "zod";

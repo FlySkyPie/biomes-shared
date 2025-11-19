@@ -1,8 +1,8 @@
 import { loadVoxeloo } from "@/server/shared/voxeloo";
-import { SHARD_SHAPE } from "@/shared/game/shard";
-import { BufferedTerrainTensor } from "@/shared/game/terrain/buffering/buffered_terrain_tensor";
-import { Tensor } from "@/shared/wasm/tensors";
-import type { VoxelooModule } from "@/shared/wasm/types";
+import { SHARD_SHAPE } from "../game/shard";
+import { BufferedTerrainTensor } from "../game/terrain/buffering/buffered_terrain_tensor";
+import { Tensor } from "../wasm/tensors";
+import type { VoxelooModule } from "../wasm/types";
 import assert from "assert";
 
 describe("Tests for buffered terrain tensor", () => {

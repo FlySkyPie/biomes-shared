@@ -1,7 +1,7 @@
-import type { Isomorphism } from "@/shared/asset_defs/shapes";
-import type { TerrainID } from "@/shared/asset_defs/terrain";
-import type { BiomesId } from "@/shared/ids";
-import { safeParseBiomesId } from "@/shared/ids";
+import type { Isomorphism } from "../asset_defs/shapes";
+import type { TerrainID } from "../asset_defs/terrain";
+import type { BiomesId } from "../ids";
+import { safeParseBiomesId } from "../ids";
 
 export type TypedId = string & { readonly "": unique symbol };
 

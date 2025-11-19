@@ -1,4 +1,4 @@
-import { zLifetimeStatsType, zOptionalBiomesId } from "@/shared/ecs/gen/types";
+import { zLifetimeStatsType, zOptionalBiomesId } from "../ecs/gen/types";
 import {
   zAddedToInventoryOverflowEvent,
   zBeginTradeEvent,
@@ -11,10 +11,10 @@ import {
   zRobotExpiredEvent,
   zRobotInventoryChangeEvent,
   zRobotTransmissionEvent,
-} from "@/shared/firehose/events";
-import { zItem } from "@/shared/game/item";
-import { zBiomesId } from "@/shared/ids";
-import { makeZodType } from "@/shared/zrpc/custom_types";
+} from "../firehose/events";
+import { zItem } from "../game/item";
+import { zBiomesId } from "../ids";
+import { makeZodType } from "../zrpc/custom_types";
 import { z } from "zod";
 
 export const zTextMessage = z.object({

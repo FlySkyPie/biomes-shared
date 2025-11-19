@@ -1,20 +1,20 @@
-import { BackgroundTaskController } from "@/shared/abort";
-import { log } from "@/shared/logging";
-import { Delayed } from "@/shared/util/async";
-import { mapMap } from "@/shared/util/collections";
-import { callbackToStream } from "@/shared/zrpc/callback_to_stream";
-import { ClientRequestStatRecorder } from "@/shared/zrpc/client_stats";
+import { BackgroundTaskController } from "../abort";
+import { log } from "../logging";
+import { Delayed } from "../util/async";
+import { mapMap } from "../util/collections";
+import { callbackToStream } from "../zrpc/callback_to_stream";
+import { ClientRequestStatRecorder } from "../zrpc/client_stats";
 import type {
   Client,
   RequestType,
   ServiceDescription,
   UntypedMethods,
   UntypedStreamingMethods,
-} from "@/shared/zrpc/core";
-import { RpcClientError, wrapClientError } from "@/shared/zrpc/errors";
-import * as grpc from "@/shared/zrpc/grpc";
-import type { MessagePortLike } from "@/shared/zrpc/messageport";
-import { prepare } from "@/shared/zrpc/serde";
+} from "../zrpc/core";
+import { RpcClientError, wrapClientError } from "../zrpc/errors";
+import * as grpc from "../zrpc/grpc";
+import type { MessagePortLike } from "../zrpc/messageport";
+import { prepare } from "../zrpc/serde";
 import { mapValues } from "lodash";
 import type { ZodTypeAny, z } from "zod";
 

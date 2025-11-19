@@ -1,6 +1,6 @@
-import type { Vec2f } from "@/shared/ecs/gen/types";
-import type { Vec3 } from "@/shared/math/types";
-import { Dir } from "@/shared/wasm/types/common";
+import type { Vec2f } from "../ecs/gen/types";
+import type { Vec3 } from "../math/types";
+import { Dir } from "../wasm/types/common";
 
 export function faceToOrientation(face: Dir): Vec2f {
   let rotY = 0;

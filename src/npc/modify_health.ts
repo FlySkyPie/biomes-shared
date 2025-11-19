@@ -1,9 +1,9 @@
-import type { DeltaWith } from "@/shared/ecs/gen/delta";
-import type { OptionalDamageSource } from "@/shared/ecs/gen/types";
-import { log } from "@/shared/logging";
-import { createCounter } from "@/shared/metrics/metrics";
-import type { NpcType } from "@/shared/npc/bikkie";
-import { idToNpcType } from "@/shared/npc/bikkie";
+import type { DeltaWith } from "../ecs/gen/delta";
+import type { OptionalDamageSource } from "../ecs/gen/types";
+import { log } from "../logging";
+import { createCounter } from "../metrics/metrics";
+import type { NpcType } from "../npc/bikkie";
+import { idToNpcType } from "../npc/bikkie";
 
 const npcDeaths = createCounter({
   name: "npc_deaths",

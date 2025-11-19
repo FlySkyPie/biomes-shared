@@ -1,8 +1,8 @@
-import isomorphismDefs from "@/shared/asset_defs/gen/isomorphisms.json";
-import shapeDefs from "@/shared/asset_defs/gen/shapes.json";
-import type { TerrainID } from "@/shared/asset_defs/terrain";
-import { getTerrainID } from "@/shared/asset_defs/terrain";
-import { toIsomorphismId } from "@/shared/game/ids";
+import isomorphismDefs from "../asset_defs/gen/isomorphisms.json";
+import shapeDefs from "../asset_defs/gen/shapes.json";
+import type { TerrainID } from "../asset_defs/terrain";
+import { getTerrainID } from "../asset_defs/terrain";
+import { toIsomorphismId } from "../game/ids";
 import { ok } from "assert";
 import * as z from "zod";
 

@@ -1,4 +1,4 @@
-import type { DataType } from "@/shared/wasm/buffers";
+import type { DataType } from "../wasm/buffers";
 
 const CONSTRUCTORS = {
   Bool: Uint8Array,

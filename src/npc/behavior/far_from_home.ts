@@ -1,9 +1,9 @@
 // Logic shared by all muckers.
 
-import { secondsSinceEpoch } from "@/shared/ecs/config";
-import { distSq } from "@/shared/math/linear";
-import type { ReadonlyVec3 } from "@/shared/math/types";
-import type { SimulatedNpc } from "@/shared/npc/simulated";
+import { secondsSinceEpoch } from "../ecs/config";
+import { distSq } from "../math/linear";
+import type { ReadonlyVec3 } from "../math/types";
+import type { SimulatedNpc } from "../npc/simulated";
 import { ok } from "assert";
 import { z } from "zod";
 

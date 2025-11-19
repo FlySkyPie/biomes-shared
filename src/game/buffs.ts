@@ -1,8 +1,8 @@
-import type { Buff, Item } from "@/shared/ecs/gen/types";
-import type { BuffType } from "@/shared/game/buff_specs";
-import { anItem } from "@/shared/game/item";
-import type { BiomesId } from "@/shared/ids";
-import { log } from "@/shared/logging";
+import type { Buff, Item } from "../ecs/gen/types";
+import type { BuffType } from "../game/buff_specs";
+import { anItem } from "../game/item";
+import type { BiomesId } from "../ids";
+import { log } from "../logging";
 import { ok } from "assert";
 import { clamp, first } from "lodash";
 

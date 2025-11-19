@@ -1,4 +1,4 @@
-import * as grpc from "@/shared/zrpc/grpc";
+import * as grpc from "../zrpc/grpc";
 import { isAbortError } from "abort-controller-x";
 
 export class RpcError extends Error {

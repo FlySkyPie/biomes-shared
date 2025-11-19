@@ -1,7 +1,7 @@
-import { getIsomorphism, zShapeName } from "@/shared/asset_defs/shapes";
-import { BikkieRuntime } from "@/shared/bikkie/active";
-import { zDropTable } from "@/shared/game/item_specs";
-import { INVALID_BIOMES_ID, zBiomesId } from "@/shared/ids";
+import { getIsomorphism, zShapeName } from "../asset_defs/shapes";
+import { BikkieRuntime } from "../bikkie/active";
+import { zDropTable } from "../game/item_specs";
+import { INVALID_BIOMES_ID, zBiomesId } from "../ids";
 import { z } from "zod";
 
 export function tilledSoilIsomorphism() {
@@ -14,7 +14,7 @@ export const hours = (n: number) => minutes(60 * n);
 export const days = (n: number) => hours(24 * n);
 export const weeks = (n: number) => days(7 * n);
 
-import { zBuffsAndProbabilities } from "@/shared/game/buff_specs";
+import { zBuffsAndProbabilities } from "../game/buff_specs";
 
 export const zFertilizerEffect = z.discriminatedUnion("kind", [
   z.object({

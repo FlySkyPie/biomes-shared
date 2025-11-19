@@ -1,6 +1,6 @@
-import { log } from "@/shared/logging";
-import { ConditionVariable } from "@/shared/util/async";
-import { removeValue } from "@/shared/util/collections";
+import { log } from "../logging";
+import { ConditionVariable } from "../util/async";
+import { removeValue } from "../util/collections";
 import { setMaxListeners } from "events";
 
 export class UnboundedAbortController extends AbortController {

@@ -1,4 +1,4 @@
-import { getNowMs } from "@/shared/util/helpers";
+import { getNowMs } from "../util/helpers";
 
 export const TimerNeverSet = Symbol.for("TimerNeverSet");
 

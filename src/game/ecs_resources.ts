@@ -1,28 +1,28 @@
-import type { ProposedChange, ReadonlyChanges } from "@/shared/ecs/change";
-import { changedBiomesId } from "@/shared/ecs/change";
+import type { ProposedChange, ReadonlyChanges } from "../ecs/change";
+import { changedBiomesId } from "../ecs/change";
 import type {
   ComponentResourcePaths,
   ReadonlyWorldMetadata,
-} from "@/shared/ecs/gen/components";
-import type { EntityResourcePaths } from "@/shared/ecs/gen/entities";
+} from "../ecs/gen/components";
+import type { EntityResourcePaths } from "../ecs/gen/entities";
 import {
   ENTITY_PROP_TO_RESOURCE_PATH,
   Entity,
   RESOURCE_PATH_TO_ENTITY_PROP,
-} from "@/shared/ecs/gen/entities";
-import { WorldMetadataId } from "@/shared/ecs/ids";
-import type { MetaIndex } from "@/shared/ecs/selectors/selector";
-import type { Table, VersionedTable } from "@/shared/ecs/table";
-import { EmitterSubscription } from "@/shared/events";
-import type { IndexedResources } from "@/shared/game/ecs_indexed_resources";
-import type { BiomesId } from "@/shared/ids";
-import { log } from "@/shared/logging";
-import type { BiomesResourcesBuilder } from "@/shared/resources/biomes";
-import type { PathDef } from "@/shared/resources/path_map";
+} from "../ecs/gen/entities";
+import { WorldMetadataId } from "../ecs/ids";
+import type { MetaIndex } from "../ecs/selectors/selector";
+import type { Table, VersionedTable } from "../ecs/table";
+import { EmitterSubscription } from "../events";
+import type { IndexedResources } from "../game/ecs_indexed_resources";
+import type { BiomesId } from "../ids";
+import { log } from "../logging";
+import type { BiomesResourcesBuilder } from "../resources/biomes";
+import type { PathDef } from "../resources/path_map";
 import type {
   TypedResourceDeps,
   TypedResources,
-} from "@/shared/resources/types";
+} from "../resources/types";
 import { ok } from "assert";
 
 interface BaseEcsResourcePaths {

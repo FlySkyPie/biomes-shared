@@ -1,10 +1,10 @@
-import type { Change, ProposedChange } from "@/shared/ecs/change";
-import type { AsDelta, Entity } from "@/shared/ecs/gen/entities";
-import type { SerializeTarget } from "@/shared/ecs/gen/json_serde";
-import { EntitySerde } from "@/shared/ecs/gen/json_serde";
-import { parseBiomesId } from "@/shared/ids";
-import { isBinaryData, normalizeBinaryData } from "@/shared/util/binary";
-import type { JSONable } from "@/shared/util/type_helpers";
+import type { Change, ProposedChange } from "../ecs/change";
+import type { AsDelta, Entity } from "../ecs/gen/entities";
+import type { SerializeTarget } from "../ecs/gen/json_serde";
+import { EntitySerde } from "../ecs/gen/json_serde";
+import { parseBiomesId } from "../ids";
+import { isBinaryData, normalizeBinaryData } from "../util/binary";
+import type { JSONable } from "../util/type_helpers";
 import { unpack } from "msgpackr";
 
 export const KIND_TO_ID = {

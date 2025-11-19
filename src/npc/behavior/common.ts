@@ -1,11 +1,11 @@
-import type { TerrainResourcePaths } from "@/shared/game/resources/terrain";
-import { TerrainHelper } from "@/shared/game/terrain_helper";
-import type { ReadonlyVec3 } from "@/shared/math/types";
-import type { NpcType, SpawnEvent } from "@/shared/npc/bikkie";
-import { idToNpcType, npcGlobals } from "@/shared/npc/bikkie";
-import type { MuckerWardIndexConfig } from "@/shared/npc/environment";
-import type { TypedResources } from "@/shared/resources/types";
-import type { VoxelooModule } from "@/shared/wasm/types";
+import type { TerrainResourcePaths } from "../game/resources/terrain";
+import { TerrainHelper } from "../game/terrain_helper";
+import type { ReadonlyVec3 } from "../math/types";
+import type { NpcType, SpawnEvent } from "../npc/bikkie";
+import { idToNpcType, npcGlobals } from "../npc/bikkie";
+import type { MuckerWardIndexConfig } from "../npc/environment";
+import type { TypedResources } from "../resources/types";
+import type { VoxelooModule } from "../wasm/types";
 
 export function isAggressiveNpc(npcType: NpcType): boolean {
   return !!npcType.behavior.chaseAttack;

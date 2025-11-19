@@ -1,9 +1,9 @@
-import { BikkieIds } from "@/shared/bikkie/ids";
-import { CAVE_OCCLUSION_THRESHOLD } from "@/shared/constants";
-import { INVALID_BIOMES_ID, zBiomesId } from "@/shared/ids";
-import { EPSILON } from "@/shared/math/linear";
-import { zAABB } from "@/shared/math/types";
-import { assertNever } from "@/shared/util/type_helpers";
+import { BikkieIds } from "../bikkie/ids";
+import { CAVE_OCCLUSION_THRESHOLD } from "../constants";
+import { INVALID_BIOMES_ID, zBiomesId } from "../ids";
+import { EPSILON } from "../math/linear";
+import { zAABB } from "../math/types";
+import { assertNever } from "../util/type_helpers";
 import type { ZodRawShape } from "zod";
 import { z } from "zod";
 

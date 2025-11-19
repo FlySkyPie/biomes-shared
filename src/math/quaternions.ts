@@ -1,5 +1,5 @@
-import { mul, normalizev } from "@/shared/math/linear";
-import type { Mat4, Vec3 } from "@/shared/math/types";
+import { mul, normalizev } from "../math/linear";
+import type { Mat4, Vec3 } from "../math/types";
 
 // Great reference:
 //   http://www.sci.utah.edu/~jmk/papers/Quaternions.pdf

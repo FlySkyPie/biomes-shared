@@ -1,7 +1,7 @@
-import { integralCurrencyAmount } from "@/shared/asset_defs/currency";
-import { BikkieIds } from "@/shared/bikkie/ids";
-import type { ReadonlyVec3f } from "@/shared/ecs/gen/types";
-import { dist } from "@/shared/math/linear";
+import { integralCurrencyAmount } from "../asset_defs/currency";
+import { BikkieIds } from "../bikkie/ids";
+import type { ReadonlyVec3f } from "../ecs/gen/types";
+import { dist } from "../math/linear";
 
 export const WARP_BLING_ROYALTY_PERCENTAGE = 10n;
 export const groupBlingCost = () => integralCurrencyAmount(BikkieIds.bling, 2);

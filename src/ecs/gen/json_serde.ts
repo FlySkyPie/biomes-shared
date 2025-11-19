@@ -1,12 +1,12 @@
 // GENERATED: This file is generated from json_serde.ts.j2. Do not modify directly.
 // Content Hash: fc42476112110b6097a0d1c04b0b9aca
 
-import * as c from "@/shared/ecs/gen/components";
-import * as e from "@/shared/ecs/gen/entities";
-import * as ev from "@/shared/ecs/gen/events";
-import * as t from "@/shared/ecs/gen/types";
-import { BiomesId, isBiomesId, zBiomesId, parseBiomesId } from "@/shared/ids";
-import { log } from "@/shared/logging";
+import * as c from "../ecs/gen/components";
+import * as e from "../ecs/gen/entities";
+import * as ev from "../ecs/gen/events";
+import * as t from "../ecs/gen/types";
+import { BiomesId, isBiomesId, zBiomesId, parseBiomesId } from "../ids";
+import { log } from "../logging";
 
 export class IcedSerde {
   static serialize(_: any) {

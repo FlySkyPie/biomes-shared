@@ -1,10 +1,10 @@
-import type { Create, Update } from "@/shared/ecs/change";
+import type { Create, Update } from "../ecs/change";
 import type {
   Entity,
   ReadonlyEntity,
   ReadonlyEntityWith,
-} from "@/shared/ecs/gen/entities";
-import type { BiomesId } from "@/shared/ids";
+} from "../ecs/gen/entities";
+import type { BiomesId } from "../ids";
 
 export interface Index {
   readonly size: number;

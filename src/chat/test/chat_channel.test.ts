@@ -1,8 +1,8 @@
-import { ChatChannel } from "@/shared/chat/chat_channel";
-import type { ChatMessage } from "@/shared/chat/messages";
-import type { Envelope } from "@/shared/chat/types";
-import type { BiomesId } from "@/shared/ids";
-import { generateTestId } from "@/shared/test_helpers";
+import { ChatChannel } from "../chat/chat_channel";
+import type { ChatMessage } from "../chat/messages";
+import type { Envelope } from "../chat/types";
+import type { BiomesId } from "../ids";
+import { generateTestId } from "../test_helpers";
 import assert from "assert";
 import { omit } from "lodash";
 

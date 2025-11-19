@@ -1,11 +1,11 @@
-import type { ReadonlyWorldMetadata } from "@/shared/ecs/gen/components";
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import { getAabbForEntity } from "@/shared/game/entity_sizes";
-import { anItem } from "@/shared/game/item";
-import * as Shards from "@/shared/game/shard";
-import type { SpatialTable } from "@/shared/game/spatial";
-import { add, shiftAABB, sizeAABB, sub } from "@/shared/math/linear";
-import type { AABB, ReadonlyVec3, Vec3 } from "@/shared/math/types";
+import type { ReadonlyWorldMetadata } from "../ecs/gen/components";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
+import { getAabbForEntity } from "../game/entity_sizes";
+import { anItem } from "../game/item";
+import * as Shards from "../game/shard";
+import type { SpatialTable } from "../game/spatial";
+import { add, shiftAABB, sizeAABB, sub } from "../math/linear";
+import type { AABB, ReadonlyVec3, Vec3 } from "../math/types";
 import { ok } from "assert";
 
 export interface Boxes {

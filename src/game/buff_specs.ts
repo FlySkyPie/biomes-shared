@@ -1,4 +1,4 @@
-import { zBiomesId } from "@/shared/ids";
+import { zBiomesId } from "../ids";
 import { z } from "zod";
 
 export const zBuffsAndProbabilities = z.tuple([zBiomesId, z.number()]).array();

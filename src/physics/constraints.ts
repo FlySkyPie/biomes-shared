@@ -1,6 +1,6 @@
-import { add, lengthSq, shiftAABB } from "@/shared/math/linear";
-import { absMax, absMin } from "@/shared/math/math";
-import type { AABB, ReadonlyVec3, Vec3 } from "@/shared/math/types";
+import { add, lengthSq, shiftAABB } from "../math/linear";
+import { absMax, absMin } from "../math/math";
+import type { AABB, ReadonlyVec3, Vec3 } from "../math/types";
 import type {
   Body,
   ClimbableIndex,
@@ -8,8 +8,8 @@ import type {
   Constraint,
   GroundedIndex,
   Movement,
-} from "@/shared/physics/types";
-import type { DeepReadonly } from "@/shared/util/type_helpers";
+} from "../physics/types";
+import type { DeepReadonly } from "../util/type_helpers";
 
 function moveAlongAxis(aabb: AABB, axis: 0 | 1 | 2, impulse: Readonly<Vec3>) {
   aabb[0][axis] += impulse[axis];

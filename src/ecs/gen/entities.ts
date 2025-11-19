@@ -1,10 +1,10 @@
 // GENERATED: This file is generated from entities.ts.j2. Do not modify directly.
 // Content Hash: f3af497e4523eb11738b78866e21aa12
 
-import * as c from "@/shared/ecs/gen/components";
-import { Delta } from "@/shared/ecs/gen/delta";
-import { BiomesId } from "@/shared/ids";
-import { PathDef } from "@/shared/resources/path_map";
+import * as c from "../ecs/gen/components";
+import { Delta } from "../ecs/gen/delta";
+import { BiomesId } from "../ids";
+import { PathDef } from "../resources/path_map";
 import { z } from "zod";
 
 // ==================

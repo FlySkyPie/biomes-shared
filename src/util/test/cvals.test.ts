@@ -6,7 +6,7 @@ import {
   Cval,
   makeCvalDatabase,
   makeCvalHook,
-} from "@/shared/util/cvals";
+} from "../util/cvals";
 import assert from "assert";
 
 describe("Tests CvalDatabase snapshots work", () => {

@@ -1,4 +1,4 @@
-import type { TerrainID } from "@/shared/asset_defs/terrain";
+import type { TerrainID } from "../asset_defs/terrain";
 // Growth is a uint8:
 // 2 bits: unused
 // 1 bit: dead

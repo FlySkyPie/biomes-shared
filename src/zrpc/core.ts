@@ -1,4 +1,4 @@
-import type * as grpc from "@/shared/zrpc/grpc";
+import type * as grpc from "../zrpc/grpc";
 import { ok } from "assert";
 import type TypedEventEmitter from "typed-emitter";
 import type { z, ZodTypeAny } from "zod";

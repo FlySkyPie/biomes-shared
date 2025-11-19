@@ -11,9 +11,9 @@ import {
   tupleFieldCoder,
   uint32FieldCoder,
   WireType,
-} from "@/shared/bec/fields";
-import type { BiomesId } from "@/shared/ids";
-import { generateTestId } from "@/shared/test_helpers";
+} from "../bec/fields";
+import type { BiomesId } from "../ids";
+import { generateTestId } from "../test_helpers";
 import assert from "assert";
 
 const TEST_ID = generateTestId();

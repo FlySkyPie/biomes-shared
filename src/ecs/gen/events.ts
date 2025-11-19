@@ -1,8 +1,8 @@
 // GENERATED: This file is generated from events.ts.j2. Do not modify directly.
 // Content Hash: cabd1bb9ec8963ae5794d3330bfcdf4e
 
-import * as t from "@/shared/ecs/gen/types";
-import type { BiomesId } from "@/shared/ids";
+import * as t from "../ecs/gen/types";
+import type { BiomesId } from "../ids";
 
 export interface EventSet {
   readonly disconnectPlayerEvent?: DisconnectPlayerEvent[];

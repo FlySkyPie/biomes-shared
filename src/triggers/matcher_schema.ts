@@ -1,4 +1,4 @@
-import { zBiomesId } from "@/shared/ids";
+import { zBiomesId } from "../ids";
 import { memoize } from "lodash";
 import type { ZodType } from "zod";
 import { z } from "zod";

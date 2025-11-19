@@ -1,7 +1,7 @@
-import { BackgroundTaskController } from "@/shared/abort";
-import { log } from "@/shared/logging";
-import { mapMap } from "@/shared/util/collections";
-import { Consumable } from "@/shared/util/consumable";
+import { BackgroundTaskController } from "../abort";
+import { log } from "../logging";
+import { mapMap } from "../util/collections";
+import { Consumable } from "../util/consumable";
 import {
   VALID_PATH,
   type Method,
@@ -12,12 +12,12 @@ import {
   type StreamingMethod,
   type UntypedMethods,
   type UntypedStreamingMethods,
-} from "@/shared/zrpc/core";
-import { RpcError } from "@/shared/zrpc/errors";
-import * as grpc from "@/shared/zrpc/grpc";
-import type { MessagePortLike } from "@/shared/zrpc/messageport";
-import { prepare } from "@/shared/zrpc/serde";
-import { exceptionToStatus, parseOrRpcError } from "@/shared/zrpc/util";
+} from "../zrpc/core";
+import { RpcError } from "../zrpc/errors";
+import * as grpc from "../zrpc/grpc";
+import type { MessagePortLike } from "../zrpc/messageport";
+import { prepare } from "../zrpc/serde";
+import { exceptionToStatus, parseOrRpcError } from "../zrpc/util";
 import { throwIfAborted } from "abort-controller-x";
 import { ok } from "assert";
 import { isFunction } from "lodash";

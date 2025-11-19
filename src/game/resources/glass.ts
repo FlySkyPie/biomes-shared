@@ -1,23 +1,23 @@
 import { resolveAssetUrl } from "@/galois/interface/asset_paths";
-import { makeDisposable } from "@/shared/disposable";
-import { toIsomorphismId } from "@/shared/game/ids";
-import type { IsomorphismResourcePaths } from "@/shared/game/resources/isomorphisms";
-import { addTensorWithBoundaryHash } from "@/shared/game/resources/tensor_boundary_hashes";
-import type { TerrainResourcePaths } from "@/shared/game/resources/terrain";
-import type * as Shards from "@/shared/game/shard";
-import { timeCode } from "@/shared/metrics/performance_timing";
-import type { BiomesResourcesBuilder } from "@/shared/resources/biomes";
-import type { PathDef } from "@/shared/resources/path_map";
+import { makeDisposable } from "../disposable";
+import { toIsomorphismId } from "../game/ids";
+import type { IsomorphismResourcePaths } from "../game/resources/isomorphisms";
+import { addTensorWithBoundaryHash } from "../game/resources/tensor_boundary_hashes";
+import type { TerrainResourcePaths } from "../game/resources/terrain";
+import type * as Shards from "../game/shard";
+import { timeCode } from "../metrics/performance_timing";
+import type { BiomesResourcesBuilder } from "../resources/biomes";
+import type { PathDef } from "../resources/path_map";
 import type {
   TypedResourceDeps,
   TypedResources,
-} from "@/shared/resources/types";
-import { jsonFetch } from "@/shared/util/fetch_helpers";
-import type { Optional } from "@/shared/util/type_helpers";
-import { Tensor } from "@/shared/wasm/tensors";
-import type { VoxelooModule } from "@/shared/wasm/types";
-import type { BlockIndex, IsomorphismTensor } from "@/shared/wasm/types/galois";
-import type { TensorBoundaryHashes } from "@/shared/wasm/types/tensors";
+} from "../resources/types";
+import { jsonFetch } from "../util/fetch_helpers";
+import type { Optional } from "../util/type_helpers";
+import { Tensor } from "../wasm/tensors";
+import type { VoxelooModule } from "../wasm/types";
+import type { BlockIndex, IsomorphismTensor } from "../wasm/types/galois";
+import type { TensorBoundaryHashes } from "../wasm/types/tensors";
 
 interface GlassOnlyResourcePaths {
   "/terrain/glass/isomorphisms": PathDef<

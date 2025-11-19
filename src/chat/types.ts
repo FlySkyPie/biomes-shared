@@ -1,7 +1,7 @@
-import type { ChatMessage } from "@/shared/chat/messages";
-import { zChatMessage } from "@/shared/chat/messages";
-import { zVec3f } from "@/shared/ecs/gen/types";
-import { zBiomesId } from "@/shared/ids";
+import type { ChatMessage } from "../chat/messages";
+import { zChatMessage } from "../chat/messages";
+import { zVec3f } from "../ecs/gen/types";
+import { zBiomesId } from "../ids";
 import { z } from "zod";
 
 export const zMessageVolume = z.enum(["whisper", "chat", "yell"]);

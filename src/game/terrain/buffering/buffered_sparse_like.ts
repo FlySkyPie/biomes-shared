@@ -1,7 +1,7 @@
-import type { ReadonlyVec3 } from "@/shared/math/types";
-import { Sparse3 } from "@/shared/util/sparse";
-import type { VoxelooModule } from "@/shared/wasm/types";
-import type { SparseBlock } from "@/shared/wasm/types/biomes";
+import type { ReadonlyVec3 } from "../math/types";
+import { Sparse3 } from "../util/sparse";
+import type { VoxelooModule } from "../wasm/types";
+import type { SparseBlock } from "../wasm/types/biomes";
 
 const UndefinedMarker = Symbol("UndefinedMarker");
 

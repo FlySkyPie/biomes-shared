@@ -1,20 +1,20 @@
-import { secondsSinceEpoch } from "@/shared/ecs/config";
-import { Emote } from "@/shared/ecs/gen/components";
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import { Entity } from "@/shared/ecs/gen/entities";
+import { secondsSinceEpoch } from "../ecs/config";
+import { Emote } from "../ecs/gen/components";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
+import { Entity } from "../ecs/gen/entities";
 import {
   getPlayerBuffs,
   getPlayerModifiersFromBuffs,
-} from "@/shared/game/players";
-import type { BiomesId } from "@/shared/ids";
-import { zBiomesId } from "@/shared/ids";
-import { degToRad, diffAngle } from "@/shared/math/angles";
-import { distSq, length, sub, yaw } from "@/shared/math/linear";
-import type { ReadonlyVec3 } from "@/shared/math/types";
-import { isSafeZone } from "@/shared/npc/behavior/common";
-import type { Environment } from "@/shared/npc/environment";
-import type { BehaviorChaseAttackParams } from "@/shared/npc/npc_types";
-import type { SimulatedNpc } from "@/shared/npc/simulated";
+} from "../game/players";
+import type { BiomesId } from "../ids";
+import { zBiomesId } from "../ids";
+import { degToRad, diffAngle } from "../math/angles";
+import { distSq, length, sub, yaw } from "../math/linear";
+import type { ReadonlyVec3 } from "../math/types";
+import { isSafeZone } from "../npc/behavior/common";
+import type { Environment } from "../npc/environment";
+import type { BehaviorChaseAttackParams } from "../npc/npc_types";
+import type { SimulatedNpc } from "../npc/simulated";
 import { ok } from "assert";
 import { z } from "zod";
 

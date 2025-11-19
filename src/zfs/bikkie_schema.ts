@@ -1,4 +1,4 @@
-import type { SchemaPath } from "@/shared/bikkie/schema/biomes";
+import type { SchemaPath } from "../bikkie/schema/biomes";
 import type * as z from "zod";
 
 const bikkieSchemaSymbol = Symbol.for("bikkieSchema");

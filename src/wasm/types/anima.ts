@@ -1,7 +1,7 @@
-import type { TerrainID } from "@/shared/asset_defs/terrain";
-import type { CPPVector } from "@/shared/wasm/types/biomes";
-import type { Vec3i } from "@/shared/wasm/types/common";
-import type { TerrainTensor } from "@/shared/wasm/types/galois";
+import type { TerrainID } from "../asset_defs/terrain";
+import type { CPPVector } from "../wasm/types/biomes";
+import type { Vec3i } from "../wasm/types/common";
+import type { TerrainTensor } from "../wasm/types/galois";
 
 export interface SurfacePoint {
   position: Vec3i;

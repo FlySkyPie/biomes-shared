@@ -1,10 +1,10 @@
-import { MetricsCvals } from "@/shared/metrics/cvals";
+import { MetricsCvals } from "../metrics/cvals";
 import {
   AccumulatorContext,
   collectAllWithAccumulation,
   getCvalHook,
   makeCvalDatabase,
-} from "@/shared/util/cvals";
+} from "../util/cvals";
 import assert from "assert";
 
 describe("Tests metrics -> cval adapter", () => {

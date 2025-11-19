@@ -1,23 +1,23 @@
-import { BackgroundTaskController } from "@/shared/abort";
-import { buildTimestamp } from "@/shared/build";
-import type { BiomesId } from "@/shared/ids";
-import { log } from "@/shared/logging";
-import type { GaussianDistribution } from "@/shared/math/gaussian";
-import { sampleGaussian, scaleGaussian } from "@/shared/math/gaussian";
-import { Timer, TimerNeverSet } from "@/shared/metrics/timer";
-import { timeStamp } from "@/shared/metrics/timestamp";
+import { BackgroundTaskController } from "../abort";
+import { buildTimestamp } from "../build";
+import type { BiomesId } from "../ids";
+import { log } from "../logging";
+import type { GaussianDistribution } from "../math/gaussian";
+import { sampleGaussian, scaleGaussian } from "../math/gaussian";
+import { Timer, TimerNeverSet } from "../metrics/timer";
+import { timeStamp } from "../metrics/timestamp";
 import {
   ConditionVariable,
   Delayed,
   asyncGeneratorWithQueue,
   sleep,
-} from "@/shared/util/async";
-import { autoId } from "@/shared/util/auto_id";
-import { mapMap } from "@/shared/util/collections";
-import { makeCvalHook, removeCvalPath } from "@/shared/util/cvals";
-import { BackoffDelay } from "@/shared/util/retry_helpers";
-import { callbackToStream } from "@/shared/zrpc/callback_to_stream";
-import { ClientRequestStatRecorder } from "@/shared/zrpc/client_stats";
+} from "../util/async";
+import { autoId } from "../util/auto_id";
+import { mapMap } from "../util/collections";
+import { makeCvalHook, removeCvalPath } from "../util/cvals";
+import { BackoffDelay } from "../util/retry_helpers";
+import { callbackToStream } from "../zrpc/callback_to_stream";
+import { ClientRequestStatRecorder } from "../zrpc/client_stats";
 import type {
   RequestType,
   ServiceDescription,
@@ -28,11 +28,11 @@ import type {
   WebSocketClient,
   WsSocketState,
   WsSocketStatus,
-} from "@/shared/zrpc/core";
-import { willEverBeReady } from "@/shared/zrpc/core";
-import { RpcClientError, wrapClientError } from "@/shared/zrpc/errors";
-import * as grpc from "@/shared/zrpc/grpc";
-import { prepare } from "@/shared/zrpc/serde";
+} from "../zrpc/core";
+import { willEverBeReady } from "../zrpc/core";
+import { RpcClientError, wrapClientError } from "../zrpc/errors";
+import * as grpc from "../zrpc/grpc";
+import { prepare } from "../zrpc/serde";
 import { EventEmitter } from "events";
 import type { Data } from "isomorphic-ws";
 import WebSocket from "isomorphic-ws";

@@ -1,9 +1,9 @@
-import type { ReadonlyVec2i, ReadonlyVec3i } from "@/shared/ecs/gen/types";
-import type { ReadonlyVec3 } from "@/shared/math/types";
-import type { DynamicBuffer } from "@/shared/wasm/buffers";
-import type { DataType } from "@/shared/wasm/tensors";
-import type { SparseBlock, VolumeBlock } from "@/shared/wasm/types/biomes";
-import type { Vec3i } from "@/shared/wasm/types/common";
+import type { ReadonlyVec2i, ReadonlyVec3i } from "../ecs/gen/types";
+import type { ReadonlyVec3 } from "../math/types";
+import type { DynamicBuffer } from "../wasm/buffers";
+import type { DataType } from "../wasm/tensors";
+import type { SparseBlock, VolumeBlock } from "../wasm/types/biomes";
+import type { Vec3i } from "../wasm/types/common";
 import type {
   DyeTensor,
   GrowthTensor,
@@ -11,8 +11,8 @@ import type {
   OcclusionTensor,
   TerrainTensor,
   WaterTensor,
-} from "@/shared/wasm/types/galois";
-import type { CppTensor } from "@/shared/wasm/types/tensors";
+} from "../wasm/types/galois";
+import type { CppTensor } from "../wasm/types/tensors";
 
 export type AABB = { v0: ReadonlyVec3; v1: ReadonlyVec3 };
 

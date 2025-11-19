@@ -12,22 +12,22 @@ import {
   ShardShapes,
   ShardSkyOcclusion,
   ShardWater,
-} from "@/shared/ecs/gen/components";
-import type { PatchableEntity } from "@/shared/ecs/gen/delta";
-import { SHARD_SHAPE } from "@/shared/game/shard";
-import { BufferedSparseBlockU32 } from "@/shared/game/terrain/buffering/buffered_sparse_like";
-import { BufferedTerrainTensor } from "@/shared/game/terrain/buffering/buffered_terrain_tensor";
-import { BufferedVolumeBlockU32 } from "@/shared/game/terrain/buffering/buffered_volume_block";
-import { lazyObject } from "@/shared/util/lazy";
-import { loadBlock, saveBlockWrapper } from "@/shared/wasm/biomes";
-import type { DataType } from "@/shared/wasm/tensors";
-import { Tensor } from "@/shared/wasm/tensors";
-import type { VoxelooModule } from "@/shared/wasm/types";
+} from "../ecs/gen/components";
+import type { PatchableEntity } from "../ecs/gen/delta";
+import { SHARD_SHAPE } from "../game/shard";
+import { BufferedSparseBlockU32 } from "../game/terrain/buffering/buffered_sparse_like";
+import { BufferedTerrainTensor } from "../game/terrain/buffering/buffered_terrain_tensor";
+import { BufferedVolumeBlockU32 } from "../game/terrain/buffering/buffered_volume_block";
+import { lazyObject } from "../util/lazy";
+import { loadBlock, saveBlockWrapper } from "../wasm/biomes";
+import type { DataType } from "../wasm/tensors";
+import { Tensor } from "../wasm/tensors";
+import type { VoxelooModule } from "../wasm/types";
 import type {
   SparseBlock,
   ValueType,
   VolumeBlock,
-} from "@/shared/wasm/types/biomes";
+} from "../wasm/types/biomes";
 import { ok } from "assert";
 import { mapValues } from "lodash";
 

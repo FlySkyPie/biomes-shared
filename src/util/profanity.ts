@@ -1,4 +1,4 @@
-import words from "@/shared/util/profanity.json";
+import words from "../util/profanity.json";
 
 let _f: RegExp | undefined = undefined;
 function getRegexp() {

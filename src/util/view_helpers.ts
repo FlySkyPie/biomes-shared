@@ -1,12 +1,12 @@
-import type { ItemAndCount } from "@/shared/ecs/extern";
-import { itemCountToApproximateNumber } from "@/shared/game/items";
-import type { BiomesId } from "@/shared/ids";
+import type { ItemAndCount } from "../ecs/extern";
+import { itemCountToApproximateNumber } from "../game/items";
+import type { BiomesId } from "../ids";
 import type {
   FeedPostBundle,
   SocialDocumentType,
   TaggedUserBundle,
-} from "@/shared/types";
-import { andify, removeVowels } from "@/shared/util/text";
+} from "../types";
+import { andify, removeVowels } from "../util/text";
 import { ok } from "assert";
 
 export function makeTickerSymbol(

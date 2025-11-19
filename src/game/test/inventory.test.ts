@@ -1,6 +1,6 @@
-import { BikkieIds } from "@/shared/bikkie/ids";
-import { Inventory } from "@/shared/ecs/gen/components";
-import type { OwnedItems } from "@/shared/game/inventory";
+import { BikkieIds } from "../bikkie/ids";
+import { Inventory } from "../ecs/gen/components";
+import type { OwnedItems } from "../game/inventory";
 import {
   createInventorySafeBag,
   determineGivePattern,
@@ -9,10 +9,10 @@ import {
   inventoryCount,
   isValidInventoryItemCount,
   maxInventoryStack,
-} from "@/shared/game/inventory";
-import { anItem } from "@/shared/game/item";
-import { bagContains, countOf, createBag } from "@/shared/game/items";
-import { permutations } from "@/shared/util/collections";
+} from "../game/inventory";
+import { anItem } from "../game/item";
+import { bagContains, countOf, createBag } from "../game/items";
+import { permutations } from "../util/collections";
 import assert from "assert";
 
 describe("Inventory helpers", () => {

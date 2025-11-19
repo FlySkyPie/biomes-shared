@@ -1,6 +1,6 @@
-import type { EntityWith } from "@/shared/ecs/gen/entities";
-import { SimpleKeyIndex } from "@/shared/ecs/key_index";
-import { generateTestId } from "@/shared/test_helpers";
+import type { EntityWith } from "../ecs/gen/entities";
+import { SimpleKeyIndex } from "../ecs/key_index";
+import { generateTestId } from "../test_helpers";
 import assert from "assert";
 
 const A_ID = generateTestId();

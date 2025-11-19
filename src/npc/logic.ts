@@ -1,6 +1,6 @@
-import { secondsSinceEpoch } from "@/shared/ecs/config";
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import { CollisionHelper } from "@/shared/game/collision";
+import { secondsSinceEpoch } from "../ecs/config";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
+import { CollisionHelper } from "../game/collision";
 import {
   add,
   anchorAndSizeToAABB,
@@ -8,37 +8,37 @@ import {
   normalizev,
   pitchAndYaw,
   scale,
-} from "@/shared/math/linear";
-import type { AABB, ReadonlyVec3 } from "@/shared/math/types";
+} from "../math/linear";
+import type { AABB, ReadonlyVec3 } from "../math/types";
 import {
   chaseAttackTargetTick,
   updateAttackTarget,
-} from "@/shared/npc/behavior/chase_attack";
-import { drownTick } from "@/shared/npc/behavior/drown";
-import { farFromHomeTick } from "@/shared/npc/behavior/far_from_home";
-import { flyTick } from "@/shared/npc/behavior/fly";
-import { meanderTick } from "@/shared/npc/behavior/meander";
-import { returnHomeTick } from "@/shared/npc/behavior/return_home";
-import { rotateTargetTick } from "@/shared/npc/behavior/rotate_target";
-import { socializeTick } from "@/shared/npc/behavior/socialize";
-import { swimTick } from "@/shared/npc/behavior/swim";
-import { getMovementTypeByNpcType, npcGlobals } from "@/shared/npc/bikkie";
-import type { Environment } from "@/shared/npc/environment";
-import type { MovementType } from "@/shared/npc/npc_types";
-import type { SimulatedNpc } from "@/shared/npc/simulated";
+} from "../npc/behavior/chase_attack";
+import { drownTick } from "../npc/behavior/drown";
+import { farFromHomeTick } from "../npc/behavior/far_from_home";
+import { flyTick } from "../npc/behavior/fly";
+import { meanderTick } from "../npc/behavior/meander";
+import { returnHomeTick } from "../npc/behavior/return_home";
+import { rotateTargetTick } from "../npc/behavior/rotate_target";
+import { socializeTick } from "../npc/behavior/socialize";
+import { swimTick } from "../npc/behavior/swim";
+import { getMovementTypeByNpcType, npcGlobals } from "../npc/bikkie";
+import type { Environment } from "../npc/environment";
+import type { MovementType } from "../npc/npc_types";
+import type { SimulatedNpc } from "../npc/simulated";
 import {
   DEFAULT_ENVIRONMENT_PARAMS,
   NPC_FLYING_ENVIRONMENT_PARAMS,
   NPC_SWIMMING_ENVIRONMENT_PARAMS,
-} from "@/shared/physics/environments";
+} from "../physics/environments";
 import {
   addForce,
   forwardWalkingForce,
   nullForce,
-} from "@/shared/physics/forces";
-import { moveBodyFluid, moveBodyWithClimbing } from "@/shared/physics/movement";
-import type { Force, HitFn } from "@/shared/physics/types";
-import { toClimbableIndex } from "@/shared/physics/utils";
+} from "../physics/forces";
+import { moveBodyFluid, moveBodyWithClimbing } from "../physics/movement";
+import type { Force, HitFn } from "../physics/types";
+import { toClimbableIndex } from "../physics/utils";
 import _ from "lodash";
 
 // The tick context that drives most of the NPCs based on their data-driven

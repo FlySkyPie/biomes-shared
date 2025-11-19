@@ -1,6 +1,6 @@
-import type { Entity } from "@/shared/ecs/gen/entities";
-import type { SimpleIndex } from "@/shared/ecs/simple_index";
-import type { BiomesId } from "@/shared/ids";
+import type { Entity } from "../ecs/gen/entities";
+import type { SimpleIndex } from "../ecs/simple_index";
+import type { BiomesId } from "../ids";
 
 export class CheckIndex implements SimpleIndex {
   private readonly contents = new Set<BiomesId>();

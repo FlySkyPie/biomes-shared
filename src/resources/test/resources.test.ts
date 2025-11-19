@@ -1,12 +1,12 @@
-import type { ResourceDeps } from "@/shared/resources/core";
+import type { ResourceDeps } from "../resources/core";
 import {
   DefaultNodeCollector,
   ResourcesBuilder,
-} from "@/shared/resources/core";
-import type { PathDef } from "@/shared/resources/path_map";
-import type { TypedResourceDeps } from "@/shared/resources/types";
-import { TypedResourcesBuilder } from "@/shared/resources/types";
-import { Latch } from "@/shared/util/async";
+} from "../resources/core";
+import type { PathDef } from "../resources/path_map";
+import type { TypedResourceDeps } from "../resources/types";
+import { TypedResourcesBuilder } from "../resources/types";
+import { Latch } from "../util/async";
 import assert from "assert";
 
 function A() {

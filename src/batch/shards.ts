@@ -1,5 +1,5 @@
-import { usingAll } from "@/shared/deletable";
-import type { Entity } from "@/shared/ecs/gen/entities";
+import { usingAll } from "../deletable";
+import type { Entity } from "../ecs/gen/entities";
 import {
   loadDiff,
   loadDye,
@@ -11,13 +11,13 @@ import {
   loadSkyOcclusion,
   loadTerrain,
   loadWater,
-} from "@/shared/game/terrain";
-import type { BiomesId } from "@/shared/ids";
-import { log } from "@/shared/logging";
-import type { AABB } from "@/shared/math/types";
-import type { Tensor } from "@/shared/wasm/tensors";
-import type { VoxelooModule } from "@/shared/wasm/types";
-import type { SparseBlock, VolumeBlock } from "@/shared/wasm/types/biomes";
+} from "../game/terrain";
+import type { BiomesId } from "../ids";
+import { log } from "../logging";
+import type { AABB } from "../math/types";
+import type { Tensor } from "../wasm/tensors";
+import type { VoxelooModule } from "../wasm/types";
+import type { SparseBlock, VolumeBlock } from "../wasm/types/biomes";
 
 const SHARD_COMPONENTS = [
   "seed",

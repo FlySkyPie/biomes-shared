@@ -1,8 +1,8 @@
 import { loadVoxeloo } from "@/server/shared/voxeloo";
-import { SHARD_SHAPE } from "@/shared/game/shard";
-import { BufferedSparseBlockU32 } from "@/shared/game/terrain/buffering/buffered_sparse_like";
-import type { VoxelooModule } from "@/shared/wasm/types";
-import type { SparseBlock } from "@/shared/wasm/types/biomes";
+import { SHARD_SHAPE } from "../game/shard";
+import { BufferedSparseBlockU32 } from "../game/terrain/buffering/buffered_sparse_like";
+import type { VoxelooModule } from "../wasm/types";
+import type { SparseBlock } from "../wasm/types/biomes";
 import assert from "assert";
 
 const FOO = 42;

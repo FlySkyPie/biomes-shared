@@ -1,4 +1,4 @@
-import type { Vec3 } from "@/shared/math/types";
+import type { Vec3 } from "../math/types";
 
 export interface IconSettings {
   cameraDir?: Vec3;

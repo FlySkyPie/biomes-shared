@@ -1,30 +1,30 @@
-import type { Item, ReadonlyItem } from "@/shared/game/item";
-import { anItem } from "@/shared/game/item";
-import { zRawItem } from "@/shared/game/raw_item";
-import type { ShardId } from "@/shared/game/shard";
+import type { Item, ReadonlyItem } from "../game/item";
+import { anItem } from "../game/item";
+import { zRawItem } from "../game/raw_item";
+import type { ShardId } from "../game/shard";
 import type {
   ItemAndCount,
   ReadonlyItemAndCount,
   SerializedItemAndCount,
-} from "@/shared/game/types";
-import { zRawItemAndCount } from "@/shared/game/types";
+} from "../game/types";
+import { zRawItemAndCount } from "../game/types";
 
-import type { BiomesId } from "@/shared/ids";
-import { INVALID_BIOMES_ID, parseBiomesId, zBiomesId } from "@/shared/ids";
-import { prepare } from "@/shared/zrpc/serde";
+import type { BiomesId } from "../ids";
+import { INVALID_BIOMES_ID, parseBiomesId, zBiomesId } from "../ids";
+import { prepare } from "../zrpc/serde";
 import { ok } from "assert";
 import { z } from "zod";
 
-export type { Item, ReadonlyItem } from "@/shared/game/item";
-export { zRawItem } from "@/shared/game/raw_item";
-export { zShardId } from "@/shared/game/shard";
-export type { ShardId } from "@/shared/game/shard";
-export { zRawItemAndCount } from "@/shared/game/types";
+export type { Item, ReadonlyItem } from "../game/item";
+export { zRawItem } from "../game/raw_item";
+export { zShardId } from "../game/shard";
+export type { ShardId } from "../game/shard";
+export { zRawItemAndCount } from "../game/types";
 export type {
   ItemAndCount,
   ReadonlyItemAndCount,
   SerializedItemAndCount,
-} from "@/shared/game/types";
+} from "../game/types";
 
 export const zItem = zRawItem;
 export const zItemAndCount = zRawItemAndCount;

@@ -1,9 +1,9 @@
-import type { ReadonlyVec3f } from "@/shared/ecs/gen/types";
+import type { ReadonlyVec3f } from "../ecs/gen/types";
 import type {
   ReadonlyAABB,
   ReadonlySphere,
   ReadonlyVec3,
-} from "@/shared/math/types";
+} from "../math/types";
 
 export type EntryDomain = ReadonlyAABB | ReadonlyVec3f;
 

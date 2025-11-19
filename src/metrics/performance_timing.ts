@@ -1,7 +1,7 @@
-import { log } from "@/shared/logging";
-import { createGauge } from "@/shared/metrics/metrics";
-import { Averager } from "@/shared/util/counters";
-import { getNowMs, getPerformance } from "@/shared/util/helpers";
+import { log } from "../logging";
+import { createGauge } from "../metrics/metrics";
+import { Averager } from "../util/counters";
+import { getNowMs, getPerformance } from "../util/helpers";
 
 // We leave async timer results out of the Performance API measure calls
 // because they add a lot of noise to the output (e.g. ~800 calls to

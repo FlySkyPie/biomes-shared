@@ -8,7 +8,7 @@ import type {
   Metrics,
   Summary,
   SummaryConfig,
-} from "@/shared/metrics/metrics";
+} from "../metrics/metrics";
 
 let promClient: any;
 function getPromClient(): any {

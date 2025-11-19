@@ -1,5 +1,5 @@
-import type { Item } from "@/shared/game/item";
-import type { ItemAndCount, ItemBag } from "@/shared/game/types";
+import type { Item } from "../game/item";
+import type { ItemAndCount, ItemBag } from "../game/types";
 import { ok } from "assert";
 
 export const defaultItemPrice = 1 as const;

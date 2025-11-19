@@ -1,10 +1,10 @@
-import type { Create, Update } from "@/shared/ecs/change";
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import type { PlaceableAnimation } from "@/shared/ecs/gen/types";
-import { getAabbForPlaceableEntity } from "@/shared/game/placeables";
-import { playerAABB } from "@/shared/game/players";
-import { discreteRotation, sizeAABB } from "@/shared/math/linear";
-import type { AABB, Vec2, Vec3 } from "@/shared/math/types";
+import type { Create, Update } from "../ecs/change";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { PlaceableAnimation } from "../ecs/gen/types";
+import { getAabbForPlaceableEntity } from "../game/placeables";
+import { playerAABB } from "../game/players";
+import { discreteRotation, sizeAABB } from "../math/linear";
+import type { AABB, Vec2, Vec3 } from "../math/types";
 
 export type EntityMotionOverrides = {
   position?: Vec3;

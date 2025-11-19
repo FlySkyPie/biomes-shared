@@ -1,5 +1,5 @@
-import type { TileKey, TilePos, TileType, TileZoom } from "@/shared/map/types";
-import { bucketURL } from "@/shared/url_types";
+import type { TileKey, TilePos, TileType, TileZoom } from "../map/types";
+import { bucketURL } from "../url_types";
 
 function tilePathPrefix() {
   return process.env.NODE_ENV === "production" ? "map/tiles" : "map/tiles_dev";

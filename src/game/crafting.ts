@@ -1,10 +1,10 @@
-import { bikkieDerived, getBiscuits } from "@/shared/bikkie/active";
-import { BikkieIds } from "@/shared/bikkie/ids";
-import type { Item } from "@/shared/ecs/gen/types";
-import { countOf } from "@/shared/game/items";
-import { getBagSpecHash } from "@/shared/game/recipes";
-import type { BiomesId } from "@/shared/ids";
-import { DefaultMap } from "@/shared/util/collections";
+import { bikkieDerived, getBiscuits } from "../bikkie/active";
+import { BikkieIds } from "../bikkie/ids";
+import type { Item } from "../ecs/gen/types";
+import { countOf } from "../game/items";
+import { getBagSpecHash } from "../game/recipes";
+import type { BiomesId } from "../ids";
+import { DefaultMap } from "../util/collections";
 
 export interface CraftingContext {
   recipe: Item;

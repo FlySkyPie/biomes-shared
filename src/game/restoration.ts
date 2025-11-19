@@ -1,25 +1,25 @@
-import type { SpecialRoles } from "@/shared/acl_types";
-import { secondsSinceEpoch } from "@/shared/ecs/config";
-import type * as ecs from "@/shared/ecs/gen/components";
+import type { SpecialRoles } from "../acl_types";
+import { secondsSinceEpoch } from "../ecs/config";
+import type * as ecs from "../ecs/gen/components";
 import type {
   AsDelta,
   EntityWith,
   ReadonlyEntityWith,
-} from "@/shared/ecs/gen/entities";
+} from "../ecs/gen/entities";
 import type {
   AclAction,
   ReadonlyAclDomain,
   ReadonlyTerrainRestorationEntry,
   TerrainRestorationEntry,
-} from "@/shared/ecs/gen/types";
-import { createComponentSelector } from "@/shared/ecs/selectors/helper";
-import type { Table } from "@/shared/ecs/table";
-import { actionAllowed } from "@/shared/game/acls";
-import { voxelIndexToPos, voxelPosToIndex } from "@/shared/game/shard";
-import type { BiomesId } from "@/shared/ids";
-import { INVALID_BIOMES_ID } from "@/shared/ids";
-import { log } from "@/shared/logging";
-import type { ReadonlyVec3 } from "@/shared/math/types";
+} from "../ecs/gen/types";
+import { createComponentSelector } from "../ecs/selectors/helper";
+import type { Table } from "../ecs/table";
+import { actionAllowed } from "../game/acls";
+import { voxelIndexToPos, voxelPosToIndex } from "../game/shard";
+import type { BiomesId } from "../ids";
+import { INVALID_BIOMES_ID } from "../ids";
+import { log } from "../logging";
+import type { ReadonlyVec3 } from "../math/types";
 import { first } from "lodash";
 
 const restorationComponents = [

@@ -1,25 +1,25 @@
-import blueprintData from "@/shared/asset_defs/gen/blueprint_data.json";
-import type { TerrainID } from "@/shared/asset_defs/terrain";
-import { BikkieIds } from "@/shared/bikkie/ids";
+import blueprintData from "../asset_defs/gen/blueprint_data.json";
+import type { TerrainID } from "../asset_defs/terrain";
+import { BikkieIds } from "../bikkie/ids";
 import {
   terrainIdToBlock,
   terrainIdToBlockOrDie,
-} from "@/shared/bikkie/terrain";
-import { using } from "@/shared/deletable";
-import { zVec2f, zVec3f } from "@/shared/ecs/gen/types";
+} from "../bikkie/terrain";
+import { using } from "../deletable";
+import { zVec2f, zVec3f } from "../ecs/gen/types";
 import {
   isomorphismForTensorEntry,
   scanGroupTensor,
   terrainIdForTensorEntry,
-} from "@/shared/game/group";
-import { anItem } from "@/shared/game/item";
+} from "../game/group";
+import { anItem } from "../game/item";
 import {
   getItemTypeId,
   itemIsOfType,
   toolForShapeId,
-} from "@/shared/game/items";
-import type { BiomesId } from "@/shared/ids";
-import type { VoxelooModule } from "@/shared/wasm/types";
+} from "../game/items";
+import type { BiomesId } from "../ids";
+import type { VoxelooModule } from "../wasm/types";
 import { ok } from "assert";
 import { z } from "zod";
 

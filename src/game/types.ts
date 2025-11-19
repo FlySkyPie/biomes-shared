@@ -1,9 +1,9 @@
-import type { Item, ReadonlyItem } from "@/shared/game/item";
-import { zItem } from "@/shared/game/item";
-import { zRawItem } from "@/shared/game/raw_item";
-import { zBiomesId } from "@/shared/ids";
-import { zVec3f } from "@/shared/math/types";
-import { zBucketedImageCloudBundle } from "@/shared/url_types";
+import type { Item, ReadonlyItem } from "../game/item";
+import { zItem } from "../game/item";
+import { zRawItem } from "../game/raw_item";
+import { zBiomesId } from "../ids";
+import { zVec3f } from "../math/types";
+import { zBucketedImageCloudBundle } from "../url_types";
 import { memoize } from "lodash";
 import { z } from "zod";
 

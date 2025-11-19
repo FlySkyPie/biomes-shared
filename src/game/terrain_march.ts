@@ -1,20 +1,20 @@
-import { terrainLifetime } from "@/shared/asset_defs/quirk_helpers";
-import type { IsomorphismResourcePaths } from "@/shared/game/resources/isomorphisms";
-import type { TerrainResourcePaths } from "@/shared/game/resources/terrain";
-import * as Shards from "@/shared/game/shard";
+import { terrainLifetime } from "../asset_defs/quirk_helpers";
+import type { IsomorphismResourcePaths } from "../game/resources/isomorphisms";
+import type { TerrainResourcePaths } from "../game/resources/terrain";
+import * as Shards from "../game/shard";
 import {
   FULL_BLOCK_ISOMORPHISM_ID,
   TerrainHelper,
-} from "@/shared/game/terrain_helper";
-import type { BiomesId } from "@/shared/ids";
-import { add, mul, normalizev, sub } from "@/shared/math/linear";
-import type { ReadonlyVec3, Vec3 } from "@/shared/math/types";
+} from "../game/terrain_helper";
+import type { BiomesId } from "../ids";
+import { add, mul, normalizev, sub } from "../math/linear";
+import type { ReadonlyVec3, Vec3 } from "../math/types";
 import type {
   TypedResourceDeps,
   TypedResources,
-} from "@/shared/resources/types";
-import { bfsVoxelsWithDiagonals } from "@/shared/util/dfs";
-import type { VoxelooModule } from "@/shared/wasm/types";
+} from "../resources/types";
+import { bfsVoxelsWithDiagonals } from "../util/dfs";
+import type { VoxelooModule } from "../wasm/types";
 
 type TerrainMarchPaths = TerrainResourcePaths & IsomorphismResourcePaths;
 type TerrainMarchDeps =

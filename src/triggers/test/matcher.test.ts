@@ -1,5 +1,5 @@
-import { matches } from "@/shared/triggers/matcher";
-import type { Matcher } from "@/shared/triggers/matcher_schema";
+import { matches } from "../triggers/matcher";
+import type { Matcher } from "../triggers/matcher_schema";
 import assert from "assert";
 
 describe("Matcher tests", () => {

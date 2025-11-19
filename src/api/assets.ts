@@ -1,13 +1,13 @@
-import type { PaletteOption } from "@/shared/asset_defs/color_palettes";
-import { isPaletteOption } from "@/shared/asset_defs/color_palettes";
-import type { CharacterWearableSlot } from "@/shared/asset_defs/wearables_list";
-import { CharacterWearableSlotIds } from "@/shared/asset_defs/wearables_list";
-import { BikkieIds } from "@/shared/bikkie/ids";
-import type { BiomesId } from "@/shared/ids";
-import { safeParseBiomesId } from "@/shared/ids";
-import { log } from "@/shared/logging";
-import { mapMap } from "@/shared/util/collections";
-import { dictToQueryString } from "@/shared/util/helpers";
+import type { PaletteOption } from "../asset_defs/color_palettes";
+import { isPaletteOption } from "../asset_defs/color_palettes";
+import type { CharacterWearableSlot } from "../asset_defs/wearables_list";
+import { CharacterWearableSlotIds } from "../asset_defs/wearables_list";
+import { BikkieIds } from "../bikkie/ids";
+import type { BiomesId } from "../ids";
+import { safeParseBiomesId } from "../ids";
+import { log } from "../logging";
+import { mapMap } from "../util/collections";
+import { dictToQueryString } from "../util/helpers";
 
 // Bumping this number implies that all assets previously generated and
 // saved/cached are now invalid.

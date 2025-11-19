@@ -1,16 +1,16 @@
-import type { Change } from "@/shared/ecs/change";
-import { Iced, Label, Position } from "@/shared/ecs/gen/components";
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import { PositionSelector } from "@/shared/ecs/gen/selectors";
-import type { EagerProposedChange, Layer } from "@/shared/ecs/layered_table";
-import { LayeredTable } from "@/shared/ecs/layered_table";
-import { MetaIndexTableImpl, VersionedTableImpl } from "@/shared/ecs/table";
+import type { Change } from "../ecs/change";
+import { Iced, Label, Position } from "../ecs/gen/components";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
+import { PositionSelector } from "../ecs/gen/selectors";
+import type { EagerProposedChange, Layer } from "../ecs/layered_table";
+import { LayeredTable } from "../ecs/layered_table";
+import { MetaIndexTableImpl, VersionedTableImpl } from "../ecs/table";
 import {
   attachTableEventRecorder,
   tableEventsTest,
-} from "@/shared/ecs/test/table.test";
-import { EntityVersionStamper } from "@/shared/ecs/version";
-import { generateTestId } from "@/shared/test_helpers";
+} from "../ecs/test/table.test";
+import { EntityVersionStamper } from "../ecs/version";
+import { generateTestId } from "../test_helpers";
 import assert from "assert";
 
 const TEST_ID_A = generateTestId();

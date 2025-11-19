@@ -1,4 +1,4 @@
-import type { Item } from "@/shared/ecs/extern";
+import type { Item } from "../ecs/extern";
 import { clamp } from "lodash";
 
 // Currently this assumes that we charge and discharge at the same rate.

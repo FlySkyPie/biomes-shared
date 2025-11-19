@@ -1,8 +1,8 @@
-import { BikkieIds } from "@/shared/bikkie/ids";
-import { anItem } from "@/shared/game/item";
-import type { BiomesId } from "@/shared/ids";
-import { INVALID_BIOMES_ID } from "@/shared/ids";
-import type { StoredTriggerDefinition } from "@/shared/triggers/schema";
+import { BikkieIds } from "../bikkie/ids";
+import { anItem } from "../game/item";
+import type { BiomesId } from "../ids";
+import { INVALID_BIOMES_ID } from "../ids";
+import type { StoredTriggerDefinition } from "../triggers/schema";
 import { ok } from "assert";
 
 export const triggerPartials = () =>

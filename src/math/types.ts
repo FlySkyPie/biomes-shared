@@ -1,4 +1,4 @@
-import type { Vec3f } from "@/shared/wasm/types/common";
+import type { Vec3f } from "../wasm/types/common";
 import { z } from "zod";
 
 export const zVec2f = z.tuple([z.number(), z.number()]);

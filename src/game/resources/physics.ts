@@ -1,20 +1,20 @@
-import { using } from "@/shared/deletable";
-import { makeDisposable } from "@/shared/disposable";
-import type { BlockResourcePaths } from "@/shared/game/resources/blocks";
-import type { FloraResourcePaths } from "@/shared/game/resources/florae";
-import type { GlassResourcePaths } from "@/shared/game/resources/glass";
-import type { ShardId } from "@/shared/game/shard";
-import { worldPos } from "@/shared/game/shard";
-import { timeCode } from "@/shared/metrics/performance_timing";
-import type { BiomesResourcesBuilder } from "@/shared/resources/biomes";
-import type { PathDef } from "@/shared/resources/path_map";
+import { using } from "../deletable";
+import { makeDisposable } from "../disposable";
+import type { BlockResourcePaths } from "../game/resources/blocks";
+import type { FloraResourcePaths } from "../game/resources/florae";
+import type { GlassResourcePaths } from "../game/resources/glass";
+import type { ShardId } from "../game/shard";
+import { worldPos } from "../game/shard";
+import { timeCode } from "../metrics/performance_timing";
+import type { BiomesResourcesBuilder } from "../resources/biomes";
+import type { PathDef } from "../resources/path_map";
 import type {
   TypedResourceDeps,
   TypedResources,
-} from "@/shared/resources/types";
-import type { Optional } from "@/shared/util/type_helpers";
-import type { VoxelooModule } from "@/shared/wasm/types";
-import type { BoxDict } from "@/shared/wasm/types/galois";
+} from "../resources/types";
+import type { Optional } from "../util/type_helpers";
+import type { VoxelooModule } from "../wasm/types";
+import type { BoxDict } from "../wasm/types/galois";
 
 interface PhysicsOnlyResourcePaths {
   "/physics/boxes": PathDef<[ShardId], Optional<BoxDict>>;

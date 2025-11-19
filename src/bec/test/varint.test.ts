@@ -11,7 +11,7 @@ import {
   lengthSignedVarint64,
   lengthUnsignedVarint32,
   lengthUnsignedVarint64,
-} from "@/shared/bec/varint";
+} from "../bec/varint";
 import assert from "assert";
 
 describe("Test varint", () => {

@@ -1,10 +1,10 @@
-import { DeletableScope } from "@/shared/deletable";
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import { SHARD_SHAPE } from "@/shared/game/shard";
-import { lazyLoadBlockWrapper } from "@/shared/wasm/biomes";
-import { Tensor } from "@/shared/wasm/tensors";
-import type { VoxelooModule } from "@/shared/wasm/types";
-import type { SparseBlock, VolumeBlock } from "@/shared/wasm/types/biomes";
+import { DeletableScope } from "../deletable";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
+import { SHARD_SHAPE } from "../game/shard";
+import { lazyLoadBlockWrapper } from "../wasm/biomes";
+import { Tensor } from "../wasm/tensors";
+import type { VoxelooModule } from "../wasm/types";
+import type { SparseBlock, VolumeBlock } from "../wasm/types/biomes";
 
 export function loadSeed(voxeloo: VoxelooModule, entity: ReadonlyEntity) {
   return lazyLoadBlockWrapper(

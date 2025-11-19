@@ -3,24 +3,24 @@ import type {
   ProposedChange,
   ProposedDelete,
   ProposedUpdate,
-} from "@/shared/ecs/change";
+} from "../ecs/change";
 import {
   applyProposedChange,
   changedBiomesId,
   mergeChange,
-} from "@/shared/ecs/change";
-import type { ComponentName, ReadonlyEntity } from "@/shared/ecs/gen/entities";
+} from "../ecs/change";
+import type { ComponentName, ReadonlyEntity } from "../ecs/gen/entities";
 import type {
   DeltaSinceToken,
   EntityState,
   VersionedTable,
   VersionedTableEvents,
-} from "@/shared/ecs/table";
-import { exportEntity } from "@/shared/ecs/table";
-import { EmitterSubscription } from "@/shared/events";
-import { type BiomesId } from "@/shared/ids";
-import { DefaultMap, MultiMap, mapMap } from "@/shared/util/collections";
-import { getNowMs } from "@/shared/util/helpers";
+} from "../ecs/table";
+import { exportEntity } from "../ecs/table";
+import { EmitterSubscription } from "../events";
+import { type BiomesId } from "../ids";
+import { DefaultMap, MultiMap, mapMap } from "../util/collections";
+import { getNowMs } from "../util/helpers";
 import { ok } from "assert";
 import { EventEmitter } from "events";
 import type TypedEventEmitter from "typed-emitter";

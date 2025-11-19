@@ -1,10 +1,10 @@
 // GENERATED: This file is generated from components.ts.j2. Do not modify directly.
 // Content Hash: a56cf5c56038634189cb82f444855a75
 
-import * as t from "@/shared/ecs/gen/types";
-import { cloneDeepWithItems } from "@/shared/game/item";
-import { BiomesId } from "@/shared/ids";
-import { PathDef } from "@/shared/resources/path_map";
+import * as t from "../ecs/gen/types";
+import { cloneDeepWithItems } from "../game/item";
+import { BiomesId } from "../ids";
+import { PathDef } from "../resources/path_map";
 
 // =====================
 // Component definitions

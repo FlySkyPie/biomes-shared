@@ -1,5 +1,5 @@
-import type { AABB, ReadonlyVec3, Vec3 } from "@/shared/math/types";
-import type { DeepReadonly } from "@/shared/util/type_helpers";
+import type { AABB, ReadonlyVec3, Vec3 } from "../math/types";
+import type { DeepReadonly } from "../util/type_helpers";
 
 export type Body = { aabb: AABB; velocity: ReadonlyVec3 };
 

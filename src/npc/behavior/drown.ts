@@ -1,12 +1,12 @@
 // Logic shared by all muckers.
 
-import { secondsSinceEpoch } from "@/shared/ecs/config";
-import { CollisionHelper } from "@/shared/game/collision";
-import { centerAABB } from "@/shared/math/linear";
-import type { AABB } from "@/shared/math/types";
-import type { NpcTickResourcePaths } from "@/shared/npc/environment";
-import type { SimulatedNpc } from "@/shared/npc/simulated";
-import type { TypedResources } from "@/shared/resources/types";
+import { secondsSinceEpoch } from "../ecs/config";
+import { CollisionHelper } from "../game/collision";
+import { centerAABB } from "../math/linear";
+import type { AABB } from "../math/types";
+import type { NpcTickResourcePaths } from "../npc/environment";
+import type { SimulatedNpc } from "../npc/simulated";
+import type { TypedResources } from "../resources/types";
 import { z } from "zod";
 
 export const zDrownComponent = z.object({

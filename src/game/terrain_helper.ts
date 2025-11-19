@@ -1,44 +1,44 @@
 import { positionHash } from "@/cayley/graphics/utils";
-import { terrainCollides } from "@/shared/asset_defs/quirk_helpers";
-import type { Isomorphism } from "@/shared/asset_defs/shapes";
-import type { TerrainID } from "@/shared/asset_defs/terrain";
-import { using } from "@/shared/deletable";
-import type { ShardId } from "@/shared/ecs/gen/types";
+import { terrainCollides } from "../asset_defs/quirk_helpers";
+import type { Isomorphism } from "../asset_defs/shapes";
+import type { TerrainID } from "../asset_defs/terrain";
+import { using } from "../deletable";
+import type { ShardId } from "../ecs/gen/types";
 import {
   isBlockId,
   isFloraId,
   toBlockId,
   toFloraId,
   toShapeId,
-} from "@/shared/game/ids";
+} from "../game/ids";
 import type {
   BlockResourceDeps,
   BlockResources,
-} from "@/shared/game/resources/blocks";
-import type { IsomorphismResourcePaths } from "@/shared/game/resources/isomorphisms";
-import type { LightingResourcePaths } from "@/shared/game/resources/light";
+} from "../game/resources/blocks";
+import type { IsomorphismResourcePaths } from "../game/resources/isomorphisms";
+import type { LightingResourcePaths } from "../game/resources/light";
 import type {
   TerrainResourcePaths,
   TerrainResources,
-} from "@/shared/game/resources/terrain";
+} from "../game/resources/terrain";
 import {
   blockPos,
   shardAlign,
   shardToVoxelPos,
   voxelShard,
   voxelToShardPos,
-} from "@/shared/game/shard";
-import { add, containsAABB, sub } from "@/shared/math/linear";
-import type { ReadonlyAABB, ReadonlyVec3 } from "@/shared/math/types";
+} from "../game/shard";
+import { add, containsAABB, sub } from "../math/linear";
+import type { ReadonlyAABB, ReadonlyVec3 } from "../math/types";
 import type {
   TypedResourceDeps,
   TypedResources,
-} from "@/shared/resources/types";
-import type { Optional } from "@/shared/util/type_helpers";
-import { loadBlockWrapper } from "@/shared/wasm/biomes";
-import type { DataType, Tensor } from "@/shared/wasm/tensors";
-import type { VoxelooModule } from "@/shared/wasm/types";
-import type { VolumeBlock } from "@/shared/wasm/types/biomes";
+} from "../resources/types";
+import type { Optional } from "../util/type_helpers";
+import { loadBlockWrapper } from "../wasm/biomes";
+import type { DataType, Tensor } from "../wasm/tensors";
+import type { VoxelooModule } from "../wasm/types";
+import type { VolumeBlock } from "../wasm/types/biomes";
 
 export type ShardIndex<T> = (shardId: ShardId) => T | undefined;
 type TerrainHelperResourcePaths = TerrainResourcePaths &

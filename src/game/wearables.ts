@@ -1,8 +1,8 @@
-import type { WearableSlot } from "@/shared/bikkie/ids";
-import { BikkieIds, WEARABLE_SLOTS } from "@/shared/bikkie/ids";
-import type { Biscuit } from "@/shared/bikkie/schema/attributes";
-import type { Item } from "@/shared/ecs/gen/types";
-import { lazy } from "@/shared/util/lazy";
+import type { WearableSlot } from "../bikkie/ids";
+import { BikkieIds, WEARABLE_SLOTS } from "../bikkie/ids";
+import type { Biscuit } from "../bikkie/schema/attributes";
+import type { Item } from "../ecs/gen/types";
+import { lazy } from "../util/lazy";
 
 const WEARABLE_ATTRIBUTE = lazy(
   () =>

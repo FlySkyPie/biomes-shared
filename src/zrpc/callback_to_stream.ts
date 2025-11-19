@@ -1,4 +1,4 @@
-import { ConditionVariable } from "@/shared/util/async";
+import { ConditionVariable } from "../util/async";
 
 export class StreamEof {
   constructor(public readonly error?: any) {}

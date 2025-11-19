@@ -1,5 +1,5 @@
-import type { BiomesId } from "@/shared/ids";
-import { jsonPostNoBody } from "@/shared/util/fetch_helpers";
+import type { BiomesId } from "../ids";
+import { jsonPostNoBody } from "../util/fetch_helpers";
 import { ok } from "assert";
 import { isFunction } from "lodash";
 import * as z from "zod";

@@ -1,11 +1,11 @@
-import { BikkieIds, ITEM_TYPES, WEARABLE_SLOTS } from "@/shared/bikkie/ids";
-import type { Biscuit } from "@/shared/bikkie/schema/attributes";
+import { BikkieIds, ITEM_TYPES, WEARABLE_SLOTS } from "../bikkie/ids";
+import type { Biscuit } from "../bikkie/schema/attributes";
 import type {
   Item,
   ItemAndCount,
   ReadonlyItem,
   ReadonlyItemAndCount,
-} from "@/shared/ecs/extern";
+} from "../ecs/extern";
 import type {
   Inventory,
   ReadonlyInventory,
@@ -13,7 +13,7 @@ import type {
   ReadonlyWearing,
   SelectedItem,
   Wearing,
-} from "@/shared/ecs/gen/components";
+} from "../ecs/gen/components";
 import type {
   ItemBag,
   ItemBagReference,
@@ -23,8 +23,8 @@ import type {
   ReadonlyItemBag,
   ReadonlyItemContainer,
   ReadonlyOwnedItemReference,
-} from "@/shared/ecs/gen/types";
-import { anItem, cloneDeepWithItems } from "@/shared/game/item";
+} from "../ecs/gen/types";
+import { anItem, cloneDeepWithItems } from "../game/item";
 import {
   addToBag,
   bagCount,
@@ -37,11 +37,11 @@ import {
   getBagItemByRef,
   getContainerItemByRef,
   itemIsOfType,
-} from "@/shared/game/items";
-import type { BiomesId } from "@/shared/ids";
-import { bigIntMax, bigIntMin } from "@/shared/util/bigint";
-import { DefaultMap } from "@/shared/util/collections";
-import { assertNever } from "@/shared/util/type_helpers";
+} from "../game/items";
+import type { BiomesId } from "../ids";
+import { bigIntMax, bigIntMin } from "../util/bigint";
+import { DefaultMap } from "../util/collections";
+import { assertNever } from "../util/type_helpers";
 import { compact } from "lodash";
 
 export const PLAYER_INVENTORY_SLOTS = 25;

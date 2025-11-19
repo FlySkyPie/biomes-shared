@@ -1,6 +1,6 @@
-import { zItemAndCount, zLifetimeStatsType } from "@/shared/ecs/gen/types";
-import { zItem } from "@/shared/game/item";
-import { zCameraMode } from "@/shared/game/types";
+import { zItemAndCount, zLifetimeStatsType } from "../ecs/gen/types";
+import { zItem } from "../game/item";
+import { zCameraMode } from "../game/types";
 import {
   blueprintIdSymbol,
   cameraModeSymbol,
@@ -11,11 +11,11 @@ import {
   seedIdSymbol,
   shapeStringSymbol,
   zBagAsString,
-} from "@/shared/game/zod_symbols";
-import type { BiomesId } from "@/shared/ids";
-import { zBiomesId } from "@/shared/ids";
-import { zVec3f } from "@/shared/math/types";
-import { zPostTaggedObject } from "@/shared/types";
+} from "../game/zod_symbols";
+import type { BiomesId } from "../ids";
+import { zBiomesId } from "../ids";
+import { zVec3f } from "../math/types";
+import { zPostTaggedObject } from "../types";
 import type { ZodType, ZodTypeAny } from "zod";
 import { z } from "zod";
 

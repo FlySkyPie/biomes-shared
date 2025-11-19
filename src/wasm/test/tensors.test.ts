@@ -1,8 +1,8 @@
 import wasmLoader from "@/gen/shared/cpp_ext/voxeloo-simd/wasm";
-import { using } from "@/shared/deletable";
-import { makeWasmMemory } from "@/shared/wasm/memory";
-import { Tensor, TensorUpdate } from "@/shared/wasm/tensors";
-import type { VoxelooModule } from "@/shared/wasm/types";
+import { using } from "../deletable";
+import { makeWasmMemory } from "../wasm/memory";
+import { Tensor, TensorUpdate } from "../wasm/tensors";
+import type { VoxelooModule } from "../wasm/types";
 import assert from "assert";
 import { readFile } from "fs/promises";
 import { isEqual } from "lodash";

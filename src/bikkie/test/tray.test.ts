@@ -1,17 +1,17 @@
-import { bakeAttributes, makeAttributeType } from "@/shared/bikkie/attributes";
-import type { SchemaPathsOf } from "@/shared/bikkie/core";
-import { Bikkie, normalizeToSchema } from "@/shared/bikkie/core";
-import { bikkieNumber, bikkieString } from "@/shared/bikkie/schema/types";
-import type { BiscuitDefinition } from "@/shared/bikkie/tray";
+import { bakeAttributes, makeAttributeType } from "../bikkie/attributes";
+import type { SchemaPathsOf } from "../bikkie/core";
+import { Bikkie, normalizeToSchema } from "../bikkie/core";
+import { bikkieNumber, bikkieString } from "../bikkie/schema/types";
+import type { BiscuitDefinition } from "../bikkie/tray";
 import {
   BiscuitTray,
   createTrayMetadata,
   zEncodedBiscuitTray,
-} from "@/shared/bikkie/tray";
-import type { BiomesId } from "@/shared/ids";
-import { definedOrThrow } from "@/shared/util/helpers";
-import { makeZodType } from "@/shared/zrpc/custom_types";
-import { zrpcWebDeserialize, zrpcWebSerialize } from "@/shared/zrpc/serde";
+} from "../bikkie/tray";
+import type { BiomesId } from "../ids";
+import { definedOrThrow } from "../util/helpers";
+import { makeZodType } from "../zrpc/custom_types";
+import { zrpcWebDeserialize, zrpcWebSerialize } from "../zrpc/serde";
 import assert from "assert";
 
 export const migratedString = makeAttributeType({

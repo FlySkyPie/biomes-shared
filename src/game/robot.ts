@@ -1,15 +1,15 @@
-import { attribs } from "@/shared/bikkie/schema/attributes";
-import { secondsSinceEpoch } from "@/shared/ecs/config";
+import { attribs } from "../bikkie/schema/attributes";
+import { secondsSinceEpoch } from "../ecs/config";
 import type {
   ReadonlyContainerInventory,
   RobotComponent,
-} from "@/shared/ecs/gen/components";
+} from "../ecs/gen/components";
 import type {
   ItemAndCount,
   ReadonlyItemAndCount,
-} from "@/shared/ecs/gen/types";
-import { countOf } from "@/shared/game/items";
-import type { AABB } from "@/shared/math/types";
+} from "../ecs/gen/types";
+import { countOf } from "../game/items";
+import type { AABB } from "../math/types";
 
 export type RobotParams = {
   upkeepFactor: number;

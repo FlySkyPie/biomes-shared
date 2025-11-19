@@ -1,7 +1,7 @@
 // Base ACL functions to avoid circular deps
 
-import type { AclAction, ReadonlyAcl } from "@/shared/ecs/gen/types";
-import type { BiomesId } from "@/shared/ids";
+import type { AclAction, ReadonlyAcl } from "../ecs/gen/types";
+import type { BiomesId } from "../ids";
 
 export type ReadonlyIndexedAcl = ReadonlyAcl & {
   id?: BiomesId;

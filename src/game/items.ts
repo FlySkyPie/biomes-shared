@@ -1,13 +1,13 @@
-import type { ShapeID } from "@/shared/asset_defs/shapes";
-import { getShapeID } from "@/shared/asset_defs/shapes";
-import { bikkieDerived, getBiscuits } from "@/shared/bikkie/active";
-import { ITEM_TYPES } from "@/shared/bikkie/ids";
-import { attribs } from "@/shared/bikkie/schema/attributes";
+import type { ShapeID } from "../asset_defs/shapes";
+import { getShapeID } from "../asset_defs/shapes";
+import { bikkieDerived, getBiscuits } from "../bikkie/active";
+import { ITEM_TYPES } from "../bikkie/ids";
+import { attribs } from "../bikkie/schema/attributes";
 import type {
   ItemAndCount,
   ReadonlyItem,
   ReadonlyItemAndCount,
-} from "@/shared/ecs/extern";
+} from "../ecs/extern";
 import type {
   ItemAssignment,
   ItemAssignmentReference,
@@ -23,25 +23,25 @@ import type {
   ReadonlyItemContainer,
   ReadonlyItemSet,
   ReadonlyPricedItemContainer,
-} from "@/shared/ecs/gen/types";
-import type { BagSpec } from "@/shared/game/bag_spec";
-import type { TakeOptions } from "@/shared/game/inventory";
-import type { Item, ItemPayload } from "@/shared/game/item";
-import { anItem } from "@/shared/game/item";
+} from "../ecs/gen/types";
+import type { BagSpec } from "../game/bag_spec";
+import type { TakeOptions } from "../game/inventory";
+import type { Item, ItemPayload } from "../game/item";
+import { anItem } from "../game/item";
 import type {
   LootProbability,
   LootTable,
   LootTableSlot,
-} from "@/shared/game/item_specs";
-import { zLootProbability } from "@/shared/game/item_specs";
-import type { RawItem } from "@/shared/game/raw_item";
-import type { BiomesId } from "@/shared/ids";
-import { parseBiomesId } from "@/shared/ids";
-import type { GameStateContext } from "@/shared/loot_tables/indexing";
-import { rollSlottedProbabilityTable } from "@/shared/loot_tables/probability_table";
-import { mapMap } from "@/shared/util/collections";
-import { removeFalsyInPlace } from "@/shared/util/object";
-import { assertNever } from "@/shared/util/type_helpers";
+} from "../game/item_specs";
+import { zLootProbability } from "../game/item_specs";
+import type { RawItem } from "../game/raw_item";
+import type { BiomesId } from "../ids";
+import { parseBiomesId } from "../ids";
+import type { GameStateContext } from "../loot_tables/indexing";
+import { rollSlottedProbabilityTable } from "../loot_tables/probability_table";
+import { mapMap } from "../util/collections";
+import { removeFalsyInPlace } from "../util/object";
+import { assertNever } from "../util/type_helpers";
 import { ok } from "assert";
 import { flatMap, isEqual, minBy, some, sortBy } from "lodash";
 import { ZodEnum } from "zod";

@@ -1,4 +1,4 @@
-import { zAnyBinaryAttribute } from "@/shared/bikkie/schema/binary";
+import { zAnyBinaryAttribute } from "../bikkie/schema/binary";
 import { z } from "zod";
 
 export const zAsset = z.object({

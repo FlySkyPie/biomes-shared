@@ -1,8 +1,8 @@
 import type {
   AnyBakedBikkieAttributes,
   BikkieAttribute,
-} from "@/shared/bikkie/attributes";
-import type { BiomesId } from "@/shared/ids";
+} from "../bikkie/attributes";
+import type { BiomesId } from "../ids";
 import { ok } from "assert";
 import { mapValues, uniq } from "lodash";
 import type { z } from "zod";

@@ -1,7 +1,7 @@
-import type { ItemBag, ReadonlyItemBag } from "@/shared/ecs/gen/types";
-import { deserializeItemBag, serializeItemBag } from "@/shared/ecs/gen/types";
-import type { BagSpec } from "@/shared/game/bag_spec";
-import { bagSpecToBag, bagToBagSpec } from "@/shared/game/items";
+import type { ItemBag, ReadonlyItemBag } from "../ecs/gen/types";
+import { deserializeItemBag, serializeItemBag } from "../ecs/gen/types";
+import type { BagSpec } from "../game/bag_spec";
+import { bagSpecToBag, bagToBagSpec } from "../game/items";
 
 export function itemBagToString(bag: ReadonlyItemBag): string {
   return JSON.stringify(serializeItemBag(bag));

@@ -1,19 +1,19 @@
-import { BikkieIds } from "@/shared/bikkie/ids";
-import { type ReadonlyWorldMetadata } from "@/shared/ecs/gen/components";
+import { BikkieIds } from "../bikkie/ids";
+import { type ReadonlyWorldMetadata } from "../ecs/gen/components";
 import {
   CollideableSelector,
   NpcSelector,
   PlayerSelector,
-} from "@/shared/ecs/gen/selectors";
-import { SpatialIndex } from "@/shared/ecs/spatial/spatial_index";
-import type { Table } from "@/shared/ecs/table";
-import type { IndexedEcsResourcePaths } from "@/shared/game/ecs_indexed_resources";
-import type { EcsResourcePaths } from "@/shared/game/ecs_resources";
-import type { PhysicsResourcePaths } from "@/shared/game/resources/physics";
-import type { TerrainResourcePaths } from "@/shared/game/resources/terrain";
-import type { WaterResourcePaths } from "@/shared/game/resources/water";
-import type { TypedResources } from "@/shared/resources/types";
-import type { VoxelooModule } from "@/shared/wasm/types";
+} from "../ecs/gen/selectors";
+import { SpatialIndex } from "../ecs/spatial/spatial_index";
+import type { Table } from "../ecs/table";
+import type { IndexedEcsResourcePaths } from "../game/ecs_indexed_resources";
+import type { EcsResourcePaths } from "../game/ecs_resources";
+import type { PhysicsResourcePaths } from "../game/resources/physics";
+import type { TerrainResourcePaths } from "../game/resources/terrain";
+import type { WaterResourcePaths } from "../game/resources/water";
+import type { TypedResources } from "../resources/types";
+import type { VoxelooModule } from "../wasm/types";
 
 export type NpcTickResourcePaths = TerrainResourcePaths &
   PhysicsResourcePaths &

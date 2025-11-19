@@ -1,4 +1,4 @@
-import type { SpecialRoles } from "@/shared/acl_types";
+import type { SpecialRoles } from "../acl_types";
 
 const nonEmployeeRoles = new Set(["groundskeeper", "farmingAdmin"]);
 

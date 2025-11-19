@@ -1,8 +1,8 @@
-import { SpatialIndex } from "@/shared/ecs/spatial/spatial_index";
-import { SHARD_DIM, shardEncode } from "@/shared/game/shard";
-import type { BiomesId } from "@/shared/ids";
-import { length } from "@/shared/math/linear";
-import type { Vec3 } from "@/shared/math/types";
+import { SpatialIndex } from "../ecs/spatial/spatial_index";
+import { SHARD_DIM, shardEncode } from "../game/shard";
+import type { BiomesId } from "../ids";
+import { length } from "../math/linear";
+import type { Vec3 } from "../math/types";
 import assert from "assert";
 
 function makeIdGenerator() {

@@ -1,6 +1,6 @@
-import type { TerrainID } from "@/shared/asset_defs/terrain";
-import { scanGroupTensor, terrainIdForTensorEntry } from "@/shared/game/group";
-import type { GroupTensor } from "@/shared/wasm/types/galois";
+import type { TerrainID } from "../asset_defs/terrain";
+import { scanGroupTensor, terrainIdForTensorEntry } from "../game/group";
+import type { GroupTensor } from "../wasm/types/galois";
 
 export function groupTensorValueCounts(tensor: GroupTensor) {
   const map = new Map<TerrainID, number>();

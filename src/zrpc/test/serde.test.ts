@@ -2,7 +2,7 @@ import {
   prepare,
   zrpcWebDeserialize,
   zrpcWebSerialize,
-} from "@/shared/zrpc/serde";
+} from "../zrpc/serde";
 import assert from "assert";
 import { z } from "zod";
 

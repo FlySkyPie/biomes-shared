@@ -1,8 +1,8 @@
-import { BikkieRuntime } from "@/shared/bikkie/active";
-import type { Biscuit } from "@/shared/bikkie/schema/attributes";
-import { bikkie } from "@/shared/bikkie/schema/biomes";
-import type { BiomesId } from "@/shared/ids";
-import { INVALID_BIOMES_ID } from "@/shared/ids";
+import { BikkieRuntime } from "../bikkie/active";
+import type { Biscuit } from "../bikkie/schema/attributes";
+import { bikkie } from "../bikkie/schema/biomes";
+import type { BiomesId } from "../ids";
+import { INVALID_BIOMES_ID } from "../ids";
 import assert from "assert";
 
 const ID_A = 1 as BiomesId;

@@ -1,11 +1,11 @@
-import shaperDefs from "@/shared/asset_defs/gen/shapers.json";
+import shaperDefs from "../asset_defs/gen/shapers.json";
 import {
   isomorphismShape,
   type Isomorphism,
   type ShapeID,
-} from "@/shared/asset_defs/shapes";
-import type { Vec2 } from "@/shared/math/types";
-import { flatten } from "@/shared/util/collections";
+} from "../asset_defs/shapes";
+import type { Vec2 } from "../math/types";
+import { flatten } from "../util/collections";
 import * as z from "zod";
 
 export type ShaperName = keyof typeof shaperDefs;

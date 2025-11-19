@@ -1,12 +1,12 @@
 import { z } from "zod";
-import { zBiomesId } from "@/shared/ids";
+import { zBiomesId } from "../ids";
 import type {
   SlottedProbabilityTable,
   SlottedProbabilityTableEntry,
-} from "@/shared/loot_tables/probability_table";
-import { zGameStatePredicate } from "@/shared/loot_tables/predicates";
-import type { BagSpec } from "@/shared/game/bag_spec";
-import { zBagSpec } from "@/shared/game/bag_spec";
+} from "../loot_tables/probability_table";
+import { zGameStatePredicate } from "../loot_tables/predicates";
+import type { BagSpec } from "../game/bag_spec";
+import { zBagSpec } from "../game/bag_spec";
 
 export const zLootTableSlot = z.enum(["seedBlock"]).optional();
 export type LootTableSlot = z.infer<typeof zLootTableSlot>;

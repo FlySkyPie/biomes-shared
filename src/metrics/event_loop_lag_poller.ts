@@ -1,6 +1,6 @@
-import type { Histogram } from "@/shared/metrics/metrics";
-import { createHistogram, exponentialBuckets } from "@/shared/metrics/metrics";
-import { getNowMs } from "@/shared/util/helpers";
+import type { Histogram } from "../metrics/metrics";
+import { createHistogram, exponentialBuckets } from "../metrics/metrics";
+import { getNowMs } from "../util/helpers";
 
 // Generates metrics similar to prom-client's built-in
 // nodejs_eventloop_lag_seconds. Instead of being based off of Node's

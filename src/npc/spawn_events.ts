@@ -1,6 +1,6 @@
-import { zTerrainName } from "@/shared/asset_defs/terrain";
-import type { Vec3 } from "@/shared/math/types";
-import { ensureUniqueValues } from "@/shared/npc/config_helpers";
+import { zTerrainName } from "../asset_defs/terrain";
+import type { Vec3 } from "../math/types";
+import { ensureUniqueValues } from "../npc/config_helpers";
 import * as z from "zod";
 
 function numericalConstraint(

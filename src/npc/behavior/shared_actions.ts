@@ -1,6 +1,6 @@
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import type { BoxesIndex } from "@/shared/game/collision";
-import { CollisionHelper } from "@/shared/game/collision";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { BoxesIndex } from "../game/collision";
+import { CollisionHelper } from "../game/collision";
 import {
   add,
   centerAABB,
@@ -13,12 +13,12 @@ import {
   sub,
   volumeAABB,
   zeroVector,
-} from "@/shared/math/linear";
-import type { AABB, ReadonlyVec3, Vec3 } from "@/shared/math/types";
-import { getNearestPlayer } from "@/shared/npc/behavior/chase_attack";
-import type { Environment } from "@/shared/npc/environment";
-import type { SimulatedNpc } from "@/shared/npc/simulated";
-import type { Optional } from "@/shared/util/type_helpers";
+} from "../math/linear";
+import type { AABB, ReadonlyVec3, Vec3 } from "../math/types";
+import { getNearestPlayer } from "../npc/behavior/chase_attack";
+import type { Environment } from "../npc/environment";
+import type { SimulatedNpc } from "../npc/simulated";
+import type { Optional } from "../util/type_helpers";
 
 export function towardsCurrentDirection({
   npc,

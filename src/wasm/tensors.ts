@@ -1,10 +1,10 @@
-import { using, usingAll } from "@/shared/deletable";
-import type { ReadonlyVec3, Vec3 } from "@/shared/math/types";
-import { Sparse3 } from "@/shared/util/sparse";
-import { makeDynamicBuffer } from "@/shared/wasm/buffers";
-import type { VoxelooModule } from "@/shared/wasm/types";
-import type { Vec3i } from "@/shared/wasm/types/common";
-import type { CppTensor } from "@/shared/wasm/types/tensors";
+import { using, usingAll } from "../deletable";
+import type { ReadonlyVec3, Vec3 } from "../math/types";
+import { Sparse3 } from "../util/sparse";
+import { makeDynamicBuffer } from "../wasm/buffers";
+import type { VoxelooModule } from "../wasm/types";
+import type { Vec3i } from "../wasm/types/common";
+import type { CppTensor } from "../wasm/types/tensors";
 import assert, { ok } from "assert";
 
 const CONSTRUCTORS = {

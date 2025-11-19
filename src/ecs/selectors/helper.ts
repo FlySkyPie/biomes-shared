@@ -1,24 +1,24 @@
-import { CheckIndex } from "@/shared/ecs/check_index";
-import { Entity } from "@/shared/ecs/gen/entities";
-import type { KeyFn, KeyIndex } from "@/shared/ecs/key_index";
-import { KeyIndexQuery, SimpleKeyIndex } from "@/shared/ecs/key_index";
+import { CheckIndex } from "../ecs/check_index";
+import { Entity } from "../ecs/gen/entities";
+import type { KeyFn, KeyIndex } from "../ecs/key_index";
+import { KeyIndexQuery, SimpleKeyIndex } from "../ecs/key_index";
 import {
   ComponentMultiQuery,
   ComponentPointQuery,
-} from "@/shared/ecs/selectors/components";
-import type { SimpleIndex } from "@/shared/ecs/simple_index";
-import { SimpleIndexQuery } from "@/shared/ecs/simple_index";
+} from "../ecs/selectors/components";
+import type { SimpleIndex } from "../ecs/simple_index";
+import { SimpleIndexQuery } from "../ecs/simple_index";
 import {
   SpatialIndex,
   SpatialIndexQuery,
-} from "@/shared/ecs/spatial/spatial_index";
-import type { SpatialQueryOptions } from "@/shared/ecs/spatial/types";
-import type { BiomesId } from "@/shared/ids";
+} from "../ecs/spatial/spatial_index";
+import type { SpatialQueryOptions } from "../ecs/spatial/types";
+import type { BiomesId } from "../ids";
 import type {
   ReadonlyAABB,
   ReadonlySphere,
   ReadonlyVec3,
-} from "@/shared/math/types";
+} from "../math/types";
 
 export interface SpecifiedComponentSelector<
   I extends string,

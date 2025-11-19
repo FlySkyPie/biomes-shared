@@ -1,6 +1,6 @@
-import { add, add2, sub, sub2 } from "@/shared/math/linear";
-import type { ReadonlyVec2, ReadonlyVec3 } from "@/shared/math/types";
-import { DefaultMap } from "@/shared/util/collections";
+import { add, add2, sub, sub2 } from "../math/linear";
+import type { ReadonlyVec2, ReadonlyVec3 } from "../math/types";
+import { DefaultMap } from "../util/collections";
 import { ok } from "assert";
 
 export class Sparse2<T> {

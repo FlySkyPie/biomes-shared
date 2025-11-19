@@ -1,4 +1,4 @@
-import { createCounter } from "@/shared/metrics/metrics";
+import { createCounter } from "../metrics/metrics";
 
 const catchUpTicks = createCounter({
   name: "game:loop:catchupTicks",

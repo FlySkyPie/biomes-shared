@@ -1,15 +1,15 @@
 // GENERATED: This file is generated from delta.ts.j2. Do not modify directly.
 // Content Hash: 15fdd94f6dc13b117b0832f1108b78d3
 
-import * as c from "@/shared/ecs/gen/components";
+import * as c from "../ecs/gen/components";
 import {
   AsDelta,
   COMPONENT_PROP_NAME_TO_ID,
   Entity,
   ReadonlyEntity,
-} from "@/shared/ecs/gen/entities";
-import { BiomesId } from "@/shared/ids";
-import { removeNilishInPlace } from "@/shared/util/object";
+} from "../ecs/gen/entities";
+import { BiomesId } from "../ids";
+import { removeNilishInPlace } from "../util/object";
 import { entriesIn } from "lodash";
 
 export type RawDelta = Omit<AsDelta<Entity>, "id">;

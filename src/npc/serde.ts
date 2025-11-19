@@ -1,12 +1,12 @@
-import { log } from "@/shared/logging";
-import { zChaseAttackComponent } from "@/shared/npc/behavior/chase_attack";
-import { zDamageReactionComponent } from "@/shared/npc/behavior/damage_reaction";
-import { zDrownComponent } from "@/shared/npc/behavior/drown";
-import { zFarFromHomeComponent } from "@/shared/npc/behavior/far_from_home";
-import { zMeanderComponent } from "@/shared/npc/behavior/meander";
-import { zReturnHomeComponent } from "@/shared/npc/behavior/return_home";
-import { zRotateTargetComponent } from "@/shared/npc/behavior/rotate_target";
-import { zSocializeComponent } from "@/shared/npc/behavior/socialize";
+import { log } from "../logging";
+import { zChaseAttackComponent } from "../npc/behavior/chase_attack";
+import { zDamageReactionComponent } from "../npc/behavior/damage_reaction";
+import { zDrownComponent } from "../npc/behavior/drown";
+import { zFarFromHomeComponent } from "../npc/behavior/far_from_home";
+import { zMeanderComponent } from "../npc/behavior/meander";
+import { zReturnHomeComponent } from "../npc/behavior/return_home";
+import { zRotateTargetComponent } from "../npc/behavior/rotate_target";
+import { zSocializeComponent } from "../npc/behavior/socialize";
 import { pack, unpack } from "msgpackr";
 import { z } from "zod";
 

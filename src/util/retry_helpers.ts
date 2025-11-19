@@ -1,5 +1,5 @@
-import { log } from "@/shared/logging";
-import { sleep } from "@/shared/util/async";
+import { log } from "../logging";
+import { sleep } from "../util/async";
 
 export interface BackoffDelayConfig {
   baseMs: number;

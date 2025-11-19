@@ -1,4 +1,4 @@
-import type { ReadonlyVec3f, ReadonlyVec4f } from "@/shared/ecs/gen/types";
+import type { ReadonlyVec3f, ReadonlyVec4f } from "../ecs/gen/types";
 
 export function numberToRGBA(color: number): ReadonlyVec4f {
   return [

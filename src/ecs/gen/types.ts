@@ -1,13 +1,13 @@
 // GENERATED: This file is generated from types.ts.j2. Do not modify directly.
 // Content Hash: aa9659702466800f0ad62ba9d57633dc
 
-export type { Item, ReadonlyItem } from "@/shared/ecs/extern";
+export type { Item, ReadonlyItem } from "../ecs/extern";
 export {
   zItem,
   defaultItem,
   serializeItem,
   deserializeItem,
-} from "@/shared/ecs/extern";
+} from "../ecs/extern";
 import {
   Item,
   ReadonlyItem,
@@ -15,14 +15,14 @@ import {
   defaultItem,
   serializeItem,
   deserializeItem,
-} from "@/shared/ecs/extern";
-export type { ShardId, ReadonlyShardId } from "@/shared/ecs/extern";
+} from "../ecs/extern";
+export type { ShardId, ReadonlyShardId } from "../ecs/extern";
 export {
   zShardId,
   defaultShardId,
   serializeShardId,
   deserializeShardId,
-} from "@/shared/ecs/extern";
+} from "../ecs/extern";
 import {
   ShardId,
   ReadonlyShardId,
@@ -30,14 +30,14 @@ import {
   defaultShardId,
   serializeShardId,
   deserializeShardId,
-} from "@/shared/ecs/extern";
-export type { ItemAndCount, ReadonlyItemAndCount } from "@/shared/ecs/extern";
+} from "../ecs/extern";
+export type { ItemAndCount, ReadonlyItemAndCount } from "../ecs/extern";
 export {
   zItemAndCount,
   defaultItemAndCount,
   serializeItemAndCount,
   deserializeItemAndCount,
-} from "@/shared/ecs/extern";
+} from "../ecs/extern";
 import {
   ItemAndCount,
   ReadonlyItemAndCount,
@@ -45,28 +45,28 @@ import {
   defaultItemAndCount,
   serializeItemAndCount,
   deserializeItemAndCount,
-} from "@/shared/ecs/extern";
-import { ReadonlyBiomesId, BiomesId, zBiomesId } from "@/shared/ids";
+} from "../ecs/extern";
+import { ReadonlyBiomesId, BiomesId, zBiomesId } from "../ids";
 import {
   defaultBiomesId,
   serializeBiomesId,
   deserializeBiomesId,
-} from "@/shared/ecs/extern";
+} from "../ecs/extern";
 export {
   defaultBiomesId,
   serializeBiomesId,
   deserializeBiomesId,
-} from "@/shared/ecs/extern";
+} from "../ecs/extern";
 export type {
   TriggerStateMap,
   ReadonlyTriggerStateMap,
-} from "@/shared/ecs/extern";
+} from "../ecs/extern";
 export {
   zTriggerStateMap,
   defaultTriggerStateMap,
   serializeTriggerStateMap,
   deserializeTriggerStateMap,
-} from "@/shared/ecs/extern";
+} from "../ecs/extern";
 import {
   TriggerStateMap,
   ReadonlyTriggerStateMap,
@@ -74,7 +74,7 @@ import {
   defaultTriggerStateMap,
   serializeTriggerStateMap,
   deserializeTriggerStateMap,
-} from "@/shared/ecs/extern";
+} from "../ecs/extern";
 import { z } from "zod";
 import { isInteger } from "lodash";
 import { ok } from "assert";

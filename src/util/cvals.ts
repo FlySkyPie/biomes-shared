@@ -1,5 +1,5 @@
-import { Averager } from "@/shared/util/counters";
-import type { JSONable, RecursiveJSONable } from "@/shared/util/type_helpers";
+import { Averager } from "../util/counters";
+import type { JSONable, RecursiveJSONable } from "../util/type_helpers";
 import { last } from "lodash";
 
 export type CvalPathComponent = string;

@@ -1,6 +1,6 @@
 import { flatMap, every } from "lodash";
-import { assertNever } from "@/shared/util/type_helpers";
-import type { ExecutableGameStatePredicate } from "@/shared/loot_tables/predicates";
+import { assertNever } from "../util/type_helpers";
+import type { ExecutableGameStatePredicate } from "../loot_tables/predicates";
 
 // Range vs Discrete is an implementation detail
 export type RangeGameStatePredicate = Extract<

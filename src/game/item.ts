@@ -1,12 +1,12 @@
-import { getBiscuit, isBiscuit } from "@/shared/bikkie/active";
-import type { AnyBikkieAttribute } from "@/shared/bikkie/attributes";
-import type { Biscuit } from "@/shared/bikkie/schema/attributes";
-import { attribs } from "@/shared/bikkie/schema/attributes";
-import type { RawItem } from "@/shared/game/raw_item";
-import { zRawItem } from "@/shared/game/raw_item";
-import { biomesItemSymbol } from "@/shared/game/zod_symbols";
-import type { BiomesId } from "@/shared/ids";
-import { makeZodType } from "@/shared/zrpc/custom_types";
+import { getBiscuit, isBiscuit } from "../bikkie/active";
+import type { AnyBikkieAttribute } from "../bikkie/attributes";
+import type { Biscuit } from "../bikkie/schema/attributes";
+import { attribs } from "../bikkie/schema/attributes";
+import type { RawItem } from "../game/raw_item";
+import { zRawItem } from "../game/raw_item";
+import { biomesItemSymbol } from "../game/zod_symbols";
+import type { BiomesId } from "../ids";
+import { makeZodType } from "../zrpc/custom_types";
 import { cloneDeep, isEqual } from "lodash";
 import type { ZodType } from "zod";
 

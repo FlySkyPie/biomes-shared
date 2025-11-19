@@ -1,8 +1,8 @@
-import type { Label, RigidBody } from "@/shared/ecs/gen/components";
-import type { Entity } from "@/shared/ecs/gen/entities";
-import { EntitySerde, SerializeForServer } from "@/shared/ecs/gen/json_serde";
-import { ChangeSerde } from "@/shared/ecs/serde";
-import { generateTestId } from "@/shared/test_helpers";
+import type { Label, RigidBody } from "../ecs/gen/components";
+import type { Entity } from "../ecs/gen/entities";
+import { EntitySerde, SerializeForServer } from "../ecs/gen/json_serde";
+import { ChangeSerde } from "../ecs/serde";
+import { generateTestId } from "../test_helpers";
 import assert from "assert";
 import { Packr } from "msgpackr";
 

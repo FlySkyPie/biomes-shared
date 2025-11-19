@@ -1,5 +1,5 @@
-import { zNavigationAid, zTriggerIcon } from "@/shared/game/types";
-import { zBiomesId } from "@/shared/ids";
+import { zNavigationAid, zTriggerIcon } from "../game/types";
+import { zBiomesId } from "../ids";
 import { z } from "zod";
 
 export const zStoredRewards = z.object({

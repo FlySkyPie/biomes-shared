@@ -1,17 +1,17 @@
-import type { Create, Update } from "@/shared/ecs/change";
-import type { Entity } from "@/shared/ecs/gen/entities";
-import type { IndexQuery } from "@/shared/ecs/selectors/selector";
-import { BaseSpatialIndex } from "@/shared/ecs/spatial/base_spatial_index";
+import type { Create, Update } from "../ecs/change";
+import type { Entity } from "../ecs/gen/entities";
+import type { IndexQuery } from "../ecs/selectors/selector";
+import { BaseSpatialIndex } from "../ecs/spatial/base_spatial_index";
 import type {
   SpatialQueryOptions,
   SpatialQueryParams,
-} from "@/shared/ecs/spatial/types";
+} from "../ecs/spatial/types";
 
 import {
   changeMayAffectSize,
   getAabbForEntity,
-} from "@/shared/game/entity_sizes";
-import type { BiomesId } from "@/shared/ids";
+} from "../game/entity_sizes";
+import type { BiomesId } from "../ids";
 
 export class SpatialIndex extends BaseSpatialIndex {
   constructor(

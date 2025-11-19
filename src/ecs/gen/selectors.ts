@@ -1,7 +1,7 @@
 // GENERATED: This file is generated from selectors.ts.j2. Do not modify directly.
 // Content Hash: 3b163aaef5b8569f8015dfab554facf6
 
-import { createComponentSelector } from "@/shared/ecs/selectors/helper";
+import { createComponentSelector } from "../ecs/selectors/helper";
 
 // ====================
 // Selector definitions

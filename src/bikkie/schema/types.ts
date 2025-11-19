@@ -1,45 +1,45 @@
-import { zAclAction, zSpecialRoles } from "@/shared/acl_types";
-import type { ShaperName } from "@/shared/asset_defs/shapers";
-import { zShaperName } from "@/shared/asset_defs/shapers";
-import type { ShapeName } from "@/shared/asset_defs/shapes";
-import { zShapeName } from "@/shared/asset_defs/shapes";
-import { makeAttributeType } from "@/shared/bikkie/attributes";
-import type { IconSettings } from "@/shared/bikkie/schema/icons";
-import { DEFAULT_ICON_SETTINGS } from "@/shared/bikkie/schema/icons";
-import { type MinigameType } from "@/shared/ecs/gen/types";
-import { getAclPreset } from "@/shared/game/acls_base";
-import { zBagSpec } from "@/shared/game/bag_spec";
+import { zAclAction, zSpecialRoles } from "../acl_types";
+import type { ShaperName } from "../asset_defs/shapers";
+import { zShaperName } from "../asset_defs/shapers";
+import type { ShapeName } from "../asset_defs/shapes";
+import { zShapeName } from "../asset_defs/shapes";
+import { makeAttributeType } from "../bikkie/attributes";
+import type { IconSettings } from "../bikkie/schema/icons";
+import { DEFAULT_ICON_SETTINGS } from "../bikkie/schema/icons";
+import { type MinigameType } from "../ecs/gen/types";
+import { getAclPreset } from "../game/acls_base";
+import { zBagSpec } from "../game/bag_spec";
 import {
   zBuffType,
   zBuffs,
   zBuffsAndProbabilities,
-} from "@/shared/game/buff_specs";
-import type { FertilizerEffect } from "@/shared/game/farming";
+} from "../game/buff_specs";
+import type { FertilizerEffect } from "../game/farming";
 import {
   defaultFarmSpec,
   zFarmSpec,
   zFertilizerEffect,
-} from "@/shared/game/farming";
-import type { Item } from "@/shared/game/item";
-import { zItem } from "@/shared/game/item";
-import { zDropTable, zLootProbability } from "@/shared/game/item_specs";
-import type { NavigationAid, TriggerIcon } from "@/shared/game/types";
-import { zCameraMode, zNavigationAid, zTriggerIcon } from "@/shared/game/types";
-import type { BiomesId } from "@/shared/ids";
-import { INVALID_BIOMES_ID, zBiomesId } from "@/shared/ids";
-import { zFishingGameStatePredicate } from "@/shared/loot_tables/predicates";
-import type { TransformList } from "@/shared/math/affine";
-import { zAffineTransform } from "@/shared/math/affine";
-import type { AABB, Vec3 } from "@/shared/math/types";
-import { zAABB, zVec3f } from "@/shared/math/types";
-import { zNpcEffectProfile } from "@/shared/npc/effect_profiles";
-import type { NpcGlobals } from "@/shared/npc/npc_globals";
-import { zNpcGlobals } from "@/shared/npc/npc_globals";
-import { zBehavior } from "@/shared/npc/npc_types";
-import { zSpawnConstraints } from "@/shared/npc/spawn_events";
-import type { StoredTriggerDefinition } from "@/shared/triggers/schema";
-import { zStoredTriggerDefinition } from "@/shared/triggers/schema";
-import { withBikkieSchema } from "@/shared/zfs/bikkie_schema";
+} from "../game/farming";
+import type { Item } from "../game/item";
+import { zItem } from "../game/item";
+import { zDropTable, zLootProbability } from "../game/item_specs";
+import type { NavigationAid, TriggerIcon } from "../game/types";
+import { zCameraMode, zNavigationAid, zTriggerIcon } from "../game/types";
+import type { BiomesId } from "../ids";
+import { INVALID_BIOMES_ID, zBiomesId } from "../ids";
+import { zFishingGameStatePredicate } from "../loot_tables/predicates";
+import type { TransformList } from "../math/affine";
+import { zAffineTransform } from "../math/affine";
+import type { AABB, Vec3 } from "../math/types";
+import { zAABB, zVec3f } from "../math/types";
+import { zNpcEffectProfile } from "../npc/effect_profiles";
+import type { NpcGlobals } from "../npc/npc_globals";
+import { zNpcGlobals } from "../npc/npc_globals";
+import { zBehavior } from "../npc/npc_types";
+import { zSpawnConstraints } from "../npc/spawn_events";
+import type { StoredTriggerDefinition } from "../triggers/schema";
+import { zStoredTriggerDefinition } from "../triggers/schema";
+import { withBikkieSchema } from "../zfs/bikkie_schema";
 import { ok } from "assert";
 import { cloneDeep, memoize } from "lodash";
 import type { ZodNumber, ZodType, ZodTypeAny } from "zod";

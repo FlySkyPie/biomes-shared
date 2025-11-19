@@ -1,13 +1,13 @@
-import type { AnimaModule } from "@/shared/wasm/types/anima";
-import type { BiomesModule } from "@/shared/wasm/types/biomes";
-import type { BufferModule } from "@/shared/wasm/types/buffer";
-import type { CullingModule } from "@/shared/wasm/types/culling";
-import type { GaiaModule } from "@/shared/wasm/types/gaia";
-import type { GaloisModule } from "@/shared/wasm/types/galois";
-import type { MappingModule } from "@/shared/wasm/types/mapping";
-import type { ShardsModule } from "@/shared/wasm/types/shards";
-import type { TensorsModule } from "@/shared/wasm/types/tensors";
-import type { VoxelsModule } from "@/shared/wasm/types/voxels";
+import type { AnimaModule } from "../wasm/types/anima";
+import type { BiomesModule } from "../wasm/types/biomes";
+import type { BufferModule } from "../wasm/types/buffer";
+import type { CullingModule } from "../wasm/types/culling";
+import type { GaiaModule } from "../wasm/types/gaia";
+import type { GaloisModule } from "../wasm/types/galois";
+import type { MappingModule } from "../wasm/types/mapping";
+import type { ShardsModule } from "../wasm/types/shards";
+import type { TensorsModule } from "../wasm/types/tensors";
+import type { VoxelsModule } from "../wasm/types/voxels";
 
 export type VoxelooModule = AnimaModule &
   BiomesModule &

@@ -1,12 +1,12 @@
-import type { Change } from "@/shared/ecs/change";
+import type { Change } from "../ecs/change";
 import {
   COMPONENT_ID_TO_PROP_NAME,
   type ComponentName,
-} from "@/shared/ecs/gen/entities";
-import type { Table } from "@/shared/ecs/table";
-import type { BiomesId } from "@/shared/ids";
-import { MultiMap } from "@/shared/util/collections";
-import { assertNever } from "@/shared/util/type_helpers";
+} from "../ecs/gen/entities";
+import type { Table } from "../ecs/table";
+import type { BiomesId } from "../ids";
+import { MultiMap } from "../util/collections";
+import { assertNever } from "../util/type_helpers";
 import { z } from "zod";
 
 export interface VersionStamper<TVersion> {

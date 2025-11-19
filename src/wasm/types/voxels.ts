@@ -1,5 +1,5 @@
-import type { ReadonlyVec3f } from "@/shared/ecs/gen/types";
-import type { Dir } from "@/shared/wasm/types/common";
+import type { ReadonlyVec3f } from "../ecs/gen/types";
+import type { Dir } from "../wasm/types/common";
 
 export interface VoxelsModule {
   march(

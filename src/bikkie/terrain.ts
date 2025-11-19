@@ -1,8 +1,8 @@
-import { safeGetTerrainId } from "@/shared/asset_defs/terrain";
-import { bikkieDerived, getBiscuits } from "@/shared/bikkie/active";
-import type { Item } from "@/shared/game/item";
-import { anItem } from "@/shared/game/item";
-import { compactMap } from "@/shared/util/collections";
+import { safeGetTerrainId } from "../asset_defs/terrain";
+import { bikkieDerived, getBiscuits } from "../bikkie/active";
+import type { Item } from "../game/item";
+import { anItem } from "../game/item";
+import { compactMap } from "../util/collections";
 import { ok } from "assert";
 
 const terrainIdToBiscuit = bikkieDerived(

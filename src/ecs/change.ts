@@ -2,10 +2,10 @@ import type {
   AsDelta,
   Entity,
   ReadonlyEntity,
-} from "@/shared/ecs/gen/entities";
-import type { BiomesId } from "@/shared/ids";
-import { removeNilishInPlace } from "@/shared/util/object";
-import { assertNever } from "@/shared/util/type_helpers";
+} from "../ecs/gen/entities";
+import type { BiomesId } from "../ids";
+import { removeNilishInPlace } from "../util/object";
+import { assertNever } from "../util/type_helpers";
 
 export interface Create {
   readonly kind: "create";

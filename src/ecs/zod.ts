@@ -1,15 +1,15 @@
-import type { Change, ProposedChange } from "@/shared/ecs/change";
-import type { Entity, ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import type { Event } from "@/shared/ecs/gen/events";
-import type { SerializeTarget } from "@/shared/ecs/gen/json_serde";
+import type { Change, ProposedChange } from "../ecs/change";
+import type { Entity, ReadonlyEntity } from "../ecs/gen/entities";
+import type { Event } from "../ecs/gen/events";
+import type { SerializeTarget } from "../ecs/gen/json_serde";
 import {
   EntitySerde,
   EventSerde,
   SerializeForServer,
-} from "@/shared/ecs/gen/json_serde";
-import { ChangeSerde } from "@/shared/ecs/serde";
-import type { CustomSerializedType } from "@/shared/zrpc/custom_types";
-import { makeZodType } from "@/shared/zrpc/custom_types";
+} from "../ecs/gen/json_serde";
+import { ChangeSerde } from "../ecs/serde";
+import type { CustomSerializedType } from "../zrpc/custom_types";
+import { makeZodType } from "../zrpc/custom_types";
 import type { ZodType } from "zod";
 
 export class WrappedEvent implements CustomSerializedType<WrappedEvent> {

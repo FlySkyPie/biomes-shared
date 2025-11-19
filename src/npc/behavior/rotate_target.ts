@@ -1,7 +1,7 @@
 // Logic shared by all muckers.
 
-import { degToRad, diffAngle, normalizeAngle } from "@/shared/math/angles";
-import type { SimulatedNpc } from "@/shared/npc/simulated";
+import { degToRad, diffAngle, normalizeAngle } from "../math/angles";
+import type { SimulatedNpc } from "../npc/simulated";
 import { z } from "zod";
 
 export const zRotateTargetComponent = z.object({

@@ -1,7 +1,7 @@
-import type { VoxelooModule } from "@/shared/wasm/types";
-import type { DynamicBuffer } from "@/shared/wasm/types/buffer";
+import type { VoxelooModule } from "../wasm/types";
+import type { DynamicBuffer } from "../wasm/types/buffer";
 
-export type { DynamicBuffer } from "@/shared/wasm/types/buffer";
+export type { DynamicBuffer } from "../wasm/types/buffer";
 
 const CONSTRUCTORS = {
   Bool: (voxeloo: VoxelooModule, size?: number) => {

@@ -1,12 +1,12 @@
-import { using, usingAll } from "@/shared/deletable";
-import type { Vec3i } from "@/shared/ecs/gen/types";
-import { makeDynamicBuffer } from "@/shared/wasm/buffers";
-import type { VoxelooModule } from "@/shared/wasm/types";
+import { using, usingAll } from "../deletable";
+import type { Vec3i } from "../ecs/gen/types";
+import { makeDynamicBuffer } from "../wasm/buffers";
+import type { VoxelooModule } from "../wasm/types";
 import type {
   SparseBlock,
   ValueType,
   VolumeBlock,
-} from "@/shared/wasm/types/biomes";
+} from "../wasm/types/biomes";
 
 type Block<T extends ValueType> = VolumeBlock<T> | SparseBlock<T>;
 

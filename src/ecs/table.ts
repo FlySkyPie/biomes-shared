@@ -3,22 +3,22 @@ import type {
   Create,
   ReadonlyChanges,
   Update,
-} from "@/shared/ecs/change";
-import { applyProposedChange, changedBiomesId } from "@/shared/ecs/change";
+} from "../ecs/change";
+import { applyProposedChange, changedBiomesId } from "../ecs/change";
 import type {
   ComponentName,
   ReadonlyEntity,
   ReadonlyEntityWith,
-} from "@/shared/ecs/gen/entities";
-import type { MetaIndex, SelectorQuery } from "@/shared/ecs/selectors/selector";
-import type { VersionStamper } from "@/shared/ecs/version";
-import { TickVersionStamper } from "@/shared/ecs/version";
-import { WrappedEntity } from "@/shared/ecs/zod";
-import { EmitterSubscription } from "@/shared/events";
-import type { BiomesId } from "@/shared/ids";
-import { isBiomesId } from "@/shared/ids";
-import { assertNever } from "@/shared/util/type_helpers";
-import { zrpcWebSerialize } from "@/shared/zrpc/serde";
+} from "../ecs/gen/entities";
+import type { MetaIndex, SelectorQuery } from "../ecs/selectors/selector";
+import type { VersionStamper } from "../ecs/version";
+import { TickVersionStamper } from "../ecs/version";
+import { WrappedEntity } from "../ecs/zod";
+import { EmitterSubscription } from "../events";
+import type { BiomesId } from "../ids";
+import { isBiomesId } from "../ids";
+import { assertNever } from "../util/type_helpers";
+import { zrpcWebSerialize } from "../zrpc/serde";
 import { ok } from "assert";
 import { EventEmitter } from "events";
 import { pick } from "lodash";

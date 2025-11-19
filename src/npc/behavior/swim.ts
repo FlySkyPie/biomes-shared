@@ -1,13 +1,13 @@
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import { CollisionHelper } from "@/shared/game/collision";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
+import { CollisionHelper } from "../game/collision";
 import {
   add,
   centerAndSideLengthToAABB,
   normalizev,
   scale,
   zeroVector,
-} from "@/shared/math/linear";
-import type { AABB, Vec3 } from "@/shared/math/types";
+} from "../math/linear";
+import type { AABB, Vec3 } from "../math/types";
 import {
   awayFromBlocksAndBounds,
   awayFromPlayer,
@@ -15,11 +15,11 @@ import {
   getRandomDirection,
   getVolumeTakenByBox,
   towardsCurrentDirection,
-} from "@/shared/npc/behavior/shared_actions";
-import type { Environment } from "@/shared/npc/environment";
-import type { SimulatedNpc } from "@/shared/npc/simulated";
-import { toForce } from "@/shared/physics/forces";
-import type { Force } from "@/shared/physics/types";
+} from "../npc/behavior/shared_actions";
+import type { Environment } from "../npc/environment";
+import type { SimulatedNpc } from "../npc/simulated";
+import { toForce } from "../physics/forces";
+import type { Force } from "../physics/types";
 import { ok } from "assert";
 
 export function swimTick(

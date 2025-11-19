@@ -1,15 +1,15 @@
-import { BikkieIds } from "@/shared/bikkie/ids";
-import { using } from "@/shared/deletable";
-import type { GroupComponent } from "@/shared/ecs/gen/components";
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import { Npc } from "@/shared/ecs/gen/entities";
-import { scanGroupTensor } from "@/shared/game/group";
-import type { Item } from "@/shared/game/item";
-import { anItem } from "@/shared/game/item";
-import type { BiomesId } from "@/shared/ids";
-import { idToNpcType, npcGlobals } from "@/shared/npc/bikkie";
-import type { VoxelooModule } from "@/shared/wasm/types";
-import { isBlockGroupEntry } from "@/shared/wasm/types/galois";
+import { BikkieIds } from "../bikkie/ids";
+import { using } from "../deletable";
+import type { GroupComponent } from "../ecs/gen/components";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
+import { Npc } from "../ecs/gen/entities";
+import { scanGroupTensor } from "../game/group";
+import type { Item } from "../game/item";
+import { anItem } from "../game/item";
+import type { BiomesId } from "../ids";
+import { idToNpcType, npcGlobals } from "../npc/bikkie";
+import type { VoxelooModule } from "../wasm/types";
+import { isBlockGroupEntry } from "../wasm/types/galois";
 
 const blockHpForHardnessClass = [1, 40, 100, 280, 640, 1120, 1600, 3200];
 

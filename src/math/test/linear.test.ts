@@ -5,8 +5,8 @@ import {
   makeYRotate,
   mulm4,
   viewProjFrustumIntersectsAABB,
-} from "@/shared/math/linear";
-import { assertNear, assertNearArray } from "@/shared/math/test";
+} from "../math/linear";
+import { assertNear, assertNearArray } from "../math/test";
 import assert from "assert";
 import * as THREE from "three";
 

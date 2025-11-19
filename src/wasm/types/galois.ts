@@ -1,11 +1,11 @@
-import type { ShardId } from "@/shared/game/shard";
-import type { BiomesId } from "@/shared/ids";
-import type { ReadonlyVec3, Vec3 } from "@/shared/math/types";
-import type { SparseBlock, VolumeBlock } from "@/shared/wasm/types/biomes";
-import type { DynamicBuffer } from "@/shared/wasm/types/buffer";
-import type { Vec3i } from "@/shared/wasm/types/common";
-import type { Occluder } from "@/shared/wasm/types/culling";
-import type { CppTensor } from "@/shared/wasm/types/tensors";
+import type { ShardId } from "../game/shard";
+import type { BiomesId } from "../ids";
+import type { ReadonlyVec3, Vec3 } from "../math/types";
+import type { SparseBlock, VolumeBlock } from "../wasm/types/biomes";
+import type { DynamicBuffer } from "../wasm/types/buffer";
+import type { Vec3i } from "../wasm/types/common";
+import type { Occluder } from "../wasm/types/culling";
+import type { CppTensor } from "../wasm/types/tensors";
 
 // Tensor types
 export type TerrainTensor = CppTensor<"U32">;

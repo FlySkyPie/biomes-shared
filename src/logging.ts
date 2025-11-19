@@ -1,7 +1,7 @@
-import { safeStringify } from "@/shared/json";
-import { Timer, TimerNeverSet } from "@/shared/metrics/timer";
-import { DefaultMap } from "@/shared/util/collections";
-import type { VoxelooModule } from "@/shared/wasm/types";
+import { safeStringify } from "../json";
+import { Timer, TimerNeverSet } from "../metrics/timer";
+import { DefaultMap } from "../util/collections";
+import type { VoxelooModule } from "../wasm/types";
 import { ok } from "assert";
 import { AsyncLocalStorage } from "async_hooks";
 import chalk from "chalk";

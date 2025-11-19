@@ -1,4 +1,4 @@
-import type { Vec3 } from "@/shared/math/types";
+import type { Vec3 } from "../math/types";
 
 const SUN_AZIMUTH = 0.25 * Math.PI;
 export const SECONDS_PER_DAY = 60 * 60; // 1 hour

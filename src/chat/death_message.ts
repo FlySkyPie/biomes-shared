@@ -1,11 +1,11 @@
-import type { DeathMessage, DeathReason } from "@/shared/chat/messages";
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
+import type { DeathMessage, DeathReason } from "../chat/messages";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
 import type {
   ReadonlyDamageSource,
   ReadonlyOptionalDamageSource,
-} from "@/shared/ecs/gen/types";
-import type { BiomesId } from "@/shared/ids";
-import { idToNpcType } from "@/shared/npc/bikkie";
+} from "../ecs/gen/types";
+import type { BiomesId } from "../ids";
+import { idToNpcType } from "../npc/bikkie";
 
 type EntityLookupFn = (id: BiomesId) => ReadonlyEntity | undefined;
 

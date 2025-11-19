@@ -9,8 +9,8 @@ import type {
   Metrics,
   Summary,
   SummaryConfig,
-} from "@/shared/metrics/metrics";
-import { assertNever } from "@/shared/util/type_helpers";
+} from "../metrics/metrics";
+import { assertNever } from "../util/type_helpers";
 
 function isLabels<T extends string>(
   labels?: LabelValues<T> | number | undefined

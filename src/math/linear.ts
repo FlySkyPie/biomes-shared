@@ -1,10 +1,10 @@
-import type { Reflect } from "@/shared/asset_defs/shapes";
+import type { Reflect } from "../asset_defs/shapes";
 import type {
   ReadonlyVec3f,
   ReadonlyVec4i,
   Vec3f,
-} from "@/shared/ecs/gen/types";
-import { absMax as absMaxScalar } from "@/shared/math/math";
+} from "../ecs/gen/types";
+import { absMax as absMaxScalar } from "../math/math";
 import type {
   AABB,
   AABB2,
@@ -22,9 +22,9 @@ import type {
   Vec2,
   Vec3,
   Vec4,
-} from "@/shared/math/types";
-import type { Optional } from "@/shared/util/type_helpers";
-import { Dir } from "@/shared/wasm/types/common";
+} from "../math/types";
+import type { Optional } from "../util/type_helpers";
+import { Dir } from "../wasm/types/common";
 import { ok } from "assert";
 import { isInteger, random, values } from "lodash";
 import * as THREE from "three";

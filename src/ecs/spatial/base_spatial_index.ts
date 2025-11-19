@@ -2,12 +2,12 @@ import type {
   ReadonlyVec3f,
   ReadonlyVec3i,
   ShardId,
-} from "@/shared/ecs/gen/types";
-import type { SpatialQueryOptions } from "@/shared/ecs/spatial/types";
+} from "../ecs/gen/types";
+import type { SpatialQueryOptions } from "../ecs/spatial/types";
 import {
   isEntryDomainAabb,
   type EntryDomain,
-} from "@/shared/ecs/spatial/types";
+} from "../ecs/spatial/types";
 import {
   aabbForBucketPos,
   bucketsWithinAabb,
@@ -15,15 +15,15 @@ import {
   entryDomainContainsPoint,
   entryDomainIntersectsAabb,
   entryDomainIntersectsSphereSq,
-} from "@/shared/ecs/spatial/util";
-import { SHARD_DIM, shardEncode, voxelShard } from "@/shared/game/shard";
-import type { BiomesId } from "@/shared/ids";
+} from "../ecs/spatial/util";
+import { SHARD_DIM, shardEncode, voxelShard } from "../game/shard";
+import type { BiomesId } from "../ids";
 import type {
   ReadonlyAABB,
   ReadonlySphere,
   ReadonlyVec3,
-} from "@/shared/math/types";
-import { MultiMap } from "@/shared/util/collections";
+} from "../math/types";
+import { MultiMap } from "../util/collections";
 import { ok } from "assert";
 
 // Implements common functionality of spatial indexing, but no update method.

@@ -1,16 +1,16 @@
-import { makeDisposable } from "@/shared/disposable";
-import type { IndexedEcsResourcePaths } from "@/shared/game/ecs_indexed_resources";
-import { addTensorWithBoundaryHash } from "@/shared/game/resources/tensor_boundary_hashes";
-import * as Shards from "@/shared/game/shard";
-import type { BiomesResourcesBuilder } from "@/shared/resources/biomes";
-import type { PathDef } from "@/shared/resources/path_map";
+import { makeDisposable } from "../disposable";
+import type { IndexedEcsResourcePaths } from "../game/ecs_indexed_resources";
+import { addTensorWithBoundaryHash } from "../game/resources/tensor_boundary_hashes";
+import * as Shards from "../game/shard";
+import type { BiomesResourcesBuilder } from "../resources/biomes";
+import type { PathDef } from "../resources/path_map";
 import type {
   TypedResourceDeps,
   TypedResources,
-} from "@/shared/resources/types";
-import { Tensor } from "@/shared/wasm/tensors";
-import type { VoxelooModule } from "@/shared/wasm/types";
-import type { TensorBoundaryHashes } from "@/shared/wasm/types/tensors";
+} from "../resources/types";
+import { Tensor } from "../wasm/tensors";
+import type { VoxelooModule } from "../wasm/types";
+import type { TensorBoundaryHashes } from "../wasm/types/tensors";
 
 export interface LightingOnlyResourcePaths {
   "/lighting/irradiance": PathDef<[Shards.ShardId], Tensor<"U32">>;

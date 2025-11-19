@@ -1,8 +1,8 @@
-import { APIError } from "@/shared/api/errors";
-import { log } from "@/shared/logging";
-import { RpcError } from "@/shared/zrpc/errors";
-import * as grpc from "@/shared/zrpc/grpc";
-import { isStatusObject } from "@/shared/zrpc/grpc";
+import { APIError } from "../api/errors";
+import { log } from "../logging";
+import { RpcError } from "../zrpc/errors";
+import * as grpc from "../zrpc/grpc";
+import { isStatusObject } from "../zrpc/grpc";
 import { isAbortError } from "abort-controller-x";
 import type { ZodTypeAny, z } from "zod";
 

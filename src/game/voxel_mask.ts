@@ -1,7 +1,7 @@
-import type { Permute, Reflect } from "@/shared/asset_defs/shapes";
-import { add, max, min, sub } from "@/shared/math/linear";
-import type { Rotation } from "@/shared/math/rotation";
-import type { ReadonlyVec3 } from "@/shared/math/types";
+import type { Permute, Reflect } from "../asset_defs/shapes";
+import { add, max, min, sub } from "../math/linear";
+import type { Rotation } from "../math/rotation";
+import type { ReadonlyVec3 } from "../math/types";
 import { reduce } from "lodash";
 
 export function rotationToPermuteReflect(

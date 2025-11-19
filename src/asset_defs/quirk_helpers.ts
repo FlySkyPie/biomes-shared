@@ -1,6 +1,6 @@
-import type { TerrainID } from "@/shared/asset_defs/terrain";
-import { terrainIdToBlock } from "@/shared/bikkie/terrain";
-import { isBlockId, isGlassId } from "@/shared/game/ids";
+import type { TerrainID } from "../asset_defs/terrain";
+import { terrainIdToBlock } from "../bikkie/terrain";
+import { isBlockId, isGlassId } from "../game/ids";
 
 export function terrainCollides(id: TerrainID): boolean {
   if (isBlockId(id) || isGlassId(id)) {

@@ -1,7 +1,7 @@
-import { isAclAction, type SpecialRoles } from "@/shared/acl_types";
-import { terrainLifetime } from "@/shared/asset_defs/quirk_helpers";
-import type { ReadonlyEntityWith } from "@/shared/ecs/gen/entities";
-import { TerrainShardSelector } from "@/shared/ecs/gen/selectors";
+import { isAclAction, type SpecialRoles } from "../acl_types";
+import { terrainLifetime } from "../asset_defs/quirk_helpers";
+import type { ReadonlyEntityWith } from "../ecs/gen/entities";
+import { TerrainShardSelector } from "../ecs/gen/selectors";
 import type {
   AclAction,
   Item,
@@ -9,27 +9,27 @@ import type {
   ReadonlyAclDomain,
   ReadonlyVec3i,
   ShardId,
-} from "@/shared/ecs/gen/types";
-import type { Table } from "@/shared/ecs/table";
-import type { ReadonlyIndexedAcl } from "@/shared/game/acls_base";
-import { DEFAULT_MUCK_ACL, inheritFromLand } from "@/shared/game/acls_base";
-import { getAabbForEntity } from "@/shared/game/entity_sizes";
-import { ALWAYS_ALLOWED_ITEM_ACTIONS } from "@/shared/game/players";
+} from "../ecs/gen/types";
+import type { Table } from "../ecs/table";
+import type { ReadonlyIndexedAcl } from "../game/acls_base";
+import { DEFAULT_MUCK_ACL, inheritFromLand } from "../game/acls_base";
+import { getAabbForEntity } from "../game/entity_sizes";
+import { ALWAYS_ALLOWED_ITEM_ACTIONS } from "../game/players";
 import {
   createProtectionIndexConfig,
   ProtectionSelector,
-} from "@/shared/game/protection";
-import * as Shards from "@/shared/game/shard";
-import { shardsForAABB, voxelShard } from "@/shared/game/shard";
-import type { BiomesId } from "@/shared/ids";
+} from "../game/protection";
+import * as Shards from "../game/shard";
+import { shardsForAABB, voxelShard } from "../game/shard";
+import type { BiomesId } from "../ids";
 import {
   aabbIterator,
   containsAABB,
   floor,
   integerAABB,
-} from "@/shared/math/linear";
-import type { ReadonlyVec3 } from "@/shared/math/types";
-import { DefaultMap } from "@/shared/util/collections";
+} from "../math/linear";
+import type { ReadonlyVec3 } from "../math/types";
+import { DefaultMap } from "../util/collections";
 import { ok } from "assert";
 import { first, isEqual } from "lodash";
 

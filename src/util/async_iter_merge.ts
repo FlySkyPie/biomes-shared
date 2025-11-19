@@ -1,5 +1,5 @@
-import { BackgroundTaskController } from "@/shared/abort";
-import { callbackToStream } from "@/shared/zrpc/callback_to_stream";
+import { BackgroundTaskController } from "../abort";
+import { callbackToStream } from "../zrpc/callback_to_stream";
 
 export function merge<T>(
   signal: AbortSignal,

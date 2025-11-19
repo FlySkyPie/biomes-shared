@@ -1,18 +1,18 @@
-import type { ChatMessage } from "@/shared/chat/messages";
-import { WATERMARK_MESSAGE_KINDS } from "@/shared/chat/messages";
+import type { ChatMessage } from "../chat/messages";
+import { WATERMARK_MESSAGE_KINDS } from "../chat/messages";
 import type {
   ChannelName,
   Delivery,
   Envelope,
   UnsendEnvelope,
-} from "@/shared/chat/types";
-import type { BiomesId } from "@/shared/ids";
+} from "../chat/types";
+import type { BiomesId } from "../ids";
 import {
   DefaultMap,
   compactMap,
   filterMapInPlace,
   reduceMap,
-} from "@/shared/util/collections";
+} from "../util/collections";
 import { isEqual, remove } from "lodash";
 
 export type OptExpiry<T> = T & { expiresAtMs?: number };

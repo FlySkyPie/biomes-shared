@@ -1,11 +1,11 @@
-import { secondsSinceEpoch } from "@/shared/ecs/config";
-import type { BiomesId } from "@/shared/ids";
-import { zBiomesId } from "@/shared/ids";
-import { dist, sub, yaw } from "@/shared/math/linear";
-import type { ReadonlyVec3, Vec3 } from "@/shared/math/types";
-import { createHistogram } from "@/shared/metrics/metrics";
-import { Timer } from "@/shared/metrics/timer";
-import type { Path } from "@/shared/npc/behavior/pathfinding";
+import { secondsSinceEpoch } from "../ecs/config";
+import type { BiomesId } from "../ids";
+import { zBiomesId } from "../ids";
+import { dist, sub, yaw } from "../math/linear";
+import type { ReadonlyVec3, Vec3 } from "../math/types";
+import { createHistogram } from "../metrics/metrics";
+import { Timer } from "../metrics/timer";
+import type { Path } from "../npc/behavior/pathfinding";
 import {
   AStarPathfinder,
   GraphImpl,
@@ -13,10 +13,10 @@ import {
   stuckWhilePathfinding,
   updatePathfindingPosition,
   zPathfindingComponent,
-} from "@/shared/npc/behavior/pathfinding";
-import type { Environment } from "@/shared/npc/environment";
-import type { BehaviorSocializeParams } from "@/shared/npc/npc_types";
-import type { SimulatedNpc } from "@/shared/npc/simulated";
+} from "../npc/behavior/pathfinding";
+import type { Environment } from "../npc/environment";
+import type { BehaviorSocializeParams } from "../npc/npc_types";
+import type { SimulatedNpc } from "../npc/simulated";
 import { ok } from "assert";
 import { clamp, sample } from "lodash";
 import { exponentialBuckets } from "prom-client";

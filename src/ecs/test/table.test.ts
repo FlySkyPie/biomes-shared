@@ -1,16 +1,16 @@
-import type { ReadonlyChanges } from "@/shared/ecs/change";
-import { Label, Position } from "@/shared/ecs/gen/components";
-import { PositionSelector } from "@/shared/ecs/gen/selectors";
+import type { ReadonlyChanges } from "../ecs/change";
+import { Label, Position } from "../ecs/gen/components";
+import { PositionSelector } from "../ecs/gen/selectors";
 import type {
   EntityState,
   VersionedTable,
   WriteableTable,
-} from "@/shared/ecs/table";
-import { VersionedTableImpl, createTable } from "@/shared/ecs/table";
-import type { EntityVersion } from "@/shared/ecs/version";
-import { EntityVersionStamper } from "@/shared/ecs/version";
-import type { BiomesId } from "@/shared/ids";
-import { generateTestId } from "@/shared/test_helpers";
+} from "../ecs/table";
+import { VersionedTableImpl, createTable } from "../ecs/table";
+import type { EntityVersion } from "../ecs/version";
+import { EntityVersionStamper } from "../ecs/version";
+import type { BiomesId } from "../ids";
+import { generateTestId } from "../test_helpers";
 import assert from "assert";
 
 const TEST_ID_A = generateTestId();

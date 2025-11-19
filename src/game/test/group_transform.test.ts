@@ -1,6 +1,6 @@
-import type { Reflect } from "@/shared/asset_defs/shapes";
-import { rotatePositionWithinBox } from "@/shared/game/group";
-import type { Vec3 } from "@/shared/math/types";
+import type { Reflect } from "../asset_defs/shapes";
+import { rotatePositionWithinBox } from "../game/group";
+import type { Vec3 } from "../math/types";
 import assert from "assert";
 
 describe("Group Transform", () => {

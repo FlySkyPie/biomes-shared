@@ -3,9 +3,9 @@ import {
   createGauge,
   createHistogram,
   linearBuckets,
-} from "@/shared/metrics/metrics";
-import { Timer } from "@/shared/metrics/timer";
-import * as grpc from "@/shared/zrpc/grpc";
+} from "../metrics/metrics";
+import { Timer } from "../metrics/timer";
+import * as grpc from "../zrpc/grpc";
 
 export const clientRequestStat = createCounter({
   name: "zrpc_client_request",

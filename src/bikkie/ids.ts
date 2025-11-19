@@ -1,5 +1,5 @@
-import type { Biscuit } from "@/shared/bikkie/schema/attributes";
-import type { BiomesId } from "@/shared/ids";
+import type { Biscuit } from "../bikkie/schema/attributes";
+import type { BiomesId } from "../ids";
 
 export const BikkieIds = {
   adminAxe: 4537020877769898 as BiomesId,

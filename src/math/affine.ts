@@ -6,10 +6,10 @@ import {
   makeYRotate,
   makeZRotate,
   mulm4,
-} from "@/shared/math/linear";
-import type { Mat4 } from "@/shared/math/types";
-import { zVec3f } from "@/shared/math/types";
-import { asyncDefaultSymbol } from "@/shared/zfs/async_default";
+} from "../math/linear";
+import type { Mat4 } from "../math/types";
+import { zVec3f } from "../math/types";
+import { asyncDefaultSymbol } from "../zfs/async_default";
 import { memoize } from "lodash";
 import type { ZodType } from "zod";
 import { z } from "zod";

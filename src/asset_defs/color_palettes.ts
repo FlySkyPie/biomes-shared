@@ -1,4 +1,4 @@
-import color_palettes from "@/shared/asset_defs/gen/color_palettes.json";
+import color_palettes from "../asset_defs/gen/color_palettes.json";
 
 type Color = [number, number, number];
 

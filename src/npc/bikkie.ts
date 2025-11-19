@@ -1,15 +1,15 @@
-import { getBiscuits } from "@/shared/bikkie/active";
-import { BikkieIds } from "@/shared/bikkie/ids";
-import { bikkie } from "@/shared/bikkie/schema/biomes";
-import type { ReadonlyEntity } from "@/shared/ecs/gen/entities";
+import { getBiscuits } from "../bikkie/active";
+import { BikkieIds } from "../bikkie/ids";
+import { bikkie } from "../bikkie/schema/biomes";
+import type { ReadonlyEntity } from "../ecs/gen/entities";
 import type {
   EcsResourceDeps,
   EcsResources,
-} from "@/shared/game/ecs_resources";
-import type { Item } from "@/shared/game/item";
-import { anItem } from "@/shared/game/item";
-import type { BiomesId } from "@/shared/ids";
-import type { MovementType } from "@/shared/npc/npc_types";
+} from "../game/ecs_resources";
+import type { Item } from "../game/item";
+import { anItem } from "../game/item";
+import type { BiomesId } from "../ids";
+import type { MovementType } from "../npc/npc_types";
 import { ok } from "assert";
 
 export function getMovementTypeByNpcType(npcType: NpcType): MovementType {

@@ -1,5 +1,5 @@
-import { MetricsCvals } from "@/shared/metrics/cvals";
-import { DeferredMetrics } from "@/shared/metrics/deferred";
+import { MetricsCvals } from "../metrics/cvals";
+import { DeferredMetrics } from "../metrics/deferred";
 import { ok } from "assert";
 interface MetricConfig<T extends string> {
   name: string;

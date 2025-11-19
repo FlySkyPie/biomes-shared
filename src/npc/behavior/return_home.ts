@@ -1,9 +1,9 @@
-import { secondsSinceEpoch } from "@/shared/ecs/config";
-import { diffAngle } from "@/shared/math/angles";
-import { distSq, distSq2, sub, yaw } from "@/shared/math/linear";
-import type { ReadonlyVec2, ReadonlyVec3, Vec2 } from "@/shared/math/types";
-import { createCounter } from "@/shared/metrics/metrics";
-import type { SimulatedNpc } from "@/shared/npc/simulated";
+import { secondsSinceEpoch } from "../ecs/config";
+import { diffAngle } from "../math/angles";
+import { distSq, distSq2, sub, yaw } from "../math/linear";
+import type { ReadonlyVec2, ReadonlyVec3, Vec2 } from "../math/types";
+import { createCounter } from "../metrics/metrics";
+import type { SimulatedNpc } from "../npc/simulated";
 import { z } from "zod";
 
 const teleportHomeCount = createCounter({

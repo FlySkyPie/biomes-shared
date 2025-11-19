@@ -1,5 +1,5 @@
-import terrainDefs from "@/shared/asset_defs/gen/terrain.json";
-import { definedOrThrow } from "@/shared/util/helpers";
+import terrainDefs from "../asset_defs/gen/terrain.json";
+import { definedOrThrow } from "../util/helpers";
 import * as z from "zod";
 
 export type TerrainName = keyof typeof terrainDefs;

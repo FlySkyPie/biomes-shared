@@ -1,9 +1,9 @@
 import type {
   GameStateContext,
   GameStatePredicated,
-} from "@/shared/loot_tables/indexing";
-import { sampleGameStatePredicated } from "@/shared/loot_tables/indexing";
-import { DefaultMap, compactMap } from "@/shared/util/collections";
+} from "../loot_tables/indexing";
+import { sampleGameStatePredicated } from "../loot_tables/indexing";
+import { DefaultMap, compactMap } from "../util/collections";
 import { sum } from "lodash";
 
 // Would be nice to define these in zod

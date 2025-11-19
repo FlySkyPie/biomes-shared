@@ -1,11 +1,11 @@
 import type {
   InventoryAssignmentPattern,
   ItemBag,
-} from "@/shared/ecs/gen/types";
-import type { BagSpec } from "@/shared/game/bag_spec";
-import type { Item } from "@/shared/game/item";
-import { bagSpecToBag, createBag } from "@/shared/game/items";
-import type { BiomesId } from "@/shared/ids";
+} from "../ecs/gen/types";
+import type { BagSpec } from "../game/bag_spec";
+import type { Item } from "../game/item";
+import { bagSpecToBag, createBag } from "../game/items";
+import type { BiomesId } from "../ids";
 
 export function getRecipeInput(recipe: Item): ItemBag {
   return bagSpecToBag(recipe.input) ?? createBag();

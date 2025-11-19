@@ -7,9 +7,9 @@ import {
   encodeSignedVarint64,
   encodeUnsignedVarint32,
   encodeUnsignedVarint64,
-} from "@/shared/bec/varint";
-import { mapMap } from "@/shared/util/collections";
-import type { TupleOf } from "@/shared/util/type_helpers";
+} from "../bec/varint";
+import { mapMap } from "../util/collections";
+import type { TupleOf } from "../util/type_helpers";
 
 export const enum WireType {
   Varint = 0,

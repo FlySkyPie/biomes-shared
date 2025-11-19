@@ -1,8 +1,8 @@
-import type { BoxesIndex } from "@/shared/game/collision";
-import { CollisionHelper } from "@/shared/game/collision";
-import { clamp, lerp } from "@/shared/math/math";
-import type { AABB } from "@/shared/math/types";
-import type { Environment } from "@/shared/physics/movement";
+import type { BoxesIndex } from "../game/collision";
+import { CollisionHelper } from "../game/collision";
+import { clamp, lerp } from "../math/math";
+import type { AABB } from "../math/types";
+import type { Environment } from "../physics/movement";
 
 export const DEFAULT_ENVIRONMENT_PARAMS: Environment = {
   airResistance: 0.12,

@@ -1,7 +1,7 @@
-import type { ReadonlyVec3 } from "@/shared/math/types";
-import { Sparse3 } from "@/shared/util/sparse";
-import { Tensor, type DataType } from "@/shared/wasm/tensors";
-import type { VoxelooModule } from "@/shared/wasm/types";
+import type { ReadonlyVec3 } from "../math/types";
+import { Sparse3 } from "../util/sparse";
+import { Tensor, type DataType } from "../wasm/tensors";
+import type { VoxelooModule } from "../wasm/types";
 
 export class BufferedTerrainTensor<T extends DataType> {
   private readonly buffer: Sparse3<number>;

@@ -1,8 +1,8 @@
-import type { MetaState } from "@/shared/triggers/base_schema";
+import type { MetaState } from "../triggers/base_schema";
 import {
   deserializeTriggerState,
   serializeTriggerState,
-} from "@/shared/triggers/state";
+} from "../triggers/state";
 import assert from "assert";
 import { z } from "zod";
 

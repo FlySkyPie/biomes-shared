@@ -3,9 +3,9 @@ import type {
   AuditArgs,
   NodeCollector,
   ResourceDeps,
-} from "@/shared/resources/core";
-import { ResourcesBuilder } from "@/shared/resources/core";
-import type { PathMap } from "@/shared/resources/path_map";
+} from "../resources/core";
+import { ResourcesBuilder } from "../resources/core";
+import type { PathMap } from "../resources/path_map";
 
 export type Key<P> = keyof P & string;
 export type Args<P extends PathMap<P>, K extends Key<P>> = P[K]["args"];

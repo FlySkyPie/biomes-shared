@@ -1,5 +1,5 @@
-import type { BiomesId } from "@/shared/ids";
-import { zBiomesId } from "@/shared/ids";
+import type { BiomesId } from "../ids";
+import { zBiomesId } from "../ids";
 import { keys } from "lodash";
 import type { ZodType } from "zod";
 import { z } from "zod";

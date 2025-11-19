@@ -1,11 +1,11 @@
-import { attribs } from "@/shared/bikkie/schema/attributes";
-import { anItem, isItem, resolveItemAttribute } from "@/shared/game/item";
-import { stringToItemBag } from "@/shared/game/items_serde";
-import type { BiomesId } from "@/shared/ids";
-import { log } from "@/shared/logging";
-import type { Matcher } from "@/shared/triggers/matcher_schema";
-import { DefaultMap, someMap } from "@/shared/util/collections";
-import { assertNever } from "@/shared/util/type_helpers";
+import { attribs } from "../bikkie/schema/attributes";
+import { anItem, isItem, resolveItemAttribute } from "../game/item";
+import { stringToItemBag } from "../game/items_serde";
+import type { BiomesId } from "../ids";
+import { log } from "../logging";
+import type { Matcher } from "../triggers/matcher_schema";
+import { DefaultMap, someMap } from "../util/collections";
+import { assertNever } from "../util/type_helpers";
 import { without } from "lodash";
 
 // Returns true if matcher matches precisely one of the values.

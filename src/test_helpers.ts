@@ -1,7 +1,7 @@
-import type { Entity } from "@/shared/ecs/gen/entities";
-import { zEntity } from "@/shared/ecs/zod";
-import type { BiomesId } from "@/shared/ids";
-import { zrpcWebDeserialize } from "@/shared/zrpc/serde";
+import type { Entity } from "../ecs/gen/entities";
+import { zEntity } from "../ecs/zod";
+import type { BiomesId } from "../ids";
+import { zrpcWebDeserialize } from "../zrpc/serde";
 
 let nextId = 1 as BiomesId;
 

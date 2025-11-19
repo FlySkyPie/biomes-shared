@@ -1,9 +1,9 @@
-import type { Create, Update } from "@/shared/ecs/change";
-import type { ComponentName, Entity } from "@/shared/ecs/gen/entities";
-import type { IndexQuery } from "@/shared/ecs/selectors/selector";
-import type { SimpleIndex } from "@/shared/ecs/simple_index";
-import type { BiomesId } from "@/shared/ids";
-import { MultiMap } from "@/shared/util/collections";
+import type { Create, Update } from "../ecs/change";
+import type { ComponentName, Entity } from "../ecs/gen/entities";
+import type { IndexQuery } from "../ecs/selectors/selector";
+import type { SimpleIndex } from "../ecs/simple_index";
+import type { BiomesId } from "../ids";
+import { MultiMap } from "../util/collections";
 import { isEqual } from "lodash";
 
 export interface KeyIndex<TKey> extends SimpleIndex {

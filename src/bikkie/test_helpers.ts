@@ -1,6 +1,6 @@
-import { BikkieRuntime } from "@/shared/bikkie/active";
-import { BikkieIds } from "@/shared/bikkie/ids";
-import type { Biscuit } from "@/shared/bikkie/schema/attributes";
+import { BikkieRuntime } from "../bikkie/active";
+import { BikkieIds } from "../bikkie/ids";
+import type { Biscuit } from "../bikkie/schema/attributes";
 
 export function prepareBikkieForTest() {
   BikkieRuntime.get().registerBiscuits(

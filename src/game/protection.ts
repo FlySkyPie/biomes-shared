@@ -1,19 +1,19 @@
 import type {
   ProtectionAcls,
   ProtectionProjection,
-} from "@/shared/bikkie/schema/types";
-import { ProjectsProtection } from "@/shared/ecs/gen/components";
-import type { ReadonlyEntityWith } from "@/shared/ecs/gen/entities";
-import type { Acl } from "@/shared/ecs/gen/types";
-import { createComponentSelector } from "@/shared/ecs/selectors/helper";
-import type { Table } from "@/shared/ecs/table";
-import type { ReadonlyIndexedAcl } from "@/shared/game/acls_base";
+} from "../bikkie/schema/types";
+import { ProjectsProtection } from "../ecs/gen/components";
+import type { ReadonlyEntityWith } from "../ecs/gen/entities";
+import type { Acl } from "../ecs/gen/types";
+import { createComponentSelector } from "../ecs/selectors/helper";
+import type { Table } from "../ecs/table";
+import type { ReadonlyIndexedAcl } from "../game/acls_base";
 import {
   DEFAULT_BUILD_ACTIONS,
   DEFAULT_TEAM_ACTIONS,
-} from "@/shared/game/acls_base";
-import { INVALID_BIOMES_ID, type BiomesId } from "@/shared/ids";
-import type { ReadonlyAABB, ReadonlyVec3 } from "@/shared/math/types";
+} from "../game/acls_base";
+import { INVALID_BIOMES_ID, type BiomesId } from "../ids";
+import type { ReadonlyAABB, ReadonlyVec3 } from "../math/types";
 
 const protectionComponents = [
   "protection",

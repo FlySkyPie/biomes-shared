@@ -1,15 +1,15 @@
 import { compact } from "lodash";
-import { DefaultMap } from "@/shared/util/collections";
+import { DefaultMap } from "../util/collections";
 import type {
   GameStatePredicated,
   DiscreteGameStatePredicate,
   RangeGameStatePredicated,
   DiscreteGameStatePredicated,
-} from "@/shared/loot_tables/indexing";
-import { isDiscreteGameStatePredicate } from "@/shared/loot_tables/indexing";
-import type { GameStatePredicate } from "@/shared/loot_tables/predicates";
-import { log } from "@/shared/logging";
-import { getExecutablePredicates } from "@/shared/loot_tables/predicates";
+} from "../loot_tables/indexing";
+import { isDiscreteGameStatePredicate } from "../loot_tables/indexing";
+import type { GameStatePredicate } from "../loot_tables/predicates";
+import { log } from "../logging";
+import { getExecutablePredicates } from "../loot_tables/predicates";
 
 export type GameStatePredicatedValues<V> = {
   predicates: GameStatePredicate[];

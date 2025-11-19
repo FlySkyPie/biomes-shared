@@ -1,5 +1,5 @@
-import type { ReadonlyVec3, Vec3 } from "@/shared/math/types";
-import { Queue } from "@/shared/util/queue";
+import type { ReadonlyVec3, Vec3 } from "../math/types";
+import { Queue } from "../util/queue";
 
 class PushOnce<T extends { push: (pos: Vec3) => void }> {
   private done = new Set<string>();

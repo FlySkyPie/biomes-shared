@@ -1,9 +1,9 @@
-import { ChainableAbortController } from "@/shared/abort";
-import { log } from "@/shared/logging";
-import { Timer } from "@/shared/metrics/timer";
-import { mapIterable, removeValue } from "@/shared/util/collections";
-import { Queue } from "@/shared/util/queue";
-import { assertNever } from "@/shared/util/type_helpers";
+import { ChainableAbortController } from "../abort";
+import { log } from "../logging";
+import { Timer } from "../metrics/timer";
+import { mapIterable, removeValue } from "../util/collections";
+import { Queue } from "../util/queue";
+import { assertNever } from "../util/type_helpers";
 import { ok } from "assert";
 import { isFunction } from "lodash";
 import { types } from "util";

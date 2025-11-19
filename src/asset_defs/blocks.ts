@@ -1,4 +1,4 @@
-import primaryColorDefs from "@/shared/asset_defs/gen/primary_colors.json";
+import primaryColorDefs from "../asset_defs/gen/primary_colors.json";
 
 export type DyeID = number;
 export type DyeName = keyof typeof primaryColorDefs;

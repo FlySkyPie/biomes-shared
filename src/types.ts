@@ -1,13 +1,13 @@
-import { zMinigameType } from "@/shared/ecs/gen/types";
+import { zMinigameType } from "../ecs/gen/types";
 import {
   bagAsStringSymbol,
   defaultSchemaPathSymbol,
   entityIdSymbol,
   itemIdSymbol,
-} from "@/shared/game/zod_symbols";
-import { zBiomesId } from "@/shared/ids";
-import { zBox, zVec2f, zVec3f } from "@/shared/math/types";
-import { zImageUrls } from "@/shared/url_types";
+} from "../game/zod_symbols";
+import { zBiomesId } from "../ids";
+import { zBox, zVec2f, zVec3f } from "../math/types";
+import { zImageUrls } from "../url_types";
 import { z } from "zod";
 
 export const zShotMetadata = z.object({

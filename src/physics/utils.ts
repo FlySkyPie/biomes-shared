@@ -1,6 +1,6 @@
-import { add, mul, shiftAABB, viewDir } from "@/shared/math/linear";
-import type { AABB, Vec3 } from "@/shared/math/types";
-import type { CollisionIndex } from "@/shared/physics/types";
+import { add, mul, shiftAABB, viewDir } from "../math/linear";
+import type { AABB, Vec3 } from "../math/types";
+import type { CollisionIndex } from "../physics/types";
 
 export function intersecting(index: CollisionIndex, aabb: AABB) {
   let ret = false;

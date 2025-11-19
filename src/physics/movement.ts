@@ -1,16 +1,16 @@
-import { add, scale, shiftAABB, sub, truncate } from "@/shared/math/linear";
-import type { AABB, Vec3 } from "@/shared/math/types";
+import { add, scale, shiftAABB, sub, truncate } from "../math/linear";
+import type { AABB, Vec3 } from "../math/types";
 import {
   collisionConstraint,
   collisionConstraintWithClimbing,
   multibodyCollisionConstraint,
-} from "@/shared/physics/constraints";
+} from "../physics/constraints";
 import {
   airResistanceForce,
   escapeForce,
   frictionForce,
   gravityForce,
-} from "@/shared/physics/forces";
+} from "../physics/forces";
 import type {
   Body,
   ClimbableIndex,
@@ -18,9 +18,9 @@ import type {
   Constraint,
   Force,
   Movement,
-} from "@/shared/physics/types";
-import { intersecting } from "@/shared/physics/utils";
-import type { DeepReadonly } from "@/shared/util/type_helpers";
+} from "../physics/types";
+import { intersecting } from "../physics/utils";
+import type { DeepReadonly } from "../util/type_helpers";
 
 export type Named<T> = [string, T];
 

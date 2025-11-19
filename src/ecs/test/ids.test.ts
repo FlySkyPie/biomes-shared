@@ -1,4 +1,4 @@
-import { parseBiomesId } from "@/shared/ids";
+import { parseBiomesId } from "../ids";
 import assert from "assert";
 
 describe("Zod parsing", () => {

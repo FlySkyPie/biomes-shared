@@ -1,9 +1,9 @@
-import type { BiomesId } from "@/shared/ids";
-import { zBiomesId } from "@/shared/ids";
-import type { GroupDetailBundle } from "@/shared/types";
-import { zFeedPostBundle, zUserBundle } from "@/shared/types";
-import { jsonFetch, jsonPost } from "@/shared/util/fetch_helpers";
-import { pathWithQuery } from "@/shared/util/helpers";
+import type { BiomesId } from "../ids";
+import { zBiomesId } from "../ids";
+import type { GroupDetailBundle } from "../types";
+import { zFeedPostBundle, zUserBundle } from "../types";
+import { jsonFetch, jsonPost } from "../util/fetch_helpers";
+import { pathWithQuery } from "../util/helpers";
 import { z } from "zod";
 
 export const zResolveUsernameResponse = z.object({

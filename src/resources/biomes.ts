@@ -1,7 +1,7 @@
-import { isDisposable } from "@/shared/disposable";
-import type { Node, NodeCollector, NodeMap } from "@/shared/resources/core";
-import { KeepPurger } from "@/shared/resources/core";
-import type { PathMap } from "@/shared/resources/path_map";
+import { isDisposable } from "../disposable";
+import type { Node, NodeCollector, NodeMap } from "../resources/core";
+import { KeepPurger } from "../resources/core";
+import type { PathMap } from "../resources/path_map";
 import type {
   Args,
   CreateFn,
@@ -10,10 +10,10 @@ import type {
   Ret,
   TypedResourceDeps,
   TypedResources,
-} from "@/shared/resources/types";
-import { TypedResourcesBuilder } from "@/shared/resources/types";
-import { ifPromiseThen } from "@/shared/util/async";
-import { makeCvalHook } from "@/shared/util/cvals";
+} from "../resources/types";
+import { TypedResourcesBuilder } from "../resources/types";
+import { ifPromiseThen } from "../util/async";
+import { makeCvalHook } from "../util/cvals";
 import { ok } from "assert";
 import { isEqual } from "lodash";
 

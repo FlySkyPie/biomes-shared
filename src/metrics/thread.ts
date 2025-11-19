@@ -1,5 +1,5 @@
-import type { Closable } from "@/shared/closable";
-import { DeferredMetrics } from "@/shared/metrics/deferred";
+import type { Closable } from "../closable";
+import { DeferredMetrics } from "../metrics/deferred";
 import type {
   Counter,
   CounterConfig,
@@ -11,8 +11,8 @@ import type {
   Metrics,
   Summary,
   SummaryConfig,
-} from "@/shared/metrics/metrics";
-import { ReattachableMetrics } from "@/shared/metrics/metrics";
+} from "../metrics/metrics";
+import { ReattachableMetrics } from "../metrics/metrics";
 import type { Remote } from "comlink";
 import { expose, releaseProxy, wrap } from "comlink";
 import nodeEndpoint from "comlink/dist/umd/node-adapter";

@@ -1,6 +1,6 @@
-import { isBinaryData } from "@/shared/util/binary";
-import { RpcError } from "@/shared/zrpc/errors";
-import * as grpc from "@/shared/zrpc/grpc";
+import { isBinaryData } from "../util/binary";
+import { RpcError } from "../zrpc/errors";
+import * as grpc from "../zrpc/grpc";
 import { mapValues } from "lodash";
 import { FLOAT32_OPTIONS, Packr } from "msgpackr";
 import { render } from "prettyjson";

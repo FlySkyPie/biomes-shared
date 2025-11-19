@@ -1,7 +1,7 @@
 /* eslint-disable no-console */
-import type { AsDelta, ReadonlyEntity } from "@/shared/ecs/gen/entities";
-import { DefaultMap } from "@/shared/util/collections";
-import { zrpcSerialize } from "@/shared/zrpc/serde";
+import type { AsDelta, ReadonlyEntity } from "../ecs/gen/entities";
+import { DefaultMap } from "../util/collections";
+import { zrpcSerialize } from "../zrpc/serde";
 
 export class ComponentStats {
   observations: number[] = [];

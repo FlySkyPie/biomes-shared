@@ -1,9 +1,9 @@
-import type { ProposedChange } from "@/shared/ecs/change";
-import { zChange, zProposedChange } from "@/shared/ecs/zod";
-import type { FirehoseEvent } from "@/shared/firehose/events";
-import { zFirehoseEvent } from "@/shared/firehose/events";
-import type { BiomesId } from "@/shared/ids";
-import { zBiomesId } from "@/shared/ids";
+import type { ProposedChange } from "../ecs/change";
+import { zChange, zProposedChange } from "../ecs/zod";
+import type { FirehoseEvent } from "../firehose/events";
+import { zFirehoseEvent } from "../firehose/events";
+import type { BiomesId } from "../ids";
+import { zBiomesId } from "../ids";
 import type { ZodType } from "zod";
 import { z } from "zod";
 

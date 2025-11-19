@@ -1,44 +1,44 @@
-import { getBiscuit } from "@/shared/bikkie/active";
-import { BikkieIds } from "@/shared/bikkie/ids";
+import { getBiscuit } from "../bikkie/active";
+import { BikkieIds } from "../bikkie/ids";
 import type {
   PlayerModifier,
   PlayerModifiersRequired,
-} from "@/shared/bikkie/schema/types";
+} from "../bikkie/schema/types";
 import {
   zPlayerModifiers,
   zPlayerModifiersRequired,
-} from "@/shared/bikkie/schema/types";
+} from "../bikkie/schema/types";
 import type {
   ReadonlyBuffsComponent,
   ReadonlySelectedItem,
   ReadonlyWearing,
-} from "@/shared/ecs/gen/components";
+} from "../ecs/gen/components";
 import type {
   AsDelta,
   ComponentName,
   ReadonlyEntity,
   ReadonlyEntityWith,
-} from "@/shared/ecs/gen/entities";
+} from "../ecs/gen/entities";
 import type {
   EcsResourceDeps,
   EcsResources,
-} from "@/shared/game/ecs_resources";
+} from "../game/ecs_resources";
 
-import { terrainIdToBlock } from "@/shared/bikkie/terrain";
-import { CAVE_OCCLUSION_THRESHOLD, MUCKED_THRESHOLD } from "@/shared/constants";
-import type { Buff, Item, ReadonlyBuffsList } from "@/shared/ecs/gen/types";
-import { anItem } from "@/shared/game/item";
-import { TerrainHelper } from "@/shared/game/terrain_helper";
-import type { BiomesId } from "@/shared/ids";
+import { terrainIdToBlock } from "../bikkie/terrain";
+import { CAVE_OCCLUSION_THRESHOLD, MUCKED_THRESHOLD } from "../constants";
+import type { Buff, Item, ReadonlyBuffsList } from "../ecs/gen/types";
+import { anItem } from "../game/item";
+import { TerrainHelper } from "../game/terrain_helper";
+import type { BiomesId } from "../ids";
 import {
   EPSILON,
   anchorAndSizeToAABB,
   centerAABB,
   mul,
   sub,
-} from "@/shared/math/linear";
-import type { AABB, Vec3 } from "@/shared/math/types";
-import type { VoxelooModule } from "@/shared/wasm/types";
+} from "../math/linear";
+import type { AABB, Vec3 } from "../math/types";
+import type { VoxelooModule } from "../wasm/types";
 import { ok } from "assert";
 
 const DEFAULT_PLAYER_SCALE = 1;

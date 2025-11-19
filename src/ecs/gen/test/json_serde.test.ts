@@ -1,6 +1,6 @@
-import { Entity } from "@/shared/ecs/gen/entities";
-import { EntitySerde, SerializeForServer } from "@/shared/ecs/gen/json_serde";
-import { generateTestId } from "@/shared/test_helpers";
+import { Entity } from "../ecs/gen/entities";
+import { EntitySerde, SerializeForServer } from "../ecs/gen/json_serde";
+import { generateTestId } from "../test_helpers";
 import assert from "assert";
 
 const TEST_ID = generateTestId();

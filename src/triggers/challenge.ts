@@ -1,7 +1,7 @@
-import type { Biscuit } from "@/shared/bikkie/schema/attributes";
-import type { BiomesId } from "@/shared/ids";
-import type { StoredTriggerDefinition } from "@/shared/triggers/schema";
-import { MultiMap } from "@/shared/util/collections";
+import type { Biscuit } from "../bikkie/schema/attributes";
+import type { BiomesId } from "../ids";
+import type { StoredTriggerDefinition } from "../triggers/schema";
+import { MultiMap } from "../util/collections";
 
 export function visitTrigger(
   def: StoredTriggerDefinition | undefined,

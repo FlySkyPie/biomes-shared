@@ -1,7 +1,7 @@
-import type { BiomesId } from "@/shared/ids";
-import type { ImageUrls } from "@/shared/url_types";
-import type { UserInfoBundle } from "@/shared/util/fetch_bundles";
-import type { Vec3 } from "@/shared/math/types";
+import type { BiomesId } from "../ids";
+import type { ImageUrls } from "../url_types";
+import type { UserInfoBundle } from "../util/fetch_bundles";
+import type { Vec3 } from "../math/types";
 
 export type ImageSizes = "thumbnail" | "grid" | "big";
 

@@ -1,9 +1,9 @@
-import { ChainableAbortController } from "@/shared/abort";
-import { log } from "@/shared/logging";
-import { createCounter } from "@/shared/metrics/metrics";
-import { sleep } from "@/shared/util/async";
-import { RpcClientError } from "@/shared/zrpc/errors";
-import * as grpc from "@/shared/zrpc/grpc";
+import { ChainableAbortController } from "../abort";
+import { log } from "../logging";
+import { createCounter } from "../metrics/metrics";
+import { sleep } from "../util/async";
+import { RpcClientError } from "../zrpc/errors";
+import * as grpc from "../zrpc/grpc";
 
 // Backoff is initially immediate, and then will use exponential backoff
 // with a jitter up to the below maximum.

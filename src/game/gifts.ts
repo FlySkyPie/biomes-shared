@@ -1,4 +1,4 @@
-import { secondsSinceEpochToDate } from "@/shared/ecs/config";
+import { secondsSinceEpochToDate } from "../ecs/config";
 
 export function resetGiveGiftDate(lastGiftTimeSeconds?: number) {
   // Reset if the gifts were last given before midnight UTC

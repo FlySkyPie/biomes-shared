@@ -1,4 +1,4 @@
-import { Delayed, sleep } from "@/shared/util/async";
+import { Delayed, sleep } from "../util/async";
 
 // TODO: Figure out how to make these routines use a simulation time instead of system time.
 function now() {

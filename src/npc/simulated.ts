@@ -1,29 +1,29 @@
-import { applyProposedChange } from "@/shared/ecs/change";
-import { secondsSinceEpoch } from "@/shared/ecs/config";
-import type { Emote, Health } from "@/shared/ecs/gen/components";
-import { NpcMetadata, NpcState } from "@/shared/ecs/gen/components";
-import type { Delta, DeltaWith } from "@/shared/ecs/gen/delta";
-import { PatchableEntity } from "@/shared/ecs/gen/delta";
-import type { AsDelta, Npc, ReadonlyEntity } from "@/shared/ecs/gen/entities";
+import { applyProposedChange } from "../ecs/change";
+import { secondsSinceEpoch } from "../ecs/config";
+import type { Emote, Health } from "../ecs/gen/components";
+import { NpcMetadata, NpcState } from "../ecs/gen/components";
+import type { Delta, DeltaWith } from "../ecs/gen/delta";
+import { PatchableEntity } from "../ecs/gen/delta";
+import type { AsDelta, Npc, ReadonlyEntity } from "../ecs/gen/entities";
 import {
   UpdateNpcHealthEvent,
   UpdatePlayerHealthEvent,
   type AnyEvent,
-} from "@/shared/ecs/gen/events";
-import type { OptionalDamageSource } from "@/shared/ecs/gen/types";
-import type { BiomesId } from "@/shared/ids";
-import { log } from "@/shared/logging";
-import type { Vec2, Vec3 } from "@/shared/math/types";
-import { idToNpcType } from "@/shared/npc/bikkie";
-import { killNpc } from "@/shared/npc/modify_health";
-import type { DeserializedNpcState } from "@/shared/npc/serde";
+} from "../ecs/gen/events";
+import type { OptionalDamageSource } from "../ecs/gen/types";
+import type { BiomesId } from "../ids";
+import { log } from "../logging";
+import type { Vec2, Vec3 } from "../math/types";
+import { idToNpcType } from "../npc/bikkie";
+import { killNpc } from "../npc/modify_health";
+import type { DeserializedNpcState } from "../npc/serde";
 import {
   deserializeNpcCustomState,
   serializeNpcCustomState,
-} from "@/shared/npc/serde";
-import { TickUpdates } from "@/shared/npc/updates";
-import { removeFalsyInPlace } from "@/shared/util/object";
-import type { DeepReadonly } from "@/shared/util/type_helpers";
+} from "../npc/serde";
+import { TickUpdates } from "../npc/updates";
+import { removeFalsyInPlace } from "../util/object";
+import type { DeepReadonly } from "../util/type_helpers";
 
 export class SimulatedNpc {
   public readonly type;

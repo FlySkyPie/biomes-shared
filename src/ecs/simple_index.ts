@@ -1,6 +1,6 @@
-import type { Entity } from "@/shared/ecs/gen/entities";
-import type { Index, IndexQuery } from "@/shared/ecs/selectors/selector";
-import type { BiomesId } from "@/shared/ids";
+import type { Entity } from "../ecs/gen/entities";
+import type { Index, IndexQuery } from "../ecs/selectors/selector";
+import type { BiomesId } from "../ids";
 
 export interface SimpleIndex extends Index {
   scanAll(): Generator<BiomesId, void, undefined>;

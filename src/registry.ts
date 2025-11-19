@@ -1,5 +1,5 @@
-import { log } from "@/shared/logging";
-import { Timer } from "@/shared/metrics/timer";
+import { log } from "../logging";
+import { Timer } from "../metrics/timer";
 import { ok } from "assert";
 import { entries, keys, mapValues, reverse, valuesIn, zipObject } from "lodash";
 

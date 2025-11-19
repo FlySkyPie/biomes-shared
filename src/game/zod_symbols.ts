@@ -1,7 +1,7 @@
-import type { SchemaPath } from "@/shared/bikkie/schema/biomes";
-import type { Item } from "@/shared/ecs/extern";
-import type { CameraMode } from "@/shared/game/types";
-import type { BiomesId } from "@/shared/ids";
+import type { SchemaPath } from "../bikkie/schema/biomes";
+import type { Item } from "../ecs/extern";
+import type { CameraMode } from "../game/types";
+import type { BiomesId } from "../ids";
 import type { ZodType, ZodTypeAny } from "zod";
 import { z } from "zod";
 

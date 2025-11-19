@@ -1,6 +1,6 @@
-import type { SchemaPathsOf } from "@/shared/bikkie/core";
-import { Bikkie } from "@/shared/bikkie/core";
-import type { attribs } from "@/shared/bikkie/schema/attributes";
+import type { SchemaPathsOf } from "../bikkie/core";
+import { Bikkie } from "../bikkie/core";
+import type { attribs } from "../bikkie/schema/attributes";
 
 declare global {
   var __bikkieSchema: Bikkie<any, any>; // eslint-disable-line no-var

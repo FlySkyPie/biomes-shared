@@ -9,11 +9,11 @@ import type {
   Metrics,
   Summary,
   SummaryConfig,
-} from "@/shared/metrics/metrics";
-import { TimeseriesWithRate } from "@/shared/util/counters";
-import type { CvalDatabase } from "@/shared/util/cvals";
-import { makeCvalHook } from "@/shared/util/cvals";
-import type { JSONable } from "@/shared/util/type_helpers";
+} from "../metrics/metrics";
+import { TimeseriesWithRate } from "../util/counters";
+import type { CvalDatabase } from "../util/cvals";
+import { makeCvalHook } from "../util/cvals";
+import type { JSONable } from "../util/type_helpers";
 import { ok } from "assert";
 import { cloneDeep, isNumber } from "lodash";
 

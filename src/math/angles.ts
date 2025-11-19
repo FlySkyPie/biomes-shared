@@ -1,6 +1,6 @@
 // All units are in radians.
 
-import type { ReadonlyVec2, Vec2 } from "@/shared/math/types";
+import type { ReadonlyVec2, Vec2 } from "../math/types";
 import { clamp } from "lodash";
 
 // Returns a number in [0, 2pi].
