@@ -1,0 +1,10 @@
+{
+  "name": "@flyskypie/biomes-shared",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  },
+  "license": "MIT",
+  "packageManager": "pnpm@10.22.0"
+}
