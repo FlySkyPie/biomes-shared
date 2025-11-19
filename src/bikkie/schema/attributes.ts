@@ -1,16 +1,16 @@
-import type { ShaperName } from "../asset_defs/shapers";
-import type { ShapeName } from "../asset_defs/shapes";
-import { bakeAttributes } from "../bikkie/attributes";
+import type { ShaperName } from "../../asset_defs/shapers";
+import type { ShapeName } from "../../asset_defs/shapes";
+import { bakeAttributes } from "../attributes";
 import type {
   AbstractBiscuit,
   BiscuitFromAttributeSelection,
   SelectFallbackAttributes,
-} from "../bikkie/core";
-import type { AnimationInfo } from "../bikkie/schema/animation";
-import { zAnimationInfo } from "../bikkie/schema/animation";
-import type { AnyBinaryAttribute } from "../bikkie/schema/binary";
-import { typedBinaryAttribute } from "../bikkie/schema/binary";
-import type { IconSettings } from "../bikkie/schema/icons";
+} from "../core";
+import type { AnimationInfo } from "../schema/animation";
+import { zAnimationInfo } from "../schema/animation";
+import type { AnyBinaryAttribute } from "../schema/binary";
+import { typedBinaryAttribute } from "../schema/binary";
+import type { IconSettings } from "../schema/icons";
 import type {
   BikkieUnmuck,
   BuildingRequirements,
@@ -33,7 +33,7 @@ import type {
   RepeatableCadence,
   SurfaceSlip,
   TextSignConfiguration,
-} from "../bikkie/schema/types";
+} from "../schema/types";
 import {
   bikkieAABB,
   bikkieBagSpec,
@@ -93,27 +93,27 @@ import {
   bikkieUnmuck,
   bikkkieNavigationAid,
   protectionProjection,
-} from "../bikkie/schema/types";
-import type { BagSpec } from "../game/bag_spec";
+} from "../schema/types";
+import type { BagSpec } from "../../game/bag_spec";
 import type {
   BuffType,
   Buffs,
   BuffsAndProbabilities,
-} from "../game/buff_specs";
-import type { FarmSpec, FertilizerEffect } from "../game/farming";
-import type { DropTable } from "../game/item_specs";
-import type { NavigationAid, TriggerIcon } from "../game/types";
-import type { BiomesId } from "../ids";
-import { zBiomesId } from "../ids";
-import type { AffineTransform } from "../math/affine";
-import type { AABB, Vec3 } from "../math/types";
-import type { NpcEffectProfile } from "../npc/effect_profiles";
-import type { NpcGlobals } from "../npc/npc_globals";
-import type { Behavior } from "../npc/npc_types";
-import type { SpawnConstraints } from "../npc/spawn_events";
-import type { StoredTriggerDefinition } from "../triggers/schema";
-import { isBinaryData } from "../util/binary";
-import { compactMap } from "../util/collections";
+} from "../../game/buff_specs";
+import type { FarmSpec, FertilizerEffect } from "../../game/farming";
+import type { DropTable } from "../../game/item_specs";
+import type { NavigationAid, TriggerIcon } from "../../game/types";
+import type { BiomesId } from "../../ids";
+import { zBiomesId } from "../../ids";
+import type { AffineTransform } from "../../math/affine";
+import type { AABB, Vec3 } from "../../math/types";
+import type { NpcEffectProfile } from "../../npc/effect_profiles";
+import type { NpcGlobals } from "../../npc/npc_globals";
+import type { Behavior } from "../../npc/npc_types";
+import type { SpawnConstraints } from "../../npc/spawn_events";
+import type { StoredTriggerDefinition } from "../../triggers/schema";
+import { isBinaryData } from "../../util/binary";
+import { compactMap } from "../../util/collections";
 import { ok } from "assert";
 import { memoize, values } from "lodash";
 import type { ZodType } from "zod";

@@ -1,4 +1,4 @@
-import { typedBinaryAttribute } from "../bikkie/schema/binary";
+import { typedBinaryAttribute } from "../schema/binary";
 import { memoize } from "lodash";
 import type { ZodType } from "zod";
 import { z } from "zod";
