@@ -10,8 +10,11 @@
     "test": "vitest"
   },
   "dependencies": {
+    "zod": "^3.25.76",
+    "lodash": "^4.17.21"
   },
   "devDependencies": {
+    "@types/lodash": "^4.14.194"
   },
   "license": "MIT",
   "files": [
