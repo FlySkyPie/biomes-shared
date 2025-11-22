@@ -14,20 +14,20 @@ import {
   ShardWater,
 } from "@flyskypie/biomes-ecs";
 import type { PatchableEntity } from "@flyskypie/biomes-ecs";
-import { SHARD_SHAPE } from "../game/shard";
-import { BufferedSparseBlockU32 } from "../game/terrain/buffering/buffered_sparse_like";
-import { BufferedTerrainTensor } from "../game/terrain/buffering/buffered_terrain_tensor";
-import { BufferedVolumeBlockU32 } from "../game/terrain/buffering/buffered_volume_block";
-import { lazyObject } from "../util/lazy";
-import { loadBlock, saveBlockWrapper } from "../wasm/biomes";
-import type { DataType } from "../wasm/tensors";
-import { Tensor } from "../wasm/tensors";
-import type { VoxelooModule } from "../wasm/types";
+import { SHARD_SHAPE } from "../../game/shard";
+import { BufferedSparseBlockU32 } from "../../game/terrain/buffering/buffered_sparse_like";
+import { BufferedTerrainTensor } from "../../game/terrain/buffering/buffered_terrain_tensor";
+import { BufferedVolumeBlockU32 } from "../../game/terrain/buffering/buffered_volume_block";
+import { lazyObject } from "../../util/lazy";
+import { loadBlock, saveBlockWrapper } from "../../wasm/biomes";
+import type { DataType } from "../../wasm/tensors";
+import { Tensor } from "../../wasm/tensors";
+import type { VoxelooModule } from "../../wasm/types";
 import type {
   SparseBlock,
   ValueType,
   VolumeBlock,
-} from "../wasm/types/biomes";
+} from "../../wasm/types/biomes";
 import { ok } from "assert";
 import { mapValues } from "lodash";
 

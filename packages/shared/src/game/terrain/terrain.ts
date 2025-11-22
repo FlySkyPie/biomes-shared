@@ -1,21 +1,21 @@
-import { type DyeID } from "../asset_defs/blocks";
-import type { ShapeID } from "../asset_defs/shapes";
-import type { TerrainID } from "../asset_defs/terrain";
+import { type DyeID } from "../../asset_defs/blocks";
+import type { ShapeID } from "../../asset_defs/shapes";
+import type { TerrainID } from "../../asset_defs/terrain";
 import type { ReadonlyBox } from "@flyskypie/biomes-ecs";
 import { PatchableEntity } from "@flyskypie/biomes-ecs";
 import type { Entity, ReadonlyEntity } from "@flyskypie/biomes-ecs";
-import { TerrainRestorationDiffWriter } from "../game/restoration";
-import { voxelShard, type ShardId } from "../game/shard";
-import type { OnDemandBufferedTerrain } from "../game/terrain/on_demand_buffers";
+import { TerrainRestorationDiffWriter } from "../../game/restoration";
+import { voxelShard, type ShardId } from "../../game/shard";
+import type { OnDemandBufferedTerrain } from "../../game/terrain/on_demand_buffers";
 import {
   ON_DEMAND_TERRAIN_SPECS,
   makeOnDemandTerrainBuffers,
-} from "../game/terrain/on_demand_buffers";
-import { INVALID_BIOMES_ID, type BiomesId } from "../ids";
-import { centerAABB } from "../math/linear";
-import type { ReadonlyVec3 } from "../math/types";
-import { getLazyObjectMaterializedValues, lazy } from "../util/lazy";
-import type { VoxelooModule } from "../wasm/types";
+} from "../../game/terrain/on_demand_buffers";
+import { INVALID_BIOMES_ID, type BiomesId } from "../../ids";
+import { centerAABB } from "../../math/linear";
+import type { ReadonlyVec3 } from "../../math/types";
+import { getLazyObjectMaterializedValues, lazy } from "../../util/lazy";
+import type { VoxelooModule } from "../../wasm/types";
 import { ok } from "assert";
 import { capitalize } from "lodash";
 

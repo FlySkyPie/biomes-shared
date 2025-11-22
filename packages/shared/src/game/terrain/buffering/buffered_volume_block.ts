@@ -1,7 +1,7 @@
-import { SHARD_SHAPE } from "../game/shard";
-import { Sparse3 } from "../util/sparse";
-import type { VoxelooModule } from "../wasm/types";
-import type { SparseBlock, VolumeBlock } from "../wasm/types/biomes";
+import { SHARD_SHAPE } from "../../../game/shard";
+import { Sparse3 } from "../../../util/sparse";
+import type { VoxelooModule } from "../../../wasm/types";
+import type { SparseBlock, VolumeBlock } from "../../../wasm/types/biomes";
 
 export class BufferedVolumeBlockU32 {
   private readonly buffer: Sparse3<number>;

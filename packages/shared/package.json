@@ -29,7 +29,10 @@
     "abort-controller-x": "^0.4.1",
     "three": "^0.152.2",
     "fastpriorityqueue": "^0.7.4",
-    "prom-client": "^14.2.0"
+    "prom-client": "^14.2.0",
+    "comlink": "^4.4.1",
+    "spark-md5": "^3.0.2",
+    "isomorphic-ws": "^5.0.0"
   },
   "devDependencies": {
     "@types/assert": "^1.5.11",
@@ -41,6 +44,7 @@
     "typed-emitter": "^2.1.0",
     "@types/pluralize": "^0.0.29",
     "@types/ua-parser-js": "^0.7.36",
-    "@types/three": "^0.151.0"
+    "@types/three": "^0.151.0",
+    "@types/spark-md5": "^3.0.2"
   }
 }
