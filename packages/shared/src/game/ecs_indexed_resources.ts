@@ -8,7 +8,7 @@ import {
   RobotsByCreatorIdSelector,
   RobotsByLandmarkNameSelector,
   TerrainShardSelector,
-} from "../ecs/gen/selectors";
+} from "@flyskypie/biomes-ecs";
 import type { KeyIndex } from "../ecs/key_index";
 import type { SpecifiedComponentSelector } from "../ecs/selectors/helper";
 import type { Table } from "../ecs/table";

@@ -3,7 +3,7 @@ import type {
   ReadonlyVec3f,
   ReadonlyVec4i,
   Vec3f,
-} from "../ecs/gen/types";
+} from "@flyskypie/biomes-ecs";
 import { absMax as absMaxScalar } from "../math/math";
 import type {
   AABB,

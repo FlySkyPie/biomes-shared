@@ -1,5 +1,5 @@
-import type { DynamicBuffer } from "../wasm/buffers";
-import type { Dir, Vec3f, Vec3i } from "../wasm/types/common";
+import type { DynamicBuffer } from "../buffers";
+import type { Dir, Vec3f, Vec3i } from "./common";
 
 export const BLOCK_VALUE_TYPES = [
   "Bool",

@@ -1,7 +1,7 @@
-import type { Vec3 } from "../math/types";
-import type { DataType } from "../wasm/tensors";
-import type { DynamicBuffer } from "../wasm/types/buffer";
-import type { Vec3i } from "../wasm/types/common";
+import type { Vec3 } from "../../math/types";
+import type { DataType } from "../../wasm/tensors";
+import type { DynamicBuffer } from "./buffer";
+import type { Vec3i } from "./common";
 
 export interface CppTensor<T extends DataType> {
   shape: Vec3;

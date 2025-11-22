@@ -1,5 +1,5 @@
-import type { DeltaWith } from "../ecs/gen/delta";
-import type { OptionalDamageSource } from "../ecs/gen/types";
+import type { DeltaWith } from "@flyskypie/biomes-ecs";
+import type { OptionalDamageSource } from "@flyskypie/biomes-ecs";
 import { log } from "../logging";
 import { createCounter } from "../metrics/metrics";
 import type { NpcType } from "../npc/bikkie";

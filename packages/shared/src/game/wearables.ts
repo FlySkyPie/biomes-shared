@@ -1,7 +1,7 @@
 import type { WearableSlot } from "../bikkie/ids";
 import { BikkieIds, WEARABLE_SLOTS } from "../bikkie/ids";
 import type { Biscuit } from "../bikkie/schema/attributes";
-import type { Item } from "../ecs/gen/types";
+import type { Item } from "@flyskypie/biomes-ecs";
 import { lazy } from "../util/lazy";
 
 const WEARABLE_ATTRIBUTE = lazy(

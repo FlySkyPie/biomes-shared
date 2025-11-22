@@ -1,5 +1,5 @@
-import type { ItemBag, ReadonlyItemBag } from "../ecs/gen/types";
-import { deserializeItemBag, serializeItemBag } from "../ecs/gen/types";
+import type { ItemBag, ReadonlyItemBag } from "@flyskypie/biomes-ecs";
+import { deserializeItemBag, serializeItemBag } from "@flyskypie/biomes-ecs";
 import type { BagSpec } from "../game/bag_spec";
 import { bagSpecToBag, bagToBagSpec } from "../game/items";
 

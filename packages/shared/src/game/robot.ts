@@ -3,11 +3,11 @@ import { secondsSinceEpoch } from "../ecs/config";
 import type {
   ReadonlyContainerInventory,
   RobotComponent,
-} from "../ecs/gen/components";
+} from "@flyskypie/biomes-ecs";
 import type {
   ItemAndCount,
   ReadonlyItemAndCount,
-} from "../ecs/gen/types";
+} from "@flyskypie/biomes-ecs";
 import { countOf } from "../game/items";
 import type { AABB } from "../math/types";
 

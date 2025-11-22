@@ -1,7 +1,7 @@
 import type { Change } from "../ecs/change";
-import { Iced, Label, Position } from "../ecs/gen/components";
+import { Iced, Label, Position } from "@flyskypie/biomes-ecs";
 import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
-import { PositionSelector } from "../ecs/gen/selectors";
+import { PositionSelector } from "@flyskypie/biomes-ecs";
 import type { EagerProposedChange, Layer } from "../ecs/layered_table";
 import { LayeredTable } from "../ecs/layered_table";
 import { MetaIndexTableImpl, VersionedTableImpl } from "../ecs/table";

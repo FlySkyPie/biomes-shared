@@ -1,4 +1,4 @@
-import type { Vec2f } from "../ecs/gen/types";
+import type { Vec2f } from "@flyskypie/biomes-ecs";
 import { modulo } from "../math/linear";
 import type { ReadonlyVec2 } from "../math/types";
 

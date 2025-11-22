@@ -1,7 +1,7 @@
-import type { ShardId } from "../game/shard";
-import type { Vec2, Vec3 } from "../math/types";
-import type { DynamicBuffer } from "../wasm/types/buffer";
-import type { Occluder } from "../wasm/types/culling";
+import type { ShardId } from "../../game/shard";
+import type { Vec2, Vec3 } from "../../math/types";
+import type { DynamicBuffer } from "./buffer";
+import type { Occluder } from "./culling";
 
 export interface ShardsModule {
   // Routines.

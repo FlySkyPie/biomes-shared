@@ -1,5 +1,5 @@
-import { stripLeadingSlash } from "../util/helpers";
-import { valueLiteral } from "../util/type_helpers";
+import { stripLeadingSlash } from "./util/helpers";
+import { valueLiteral } from "./util/type_helpers";
 import type { ZodType } from "zod";
 import { z } from "zod";
 

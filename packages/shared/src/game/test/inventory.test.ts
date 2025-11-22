@@ -1,5 +1,5 @@
 import { BikkieIds } from "../bikkie/ids";
-import { Inventory } from "../ecs/gen/components";
+import { Inventory } from "@flyskypie/biomes-ecs";
 import type { OwnedItems } from "../game/inventory";
 import {
   createInventorySafeBag,

@@ -1,5 +1,5 @@
 import type { AsDelta, Npc } from "@flyskypie/biomes-ecs";
-import type { AnyEvent } from "../ecs/gen/events";
+import type { AnyEvent } from "@flyskypie/biomes-ecs";
 
 export class TickUpdates {
   constructor(

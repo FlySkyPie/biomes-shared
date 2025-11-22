@@ -1,6 +1,6 @@
 // Base ACL functions to avoid circular deps
 
-import type { AclAction, ReadonlyAcl } from "../ecs/gen/types";
+import type { AclAction, ReadonlyAcl } from "@flyskypie/biomes-ecs";
 import type { BiomesId } from "../ids";
 
 export type ReadonlyIndexedAcl = ReadonlyAcl & {

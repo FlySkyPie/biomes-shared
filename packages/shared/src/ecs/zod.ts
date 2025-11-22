@@ -1,12 +1,12 @@
 import type { Change, ProposedChange } from "../ecs/change";
 import type { Entity, ReadonlyEntity } from "@flyskypie/biomes-ecs";
-import type { Event } from "../ecs/gen/events";
-import type { SerializeTarget } from "../ecs/gen/json_serde";
+import type { Event } from "@flyskypie/biomes-ecs";
+import type { SerializeTarget } from "@flyskypie/biomes-ecs";
 import {
   EntitySerde,
   EventSerde,
   SerializeForServer,
-} from "../ecs/gen/json_serde";
+} from "@flyskypie/biomes-ecs";
 import { ChangeSerde } from "../ecs/serde";
 import type { CustomSerializedType } from "../zrpc/custom_types";
 import { makeZodType } from "../zrpc/custom_types";

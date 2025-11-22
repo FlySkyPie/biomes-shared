@@ -6,7 +6,7 @@ import { zShapeName } from "../../asset_defs/shapes";
 import { makeAttributeType } from "../../bikkie/attributes";
 import type { IconSettings } from "../../bikkie/schema/icons";
 import { DEFAULT_ICON_SETTINGS } from "../../bikkie/schema/icons";
-import { type MinigameType } from "../../ecs/gen/types";
+import { type MinigameType } from "@flyskypie/biomes-ecs";
 import { getAclPreset } from "../../game/acls_base";
 import { zBagSpec } from "../../game/bag_spec";
 import {

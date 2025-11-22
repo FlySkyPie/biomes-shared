@@ -1,4 +1,4 @@
-import type { ReadonlyVec3i } from "../ecs/gen/types";
+import type { ReadonlyVec3i } from "@flyskypie/biomes-ecs";
 import {
   isEntryDomainAabb,
   type EntryDomain,

@@ -1,5 +1,5 @@
-import type { Vec2, Vec3 } from "../math/types";
-import type { CppTensor } from "../wasm/types/tensors";
+import type { Vec2, Vec3 } from "../../math/types";
+import type { CppTensor } from "./tensors";
 
 interface VoxelIdSetCtor {
   new (): VoxelIdSet;

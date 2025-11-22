@@ -1,7 +1,7 @@
 import type { Isomorphism } from "../asset_defs/shapes";
 import type { TerrainID } from "../asset_defs/terrain";
 import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
-import { CollideableSelector } from "../ecs/gen/selectors";
+import { CollideableSelector } from "@flyskypie/biomes-ecs";
 import type { Table } from "../ecs/table";
 import { getAabbForEntity } from "../game/entity_sizes";
 import type { BiomesId } from "../ids";

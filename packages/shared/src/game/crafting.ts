@@ -1,6 +1,6 @@
 import { bikkieDerived, getBiscuits } from "../bikkie/active";
 import { BikkieIds } from "../bikkie/ids";
-import type { Item } from "../ecs/gen/types";
+import type { Item } from "@flyskypie/biomes-ecs";
 import { countOf } from "../game/items";
 import { getBagSpecHash } from "../game/recipes";
 import type { BiomesId } from "../ids";

@@ -1,6 +1,6 @@
 import type { ReadonlyChanges } from "../ecs/change";
-import { Label, Position } from "../ecs/gen/components";
-import { PositionSelector } from "../ecs/gen/selectors";
+import { Label, Position } from "@flyskypie/biomes-ecs";
+import { PositionSelector } from "@flyskypie/biomes-ecs";
 import type {
   EntityState,
   VersionedTable,

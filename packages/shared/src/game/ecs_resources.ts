@@ -3,7 +3,7 @@ import { changedBiomesId } from "../ecs/change";
 import type {
   ComponentResourcePaths,
   ReadonlyWorldMetadata,
-} from "../ecs/gen/components";
+} from "@flyskypie/biomes-ecs";
 import type { EntityResourcePaths } from "@flyskypie/biomes-ecs";
 import {
   ENTITY_PROP_TO_RESOURCE_PATH,

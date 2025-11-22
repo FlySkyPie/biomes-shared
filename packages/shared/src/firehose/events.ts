@@ -1,4 +1,4 @@
-import { zItemAndCount, zLifetimeStatsType } from "../ecs/gen/types";
+import { zItemAndCount, zLifetimeStatsType } from "@flyskypie/biomes-ecs";
 import { zItem } from "../game/item";
 import { zCameraMode } from "../game/types";
 import {

@@ -1,6 +1,6 @@
 import { integralCurrencyAmount } from "../asset_defs/currency";
 import { BikkieIds } from "../bikkie/ids";
-import type { ReadonlyVec3f } from "../ecs/gen/types";
+import type { ReadonlyVec3f } from "@flyskypie/biomes-ecs";
 import { dist } from "../math/linear";
 
 export const WARP_BLING_ROYALTY_PERCENTAGE = 10n;

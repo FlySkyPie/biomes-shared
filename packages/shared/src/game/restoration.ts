@@ -1,6 +1,6 @@
 import type { SpecialRoles } from "../acl_types";
 import { secondsSinceEpoch } from "../ecs/config";
-import type * as ecs from "../ecs/gen/components";
+import type * as ecs from "@flyskypie/biomes-ecs";
 import type {
   AsDelta,
   EntityWith,
@@ -11,7 +11,7 @@ import type {
   ReadonlyAclDomain,
   ReadonlyTerrainRestorationEntry,
   TerrainRestorationEntry,
-} from "../ecs/gen/types";
+} from "@flyskypie/biomes-ecs";
 import { createComponentSelector } from "../ecs/selectors/helper";
 import type { Table } from "../ecs/table";
 import { actionAllowed } from "../game/acls";

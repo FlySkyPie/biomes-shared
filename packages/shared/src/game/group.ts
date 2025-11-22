@@ -8,10 +8,10 @@ import type { TerrainID } from "../asset_defs/terrain";
 import { BikkieIds } from "../bikkie/ids";
 import { attribs } from "../bikkie/schema/attributes";
 import { using } from "../deletable";
-import type { ReadonlyBox } from "../ecs/gen/components";
-import { Box } from "../ecs/gen/components";
+import type { ReadonlyBox } from "@flyskypie/biomes-ecs";
+import { Box } from "@flyskypie/biomes-ecs";
 
-import type { Item } from "../ecs/gen/types";
+import type { Item } from "@flyskypie/biomes-ecs";
 import { fromBlockId, fromFloraId, fromGlassId } from "../game/ids";
 import { anItem } from "../game/item";
 import type { BiomesId } from "../ids";

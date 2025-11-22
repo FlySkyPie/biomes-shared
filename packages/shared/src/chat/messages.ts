@@ -1,4 +1,4 @@
-import { zLifetimeStatsType, zOptionalBiomesId } from "../ecs/gen/types";
+import { zLifetimeStatsType, zOptionalBiomesId } from "@flyskypie/biomes-ecs";
 import {
   zAddedToInventoryOverflowEvent,
   zBeginTradeEvent,

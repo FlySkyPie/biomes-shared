@@ -1,6 +1,6 @@
 import { BikkieIds } from "../bikkie/ids";
 import { using } from "../deletable";
-import type { GroupComponent } from "../ecs/gen/components";
+import type { GroupComponent } from "@flyskypie/biomes-ecs";
 import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import { Npc } from "@flyskypie/biomes-ecs";
 import { scanGroupTensor } from "../game/group";

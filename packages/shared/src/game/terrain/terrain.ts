@@ -1,8 +1,8 @@
 import { type DyeID } from "../asset_defs/blocks";
 import type { ShapeID } from "../asset_defs/shapes";
 import type { TerrainID } from "../asset_defs/terrain";
-import type { ReadonlyBox } from "../ecs/gen/components";
-import { PatchableEntity } from "../ecs/gen/delta";
+import type { ReadonlyBox } from "@flyskypie/biomes-ecs";
+import { PatchableEntity } from "@flyskypie/biomes-ecs";
 import type { Entity, ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import { TerrainRestorationDiffWriter } from "../game/restoration";
 import { voxelShard, type ShardId } from "../game/shard";

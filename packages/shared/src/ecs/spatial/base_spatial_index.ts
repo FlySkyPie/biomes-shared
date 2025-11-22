@@ -2,7 +2,7 @@ import type {
   ReadonlyVec3f,
   ReadonlyVec3i,
   ShardId,
-} from "../ecs/gen/types";
+} from "@flyskypie/biomes-ecs";
 import type { SpatialQueryOptions } from "../ecs/spatial/types";
 import {
   isEntryDomainAabb,

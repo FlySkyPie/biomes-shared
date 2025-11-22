@@ -6,7 +6,7 @@ import {
   terrainIdToBlockOrDie,
 } from "../bikkie/terrain";
 import { using } from "../deletable";
-import { zVec2f, zVec3f } from "../ecs/gen/types";
+import { zVec2f, zVec3f } from "@flyskypie/biomes-ecs";
 import {
   isomorphismForTensorEntry,
   scanGroupTensor,

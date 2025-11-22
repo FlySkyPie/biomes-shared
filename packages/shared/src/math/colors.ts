@@ -1,4 +1,4 @@
-import type { ReadonlyVec3f, ReadonlyVec4f } from "../ecs/gen/types";
+import type { ReadonlyVec3f, ReadonlyVec4f } from "@flyskypie/biomes-ecs";
 
 export function numberToRGBA(color: number): ReadonlyVec4f {
   return [

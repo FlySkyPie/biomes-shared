@@ -1,4 +1,4 @@
-import type { ReadonlyWorldMetadata } from "../ecs/gen/components";
+import type { ReadonlyWorldMetadata } from "@flyskypie/biomes-ecs";
 import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import { getAabbForEntity } from "../game/entity_sizes";
 import { anItem } from "../game/item";

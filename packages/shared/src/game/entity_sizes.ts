@@ -1,6 +1,6 @@
 import type { Create, Update } from "../ecs/change";
 import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
-import type { PlaceableAnimation } from "../ecs/gen/types";
+import type { PlaceableAnimation } from "@flyskypie/biomes-ecs";
 import { getAabbForPlaceableEntity } from "../game/placeables";
 import { playerAABB } from "../game/players";
 import { discreteRotation, sizeAABB } from "../math/linear";

@@ -2,7 +2,7 @@ import type { PaletteOption } from "../asset_defs/color_palettes";
 import { isPaletteOption } from "../asset_defs/color_palettes";
 import { attribs } from "../bikkie/schema/attributes";
 import type { AnyBinaryAttribute } from "../bikkie/schema/binary";
-import type { Item } from "../ecs/gen/types";
+import type { Item } from "@flyskypie/biomes-ecs";
 import { anItem } from "../game/item";
 
 export type DyeColor = PaletteOption<"color_palettes/item_primary_colors">;

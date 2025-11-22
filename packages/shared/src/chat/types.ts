@@ -1,6 +1,6 @@
 import type { ChatMessage } from "../chat/messages";
 import { zChatMessage } from "../chat/messages";
-import { zVec3f } from "../ecs/gen/types";
+import { zVec3f } from "@flyskypie/biomes-ecs";
 import { zBiomesId } from "../ids";
 import { z } from "zod";
 

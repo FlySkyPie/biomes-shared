@@ -1,5 +1,5 @@
-import type { ReadonlyVec3f } from "../ecs/gen/types";
-import type { Dir } from "../wasm/types/common";
+import type { ReadonlyVec3f } from "@flyskypie/biomes-ecs";
+import type { Dir } from "./common";
 
 export interface VoxelsModule {
   march(

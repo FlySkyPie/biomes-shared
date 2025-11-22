@@ -4,7 +4,7 @@ import {
   changedBiomesId,
   mergeChange,
 } from "../ecs/change";
-import { SerializeForServer } from "../ecs/gen/json_serde";
+import { SerializeForServer } from "@flyskypie/biomes-ecs";
 import { ChangeSerde } from "../ecs/serde";
 import { generateTestId } from "../test_helpers";
 import assert from "assert";

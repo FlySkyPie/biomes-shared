@@ -1,7 +1,7 @@
 /* eslint-disable no-console */
 import type { AsDelta, ReadonlyEntity } from "@flyskypie/biomes-ecs";
-import { DefaultMap } from "../util/collections";
-import { zrpcSerialize } from "../zrpc/serde";
+import { DefaultMap } from "./util/collections";
+import { zrpcSerialize } from "./zrpc/serde";
 
 export class ComponentStats {
   observations: number[] = [];

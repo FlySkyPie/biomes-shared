@@ -1,5 +1,5 @@
-import { log } from "../logging";
-import { getNowMs } from "../util/helpers";
+import { log } from "./logging";
+import { getNowMs } from "./util/helpers";
 
 export class LightTrace {
   private readonly start: number;

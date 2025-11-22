@@ -12,7 +12,7 @@ import type {
   ReadonlyBuffsComponent,
   ReadonlySelectedItem,
   ReadonlyWearing,
-} from "../ecs/gen/components";
+} from "@flyskypie/biomes-ecs";
 import type {
   AsDelta,
   ComponentName,
@@ -26,7 +26,7 @@ import type {
 
 import { terrainIdToBlock } from "../bikkie/terrain";
 import { CAVE_OCCLUSION_THRESHOLD, MUCKED_THRESHOLD } from "../constants";
-import type { Buff, Item, ReadonlyBuffsList } from "../ecs/gen/types";
+import type { Buff, Item, ReadonlyBuffsList } from "@flyskypie/biomes-ecs";
 import { anItem } from "../game/item";
 import { TerrainHelper } from "../game/terrain_helper";
 import type { BiomesId } from "../ids";

@@ -1,7 +1,7 @@
 import type {
   InventoryAssignmentPattern,
   ItemBag,
-} from "../ecs/gen/types";
+} from "@flyskypie/biomes-ecs";
 import type { BagSpec } from "../game/bag_spec";
 import type { Item } from "../game/item";
 import { bagSpecToBag, createBag } from "../game/items";

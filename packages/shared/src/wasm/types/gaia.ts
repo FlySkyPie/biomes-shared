@@ -1,9 +1,9 @@
-import type { ReadonlyVec2i, ReadonlyVec3i } from "../ecs/gen/types";
-import type { ReadonlyVec3 } from "../math/types";
-import type { DynamicBuffer } from "../wasm/buffers";
-import type { DataType } from "../wasm/tensors";
-import type { SparseBlock, VolumeBlock } from "../wasm/types/biomes";
-import type { Vec3i } from "../wasm/types/common";
+import type { ReadonlyVec2i, ReadonlyVec3i } from "@flyskypie/biomes-ecs";
+import type { ReadonlyVec3 } from "../../math/types";
+import type { DynamicBuffer } from "../buffers";
+import type { DataType } from "../tensors";
+import type { SparseBlock, VolumeBlock } from "./biomes";
+import type { Vec3i } from "./common";
 import type {
   DyeTensor,
   GrowthTensor,
@@ -11,8 +11,8 @@ import type {
   OcclusionTensor,
   TerrainTensor,
   WaterTensor,
-} from "../wasm/types/galois";
-import type { CppTensor } from "../wasm/types/tensors";
+} from "./galois";
+import type { CppTensor } from "./tensors";
 
 export type AABB = { v0: ReadonlyVec3; v1: ReadonlyVec3 };
 

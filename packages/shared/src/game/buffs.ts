@@ -1,4 +1,4 @@
-import type { Buff, Item } from "../ecs/gen/types";
+import type { Buff, Item } from "@flyskypie/biomes-ecs";
 import type { BuffType } from "../game/buff_specs";
 import { anItem } from "../game/item";
 import type { BiomesId } from "../ids";

@@ -1,5 +1,5 @@
 import { using, usingAll } from "../deletable";
-import type { Vec3i } from "../ecs/gen/types";
+import type { Vec3i } from "@flyskypie/biomes-ecs";
 import { makeDynamicBuffer } from "../wasm/buffers";
 import type { VoxelooModule } from "../wasm/types";
 import type {

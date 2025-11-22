@@ -12,8 +12,8 @@ import {
   ShardShapes,
   ShardSkyOcclusion,
   ShardWater,
-} from "../ecs/gen/components";
-import type { PatchableEntity } from "../ecs/gen/delta";
+} from "@flyskypie/biomes-ecs";
+import type { PatchableEntity } from "@flyskypie/biomes-ecs";
 import { SHARD_SHAPE } from "../game/shard";
 import { BufferedSparseBlockU32 } from "../game/terrain/buffering/buffered_sparse_like";
 import { BufferedTerrainTensor } from "../game/terrain/buffering/buffered_terrain_tensor";

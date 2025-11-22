@@ -1,7 +1,7 @@
 import type { Entity } from "@flyskypie/biomes-ecs";
-import { zEntity } from "../ecs/zod";
-import type { BiomesId } from "../ids";
-import { zrpcWebDeserialize } from "../zrpc/serde";
+import { zEntity } from "./ecs/zod";
+import type { BiomesId } from "./ids";
+import { zrpcWebDeserialize } from "./zrpc/serde";
 
 let nextId = 1 as BiomesId;
 

@@ -1,7 +1,7 @@
 import type { Change, ProposedChange } from "../ecs/change";
 import type { AsDelta, Entity } from "@flyskypie/biomes-ecs";
-import type { SerializeTarget } from "../ecs/gen/json_serde";
-import { EntitySerde } from "../ecs/gen/json_serde";
+import type { SerializeTarget } from "@flyskypie/biomes-ecs";
+import { EntitySerde } from "@flyskypie/biomes-ecs";
 import { parseBiomesId } from "../ids";
 import { isBinaryData, normalizeBinaryData } from "../util/binary";
 import type { JSONable } from "../util/type_helpers";

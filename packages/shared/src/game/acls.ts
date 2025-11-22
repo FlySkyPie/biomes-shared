@@ -1,7 +1,7 @@
 import { isAclAction, type SpecialRoles } from "../acl_types";
 import { terrainLifetime } from "../asset_defs/quirk_helpers";
 import type { ReadonlyEntityWith } from "@flyskypie/biomes-ecs";
-import { TerrainShardSelector } from "../ecs/gen/selectors";
+import { TerrainShardSelector } from "@flyskypie/biomes-ecs";
 import type {
   AclAction,
   Item,
@@ -9,7 +9,7 @@ import type {
   ReadonlyAclDomain,
   ReadonlyVec3i,
   ShardId,
-} from "../ecs/gen/types";
+} from "@flyskypie/biomes-ecs";
 import type { Table } from "../ecs/table";
 import type { ReadonlyIndexedAcl } from "../game/acls_base";
 import { DEFAULT_MUCK_ACL, inheritFromLand } from "../game/acls_base";

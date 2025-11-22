@@ -2,9 +2,9 @@ import type {
   ProtectionAcls,
   ProtectionProjection,
 } from "../bikkie/schema/types";
-import { ProjectsProtection } from "../ecs/gen/components";
+import { ProjectsProtection } from "@flyskypie/biomes-ecs";
 import type { ReadonlyEntityWith } from "@flyskypie/biomes-ecs";
-import type { Acl } from "../ecs/gen/types";
+import type { Acl } from "@flyskypie/biomes-ecs";
 import { createComponentSelector } from "../ecs/selectors/helper";
 import type { Table } from "../ecs/table";
 import type { ReadonlyIndexedAcl } from "../game/acls_base";

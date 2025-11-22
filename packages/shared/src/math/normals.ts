@@ -1,4 +1,4 @@
-import type { Vec2f } from "../ecs/gen/types";
+import type { Vec2f } from "@flyskypie/biomes-ecs";
 import type { Vec3 } from "../math/types";
 import { Dir } from "../wasm/types/common";
 

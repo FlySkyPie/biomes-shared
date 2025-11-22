@@ -1,16 +1,16 @@
 import { applyProposedChange } from "../ecs/change";
 import { secondsSinceEpoch } from "../ecs/config";
-import type { Emote, Health } from "../ecs/gen/components";
-import { NpcMetadata, NpcState } from "../ecs/gen/components";
-import type { Delta, DeltaWith } from "../ecs/gen/delta";
-import { PatchableEntity } from "../ecs/gen/delta";
+import type { Emote, Health } from "@flyskypie/biomes-ecs";
+import { NpcMetadata, NpcState } from "@flyskypie/biomes-ecs";
+import type { Delta, DeltaWith } from "@flyskypie/biomes-ecs";
+import { PatchableEntity } from "@flyskypie/biomes-ecs";
 import type { AsDelta, Npc, ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import {
   UpdateNpcHealthEvent,
   UpdatePlayerHealthEvent,
   type AnyEvent,
-} from "../ecs/gen/events";
-import type { OptionalDamageSource } from "../ecs/gen/types";
+} from "@flyskypie/biomes-ecs";
+import type { OptionalDamageSource } from "@flyskypie/biomes-ecs";
 import type { BiomesId } from "../ids";
 import { log } from "../logging";
 import type { Vec2, Vec3 } from "../math/types";

@@ -3,7 +3,7 @@ import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import type {
   ReadonlyDamageSource,
   ReadonlyOptionalDamageSource,
-} from "../ecs/gen/types";
+} from "@flyskypie/biomes-ecs";
 import type { BiomesId } from "../ids";
 import { idToNpcType } from "../npc/bikkie";
 

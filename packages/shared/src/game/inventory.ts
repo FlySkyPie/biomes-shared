@@ -13,7 +13,7 @@ import type {
   ReadonlyWearing,
   SelectedItem,
   Wearing,
-} from "../ecs/gen/components";
+} from "@flyskypie/biomes-ecs";
 import type {
   ItemBag,
   ItemBagReference,
@@ -23,7 +23,7 @@ import type {
   ReadonlyItemBag,
   ReadonlyItemContainer,
   ReadonlyOwnedItemReference,
-} from "../ecs/gen/types";
+} from "@flyskypie/biomes-ecs";
 import { anItem, cloneDeepWithItems } from "../game/item";
 import {
   addToBag,

@@ -1,4 +1,4 @@
-import type { ReadonlyVec3f } from "../ecs/gen/types";
+import type { ReadonlyVec3f } from "@flyskypie/biomes-ecs";
 import type {
   ReadonlyAABB,
   ReadonlySphere,

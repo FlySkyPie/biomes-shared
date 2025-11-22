@@ -1,10 +1,10 @@
 import { BikkieIds } from "../bikkie/ids";
-import { type ReadonlyWorldMetadata } from "../ecs/gen/components";
+import { type ReadonlyWorldMetadata } from "@flyskypie/biomes-ecs";
 import {
   CollideableSelector,
   NpcSelector,
   PlayerSelector,
-} from "../ecs/gen/selectors";
+} from "@flyskypie/biomes-ecs";
 import { SpatialIndex } from "../ecs/spatial/spatial_index";
 import type { Table } from "../ecs/table";
 import type { IndexedEcsResourcePaths } from "../game/ecs_indexed_resources";

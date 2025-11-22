@@ -23,7 +23,7 @@ import type {
   ReadonlyItemContainer,
   ReadonlyItemSet,
   ReadonlyPricedItemContainer,
-} from "../ecs/gen/types";
+} from "@flyskypie/biomes-ecs";
 import type { BagSpec } from "../game/bag_spec";
 import type { TakeOptions } from "../game/inventory";
 import type { Item, ItemPayload } from "../game/item";
