@@ -1,5 +1,5 @@
 import type { Change, ProposedChange } from "../ecs/change";
-import type { Entity, ReadonlyEntity } from "../ecs/gen/entities";
+import type { Entity, ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import type { Event } from "../ecs/gen/events";
 import type { SerializeTarget } from "../ecs/gen/json_serde";
 import {

@@ -1,5 +1,5 @@
 import { secondsSinceEpoch } from "../ecs/config";
-import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import { CollisionHelper } from "../game/collision";
 import {
   add,

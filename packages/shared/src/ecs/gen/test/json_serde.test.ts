@@ -1,4 +1,4 @@
-import { Entity } from "../ecs/gen/entities";
+import { Entity } from "@flyskypie/biomes-ecs";
 import { EntitySerde, SerializeForServer } from "../ecs/gen/json_serde";
 import { generateTestId } from "../test_helpers";
 import assert from "assert";

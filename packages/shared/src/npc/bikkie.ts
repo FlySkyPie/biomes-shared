@@ -1,7 +1,7 @@
 import { getBiscuits } from "../bikkie/active";
 import { BikkieIds } from "../bikkie/ids";
 import { bikkie } from "../bikkie/schema/biomes";
-import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import type {
   EcsResourceDeps,
   EcsResources,

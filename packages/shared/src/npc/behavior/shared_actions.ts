@@ -1,4 +1,4 @@
-import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import type { BoxesIndex } from "../game/collision";
 import { CollisionHelper } from "../game/collision";
 import {

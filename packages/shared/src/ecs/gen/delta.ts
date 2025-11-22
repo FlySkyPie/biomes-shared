@@ -7,7 +7,7 @@ import {
   COMPONENT_PROP_NAME_TO_ID,
   Entity,
   ReadonlyEntity,
-} from "../ecs/gen/entities";
+} from "@flyskypie/biomes-ecs";
 import { BiomesId } from "../ids";
 import { removeNilishInPlace } from "../util/object";
 import { entriesIn } from "lodash";

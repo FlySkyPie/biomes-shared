@@ -9,7 +9,7 @@ import {
   changedBiomesId,
   mergeChange,
 } from "../ecs/change";
-import type { ComponentName, ReadonlyEntity } from "../ecs/gen/entities";
+import type { ComponentName, ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import type {
   DeltaSinceToken,
   EntityState,

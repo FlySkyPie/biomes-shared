@@ -1,5 +1,5 @@
 import { DeletableScope } from "../deletable";
-import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import { SHARD_SHAPE } from "../game/shard";
 import { lazyLoadBlockWrapper } from "../wasm/biomes";
 import { Tensor } from "../wasm/tensors";

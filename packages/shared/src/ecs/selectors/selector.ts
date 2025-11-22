@@ -3,7 +3,7 @@ import type {
   Entity,
   ReadonlyEntity,
   ReadonlyEntityWith,
-} from "../ecs/gen/entities";
+} from "@flyskypie/biomes-ecs";
 import type { BiomesId } from "../ids";
 
 export interface Index {

@@ -1,5 +1,5 @@
 import type { Change, ProposedChange } from "../ecs/change";
-import type { AsDelta, Entity } from "../ecs/gen/entities";
+import type { AsDelta, Entity } from "@flyskypie/biomes-ecs";
 import type { SerializeTarget } from "../ecs/gen/json_serde";
 import { EntitySerde } from "../ecs/gen/json_serde";
 import { parseBiomesId } from "../ids";

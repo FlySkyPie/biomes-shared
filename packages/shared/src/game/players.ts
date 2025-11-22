@@ -18,7 +18,7 @@ import type {
   ComponentName,
   ReadonlyEntity,
   ReadonlyEntityWith,
-} from "../ecs/gen/entities";
+} from "@flyskypie/biomes-ecs";
 import type {
   EcsResourceDeps,
   EcsResources,

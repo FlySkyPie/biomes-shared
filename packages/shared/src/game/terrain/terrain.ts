@@ -3,7 +3,7 @@ import type { ShapeID } from "../asset_defs/shapes";
 import type { TerrainID } from "../asset_defs/terrain";
 import type { ReadonlyBox } from "../ecs/gen/components";
 import { PatchableEntity } from "../ecs/gen/delta";
-import type { Entity, ReadonlyEntity } from "../ecs/gen/entities";
+import type { Entity, ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import { TerrainRestorationDiffWriter } from "../game/restoration";
 import { voxelShard, type ShardId } from "../game/shard";
 import type { OnDemandBufferedTerrain } from "../game/terrain/on_demand_buffers";

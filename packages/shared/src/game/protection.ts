@@ -3,7 +3,7 @@ import type {
   ProtectionProjection,
 } from "../bikkie/schema/types";
 import { ProjectsProtection } from "../ecs/gen/components";
-import type { ReadonlyEntityWith } from "../ecs/gen/entities";
+import type { ReadonlyEntityWith } from "@flyskypie/biomes-ecs";
 import type { Acl } from "../ecs/gen/types";
 import { createComponentSelector } from "../ecs/selectors/helper";
 import type { Table } from "../ecs/table";

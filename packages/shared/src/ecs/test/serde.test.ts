@@ -1,5 +1,5 @@
 import type { Label, RigidBody } from "../ecs/gen/components";
-import type { Entity } from "../ecs/gen/entities";
+import type { Entity } from "@flyskypie/biomes-ecs";
 import { EntitySerde, SerializeForServer } from "../ecs/gen/json_serde";
 import { ChangeSerde } from "../ecs/serde";
 import { generateTestId } from "../test_helpers";

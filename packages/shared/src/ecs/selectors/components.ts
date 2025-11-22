@@ -1,8 +1,8 @@
 import type {
   ReadonlyEntity,
   ReadonlyEntityWith,
-} from "../ecs/gen/entities";
-import { Entity } from "../ecs/gen/entities";
+} from "@flyskypie/biomes-ecs";
+import { Entity } from "@flyskypie/biomes-ecs";
 import type { MultiQuery, PointQuery } from "../ecs/selectors/selector";
 import type { BiomesId } from "../ids";
 

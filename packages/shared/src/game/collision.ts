@@ -1,5 +1,5 @@
 import type { ReadonlyWorldMetadata } from "../ecs/gen/components";
-import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import { getAabbForEntity } from "../game/entity_sizes";
 import { anItem } from "../game/item";
 import * as Shards from "../game/shard";

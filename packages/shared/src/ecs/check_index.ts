@@ -1,4 +1,4 @@
-import type { Entity } from "../ecs/gen/entities";
+import type { Entity } from "@flyskypie/biomes-ecs";
 import type { SimpleIndex } from "../ecs/simple_index";
 import type { BiomesId } from "../ids";
 

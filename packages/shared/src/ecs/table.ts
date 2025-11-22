@@ -9,7 +9,7 @@ import type {
   ComponentName,
   ReadonlyEntity,
   ReadonlyEntityWith,
-} from "../ecs/gen/entities";
+} from "@flyskypie/biomes-ecs";
 import type { MetaIndex, SelectorQuery } from "../ecs/selectors/selector";
 import type { VersionStamper } from "../ecs/version";
 import { TickVersionStamper } from "../ecs/version";

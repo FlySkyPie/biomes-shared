@@ -1,5 +1,5 @@
 import { usingAll } from "../deletable";
-import type { Entity } from "../ecs/gen/entities";
+import type { Entity } from "@flyskypie/biomes-ecs";
 import {
   loadDiff,
   loadDye,

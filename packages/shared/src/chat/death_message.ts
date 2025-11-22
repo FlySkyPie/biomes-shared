@@ -1,5 +1,5 @@
 import type { DeathMessage, DeathReason } from "../chat/messages";
-import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import type {
   ReadonlyDamageSource,
   ReadonlyOptionalDamageSource,

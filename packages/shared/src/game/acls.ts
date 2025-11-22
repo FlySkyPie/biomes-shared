@@ -1,6 +1,6 @@
 import { isAclAction, type SpecialRoles } from "../acl_types";
 import { terrainLifetime } from "../asset_defs/quirk_helpers";
-import type { ReadonlyEntityWith } from "../ecs/gen/entities";
+import type { ReadonlyEntityWith } from "@flyskypie/biomes-ecs";
 import { TerrainShardSelector } from "../ecs/gen/selectors";
 import type {
   AclAction,

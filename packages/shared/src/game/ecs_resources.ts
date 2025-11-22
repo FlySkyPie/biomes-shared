@@ -4,12 +4,12 @@ import type {
   ComponentResourcePaths,
   ReadonlyWorldMetadata,
 } from "../ecs/gen/components";
-import type { EntityResourcePaths } from "../ecs/gen/entities";
+import type { EntityResourcePaths } from "@flyskypie/biomes-ecs";
 import {
   ENTITY_PROP_TO_RESOURCE_PATH,
   Entity,
   RESOURCE_PATH_TO_ENTITY_PROP,
-} from "../ecs/gen/entities";
+} from "@flyskypie/biomes-ecs";
 import { WorldMetadataId } from "../ecs/ids";
 import type { MetaIndex } from "../ecs/selectors/selector";
 import type { Table, VersionedTable } from "../ecs/table";

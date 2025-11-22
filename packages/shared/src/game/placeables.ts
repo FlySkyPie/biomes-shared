@@ -1,4 +1,4 @@
-import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import type { ExtentsContext } from "../game/entity_sizes";
 import { anItem } from "../game/item";
 import type { BiomesId } from "../ids";

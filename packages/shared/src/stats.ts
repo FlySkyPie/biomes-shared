@@ -1,5 +1,5 @@
 /* eslint-disable no-console */
-import type { AsDelta, ReadonlyEntity } from "../ecs/gen/entities";
+import type { AsDelta, ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import { DefaultMap } from "../util/collections";
 import { zrpcSerialize } from "../zrpc/serde";
 

@@ -2,7 +2,7 @@ import type {
   AsDelta,
   Entity,
   ReadonlyEntity,
-} from "../ecs/gen/entities";
+} from "@flyskypie/biomes-ecs";
 import type { BiomesId } from "../ids";
 import { removeNilishInPlace } from "../util/object";
 import { assertNever } from "../util/type_helpers";

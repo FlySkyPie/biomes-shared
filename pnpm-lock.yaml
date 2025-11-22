@@ -30,9 +30,9 @@ importers:
 
   packages/shared:
     dependencies:
-      '@types/assert':
-        specifier: ^1.5.11
-        version: 1.5.11
+      '@flyskypie/biomes-ecs':
+        specifier: workspace:^
+        version: link:../ecs
       assert:
         specifier: ^2.0.0
         version: 2.1.0
@@ -46,6 +46,9 @@ importers:
         specifier: ^3.25.76
         version: 3.25.76
     devDependencies:
+      '@types/assert':
+        specifier: ^1.5.11
+        version: 1.5.11
       '@types/lodash':
         specifier: ^4.14.194
         version: 4.17.20

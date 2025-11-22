@@ -5,7 +5,7 @@ import type {
   AsDelta,
   EntityWith,
   ReadonlyEntityWith,
-} from "../ecs/gen/entities";
+} from "@flyskypie/biomes-ecs";
 import type {
   AclAction,
   ReadonlyAclDomain,

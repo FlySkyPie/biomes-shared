@@ -2,7 +2,7 @@ import type { Change } from "../ecs/change";
 import {
   COMPONENT_ID_TO_PROP_NAME,
   type ComponentName,
-} from "../ecs/gen/entities";
+} from "@flyskypie/biomes-ecs";
 import type { Table } from "../ecs/table";
 import type { BiomesId } from "../ids";
 import { MultiMap } from "../util/collections";

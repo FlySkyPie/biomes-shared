@@ -7,7 +7,7 @@
   "license": "MIT",
   "packageManager": "pnpm@10.22.0",
   "dependencies": {
-    "@types/assert": "^1.5.11",
+    "@flyskypie/biomes-ecs": "workspace:^",
     "assert": "^2.0.0",
     "zod": "^3.25.76",
     "lodash": "^4.17.21",
@@ -15,6 +15,7 @@
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
+    "@types/assert": "^1.5.11",
     "@types/lodash": "^4.14.194",
     "typed-emitter": "^2.1.0",
     "@types/md5": "^2.3.2"

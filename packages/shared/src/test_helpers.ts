@@ -1,4 +1,4 @@
-import type { Entity } from "../ecs/gen/entities";
+import type { Entity } from "@flyskypie/biomes-ecs";
 import { zEntity } from "../ecs/zod";
 import type { BiomesId } from "../ids";
 import { zrpcWebDeserialize } from "../zrpc/serde";

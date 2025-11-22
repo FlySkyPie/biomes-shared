@@ -1,5 +1,5 @@
 import type { Create, Update } from "../ecs/change";
-import type { Entity } from "../ecs/gen/entities";
+import type { Entity } from "@flyskypie/biomes-ecs";
 import type { IndexQuery } from "../ecs/selectors/selector";
 import { BaseSpatialIndex } from "../ecs/spatial/base_spatial_index";
 import type {

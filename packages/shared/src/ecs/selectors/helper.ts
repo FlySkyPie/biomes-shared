@@ -1,5 +1,5 @@
 import { CheckIndex } from "../ecs/check_index";
-import { Entity } from "../ecs/gen/entities";
+import { Entity } from "@flyskypie/biomes-ecs";
 import type { KeyFn, KeyIndex } from "../ecs/key_index";
 import { KeyIndexQuery, SimpleKeyIndex } from "../ecs/key_index";
 import {

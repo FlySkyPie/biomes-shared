@@ -2,7 +2,7 @@ import type {
   Entity,
   EntityWith,
   ReadonlyEntityWith,
-} from "../ecs/gen/entities";
+} from "@flyskypie/biomes-ecs";
 import {
   ProtectionByTeamIdSelector,
   RobotsByCreatorIdSelector,

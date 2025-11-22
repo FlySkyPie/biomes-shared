@@ -1,5 +1,5 @@
 import { APIError } from "../api/errors";
-import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import type { ReadonlyVec3f } from "../ecs/gen/types";
 import { centerAABB } from "../math/linear";
 import type { RecursiveJSONable } from "../util/type_helpers";

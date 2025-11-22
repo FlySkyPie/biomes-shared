@@ -4,7 +4,7 @@ import type { Emote, Health } from "../ecs/gen/components";
 import { NpcMetadata, NpcState } from "../ecs/gen/components";
 import type { Delta, DeltaWith } from "../ecs/gen/delta";
 import { PatchableEntity } from "../ecs/gen/delta";
-import type { AsDelta, Npc, ReadonlyEntity } from "../ecs/gen/entities";
+import type { AsDelta, Npc, ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import {
   UpdateNpcHealthEvent,
   UpdatePlayerHealthEvent,

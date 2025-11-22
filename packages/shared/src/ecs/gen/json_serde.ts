@@ -2,7 +2,7 @@
 // Content Hash: fc42476112110b6097a0d1c04b0b9aca
 
 import * as c from "../ecs/gen/components";
-import * as e from "../ecs/gen/entities";
+import * as e from "@flyskypie/biomes-ecs";
 import * as ev from "../ecs/gen/events";
 import * as t from "../ecs/gen/types";
 import { BiomesId, isBiomesId, zBiomesId, parseBiomesId } from "../ids";

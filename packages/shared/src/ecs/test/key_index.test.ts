@@ -1,4 +1,4 @@
-import type { EntityWith } from "../ecs/gen/entities";
+import type { EntityWith } from "@flyskypie/biomes-ecs";
 import { SimpleKeyIndex } from "../ecs/key_index";
 import { generateTestId } from "../test_helpers";
 import assert from "assert";

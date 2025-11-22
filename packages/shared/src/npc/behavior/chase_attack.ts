@@ -1,7 +1,7 @@
 import { secondsSinceEpoch } from "../ecs/config";
 import { Emote } from "../ecs/gen/components";
-import type { ReadonlyEntity } from "../ecs/gen/entities";
-import { Entity } from "../ecs/gen/entities";
+import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
+import { Entity } from "@flyskypie/biomes-ecs";
 import {
   getPlayerBuffs,
   getPlayerModifiersFromBuffs,

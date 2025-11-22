@@ -1,5 +1,5 @@
 import type { Create, Update } from "../ecs/change";
-import type { ReadonlyEntity } from "../ecs/gen/entities";
+import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import type { PlaceableAnimation } from "../ecs/gen/types";
 import { getAabbForPlaceableEntity } from "../game/placeables";
 import { playerAABB } from "../game/players";
