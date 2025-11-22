@@ -1,15 +1,15 @@
-import { makeDisposable } from "../disposable";
-import type { IndexedEcsResourcePaths } from "../game/ecs_indexed_resources";
-import * as Shards from "../game/shard";
-import type { BiomesResourcesBuilder } from "../resources/biomes";
-import type { PathDef } from "../resources/path_map";
+import { makeDisposable } from "../../disposable";
+import type { IndexedEcsResourcePaths } from "../../game/ecs_indexed_resources";
+import * as Shards from "../../game/shard";
+import type { BiomesResourcesBuilder } from "../../resources/biomes";
+import type { PathDef } from "../../resources/path_map";
 import type {
   TypedResourceDeps,
   TypedResources,
-} from "../resources/types";
-import { Tensor } from "../wasm/tensors";
-import type { VoxelooModule } from "../wasm/types";
-import type { BoxDict } from "../wasm/types/galois";
+} from "../../resources/types";
+import { Tensor } from "../../wasm/tensors";
+import type { VoxelooModule } from "../../wasm/types";
+import type { BoxDict } from "../../wasm/types/galois";
 
 export interface WaterOnlyResourcePaths {
   "/water/tensor": PathDef<[Shards.ShardId], Tensor<"U8">>;

@@ -3,11 +3,11 @@ import type {
   ReadonlyVec3i,
   ShardId,
 } from "@flyskypie/biomes-ecs";
-import type { SpatialQueryOptions } from "../ecs/spatial/types";
+import type { SpatialQueryOptions } from "../../ecs/spatial/types";
 import {
   isEntryDomainAabb,
   type EntryDomain,
-} from "../ecs/spatial/types";
+} from "../../ecs/spatial/types";
 import {
   aabbForBucketPos,
   bucketsWithinAabb,
@@ -15,15 +15,15 @@ import {
   entryDomainContainsPoint,
   entryDomainIntersectsAabb,
   entryDomainIntersectsSphereSq,
-} from "../ecs/spatial/util";
-import { SHARD_DIM, shardEncode, voxelShard } from "../game/shard";
-import type { BiomesId } from "../ids";
+} from "../../ecs/spatial/util";
+import { SHARD_DIM, shardEncode, voxelShard } from "../../game/shard";
+import type { BiomesId } from "../../ids";
 import type {
   ReadonlyAABB,
   ReadonlySphere,
   ReadonlyVec3,
-} from "../math/types";
-import { MultiMap } from "../util/collections";
+} from "../../math/types";
+import { MultiMap } from "../../util/collections";
 import { ok } from "assert";
 
 // Implements common functionality of spatial indexing, but no update method.

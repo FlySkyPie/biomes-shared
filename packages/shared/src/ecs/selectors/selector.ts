@@ -1,10 +1,10 @@
-import type { Create, Update } from "../ecs/change";
+import type { Create, Update } from "../../ecs/change";
 import type {
   Entity,
   ReadonlyEntity,
   ReadonlyEntityWith,
 } from "@flyskypie/biomes-ecs";
-import type { BiomesId } from "../ids";
+import type { BiomesId } from "../../ids";
 
 export interface Index {
   readonly size: number;

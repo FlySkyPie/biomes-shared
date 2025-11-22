@@ -1,20 +1,20 @@
-import { secondsSinceEpoch } from "../ecs/config";
+import { secondsSinceEpoch } from "../../ecs/config";
 import { Emote } from "@flyskypie/biomes-ecs";
 import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import { Entity } from "@flyskypie/biomes-ecs";
 import {
   getPlayerBuffs,
   getPlayerModifiersFromBuffs,
-} from "../game/players";
-import type { BiomesId } from "../ids";
-import { zBiomesId } from "../ids";
-import { degToRad, diffAngle } from "../math/angles";
-import { distSq, length, sub, yaw } from "../math/linear";
-import type { ReadonlyVec3 } from "../math/types";
-import { isSafeZone } from "../npc/behavior/common";
-import type { Environment } from "../npc/environment";
-import type { BehaviorChaseAttackParams } from "../npc/npc_types";
-import type { SimulatedNpc } from "../npc/simulated";
+} from "../../game/players";
+import type { BiomesId } from "../../ids";
+import { zBiomesId } from "../../ids";
+import { degToRad, diffAngle } from "../../math/angles";
+import { distSq, length, sub, yaw } from "../../math/linear";
+import type { ReadonlyVec3 } from "../../math/types";
+import { isSafeZone } from "../../npc/behavior/common";
+import type { Environment } from "../../npc/environment";
+import type { BehaviorChaseAttackParams } from "../../npc/npc_types";
+import type { SimulatedNpc } from "../../npc/simulated";
 import { ok } from "assert";
 import { z } from "zod";
 

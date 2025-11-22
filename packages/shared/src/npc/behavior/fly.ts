@@ -5,19 +5,19 @@ import {
   scale,
   sub,
   zeroVector,
-} from "../math/linear";
-import type { AABB, Vec3 } from "../math/types";
+} from "../../math/linear";
+import type { AABB, Vec3 } from "../../math/types";
 import {
   awayFromBlocksAndBounds,
   awayFromPlayer,
   getRandomDirection,
   getVolumeTakenByBox,
   towardsCurrentDirection,
-} from "../npc/behavior/shared_actions";
-import type { Environment } from "../npc/environment";
-import type { SimulatedNpc } from "../npc/simulated";
-import { toForce } from "../physics/forces";
-import type { Force } from "../physics/types";
+} from "../../npc/behavior/shared_actions";
+import type { Environment } from "../../npc/environment";
+import type { SimulatedNpc } from "../../npc/simulated";
+import { toForce } from "../../physics/forces";
+import type { Force } from "../../physics/types";
 import { ok } from "assert";
 
 export function flyTick(

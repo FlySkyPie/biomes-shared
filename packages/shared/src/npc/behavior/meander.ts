@@ -1,12 +1,12 @@
 // Logic shared by all muckers.
 
-import { secondsSinceEpoch } from "../ecs/config";
-import { normalizeAngle } from "../math/angles";
-import { lengthSq, normalizev, pitchAndYaw, sub } from "../math/linear";
-import type { ReadonlyVec3 } from "../math/types";
-import { isSafeZone } from "../npc/behavior/common";
-import type { Environment } from "../npc/environment";
-import type { SimulatedNpc } from "../npc/simulated";
+import { secondsSinceEpoch } from "../../ecs/config";
+import { normalizeAngle } from "../../math/angles";
+import { lengthSq, normalizev, pitchAndYaw, sub } from "../../math/linear";
+import type { ReadonlyVec3 } from "../../math/types";
+import { isSafeZone } from "../../npc/behavior/common";
+import type { Environment } from "../../npc/environment";
+import type { SimulatedNpc } from "../../npc/simulated";
 import { ok } from "assert";
 import { z } from "zod";
 

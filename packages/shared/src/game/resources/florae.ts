@@ -1,21 +1,22 @@
 import { resolveAssetUrl } from "@/galois/interface/asset_paths";
-import { makeDisposable } from "../disposable";
-import { addTensorWithBoundaryHash } from "../game/resources/tensor_boundary_hashes";
-import type { TerrainResourcePaths } from "../game/resources/terrain";
-import type * as Shards from "../game/shard";
-import type { BiomesResourcesBuilder } from "../resources/biomes";
-import type { PathDef } from "../resources/path_map";
+
+import { makeDisposable } from "../../disposable";
+import { addTensorWithBoundaryHash } from "../resources/tensor_boundary_hashes";
+import type { TerrainResourcePaths } from "../resources/terrain";
+import type * as Shards from "../shard";
+import type { BiomesResourcesBuilder } from "../../resources/biomes";
+import type { PathDef } from "../../resources/path_map";
 import type {
   TypedResourceDeps,
   TypedResources,
-} from "../resources/types";
-import { jsonFetch } from "../util/fetch_helpers";
-import type { Optional } from "../util/type_helpers";
-import { Tensor } from "../wasm/tensors";
-import type { VoxelooModule } from "../wasm/types";
-import type { FloraIndex } from "../wasm/types/galois";
+} from "../../resources/types";
+import { jsonFetch } from "../../util/fetch_helpers";
+import type { Optional } from "../../util/type_helpers";
+import { Tensor } from "../../wasm/tensors";
+import type { VoxelooModule } from "../../wasm/types";
+import type { FloraIndex } from "../../wasm/types/galois";
 
-import type { TensorBoundaryHashes } from "../wasm/types/tensors";
+import type { TensorBoundaryHashes } from "../../wasm/types/tensors";
 
 interface FloraOnlyResourcePaths {
   "/terrain/flora/index": PathDef<[], FloraIndex>;

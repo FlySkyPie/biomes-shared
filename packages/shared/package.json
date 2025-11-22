@@ -2,9 +2,14 @@
   "name": "@flyskypie/biomes-shared",
   "version": "0.1.0",
   "description": "",
-  "main": "index.js",
   "scripts": {
     "build": "tsdown"
+  },
+  "exports": {
+    "./*": {
+      "types": "./dist/*.d.mts",
+      "default": "./dist/*.mjs"
+    }
   },
   "license": "MIT",
   "packageManager": "pnpm@10.22.0",
@@ -22,7 +27,9 @@
     "@peculiar/webcrypto": "^1.2.3",
     "msgpackr": "^1.8.5",
     "abort-controller-x": "^0.4.1",
-    "three": "^0.152.2"
+    "three": "^0.152.2",
+    "fastpriorityqueue": "^0.7.4",
+    "prom-client": "^14.2.0"
   },
   "devDependencies": {
     "@types/assert": "^1.5.11",

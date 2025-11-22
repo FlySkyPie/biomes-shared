@@ -1,17 +1,17 @@
-import type { Create, Update } from "../ecs/change";
+import type { Create, Update } from "../../ecs/change";
 import type { Entity } from "@flyskypie/biomes-ecs";
-import type { IndexQuery } from "../ecs/selectors/selector";
-import { BaseSpatialIndex } from "../ecs/spatial/base_spatial_index";
+import type { IndexQuery } from "../../ecs/selectors/selector";
+import { BaseSpatialIndex } from "../../ecs/spatial/base_spatial_index";
 import type {
   SpatialQueryOptions,
   SpatialQueryParams,
-} from "../ecs/spatial/types";
+} from "../../ecs/spatial/types";
 
 import {
   changeMayAffectSize,
   getAabbForEntity,
-} from "../game/entity_sizes";
-import type { BiomesId } from "../ids";
+} from "../../game/entity_sizes";
+import type { BiomesId } from "../../ids";
 
 export class SpatialIndex extends BaseSpatialIndex {
   constructor(

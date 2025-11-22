@@ -3,7 +3,7 @@ import type {
   ReadonlyAABB,
   ReadonlySphere,
   ReadonlyVec3,
-} from "../math/types";
+} from "../../math/types";
 
 export type EntryDomain = ReadonlyAABB | ReadonlyVec3f;
 

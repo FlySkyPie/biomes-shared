@@ -1,24 +1,24 @@
 import { resolveAssetUrl } from "@/galois/interface/asset_paths";
-import { EAGER_EXPIRATION_MS } from "../constants";
-import { using } from "../deletable";
-import { makeDisposable } from "../disposable";
-import { addTensorWithBoundaryHash } from "../game/resources/tensor_boundary_hashes";
-import type { TerrainResourcePaths } from "../game/resources/terrain";
-import * as Shards from "../game/shard";
-import { timeCode } from "../metrics/performance_timing";
-import type { BiomesResourcesBuilder } from "../resources/biomes";
-import type { PathDef } from "../resources/path_map";
+import { EAGER_EXPIRATION_MS } from "../../constants";
+import { using } from "../../deletable";
+import { makeDisposable } from "../../disposable";
+import { addTensorWithBoundaryHash } from "../../game/resources/tensor_boundary_hashes";
+import type { TerrainResourcePaths } from "../../game/resources/terrain";
+import * as Shards from "../../game/shard";
+import { timeCode } from "../../metrics/performance_timing";
+import type { BiomesResourcesBuilder } from "../../resources/biomes";
+import type { PathDef } from "../../resources/path_map";
 import type {
   TypedResourceDeps,
   TypedResources,
-} from "../resources/types";
-import { jsonFetch } from "../util/fetch_helpers";
-import type { Optional } from "../util/type_helpers";
-import { loadBlockWrapper } from "../wasm/biomes";
-import { Tensor } from "../wasm/tensors";
-import type { VoxelooModule } from "../wasm/types";
-import type { ShapeIndex } from "../wasm/types/galois";
-import type { TensorBoundaryHashes } from "../wasm/types/tensors";
+} from "../../resources/types";
+import { jsonFetch } from "../../util/fetch_helpers";
+import type { Optional } from "../../util/type_helpers";
+import { loadBlockWrapper } from "../../wasm/biomes";
+import { Tensor } from "../../wasm/tensors";
+import type { VoxelooModule } from "../../wasm/types";
+import type { ShapeIndex } from "../../wasm/types/galois";
+import type { TensorBoundaryHashes } from "../../wasm/types/tensors";
 
 interface IsomorphismOnlyResourcePaths {
   "/terrain/isomorphisms": PathDef<[Shards.ShardId], Tensor<"U32">>;

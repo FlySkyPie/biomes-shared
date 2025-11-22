@@ -1,13 +1,13 @@
 import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
-import { CollisionHelper } from "../game/collision";
+import { CollisionHelper } from "../../game/collision";
 import {
   add,
   centerAndSideLengthToAABB,
   normalizev,
   scale,
   zeroVector,
-} from "../math/linear";
-import type { AABB, Vec3 } from "../math/types";
+} from "../../math/linear";
+import type { AABB, Vec3 } from "../../math/types";
 import {
   awayFromBlocksAndBounds,
   awayFromPlayer,
@@ -15,11 +15,11 @@ import {
   getRandomDirection,
   getVolumeTakenByBox,
   towardsCurrentDirection,
-} from "../npc/behavior/shared_actions";
-import type { Environment } from "../npc/environment";
-import type { SimulatedNpc } from "../npc/simulated";
-import { toForce } from "../physics/forces";
-import type { Force } from "../physics/types";
+} from "../../npc/behavior/shared_actions";
+import type { Environment } from "../../npc/environment";
+import type { SimulatedNpc } from "../../npc/simulated";
+import { toForce } from "../../physics/forces";
+import type { Force } from "../../physics/types";
 import { ok } from "assert";
 
 export function swimTick(

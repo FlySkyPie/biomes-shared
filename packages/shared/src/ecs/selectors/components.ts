@@ -3,8 +3,8 @@ import type {
   ReadonlyEntityWith,
 } from "@flyskypie/biomes-ecs";
 import { Entity } from "@flyskypie/biomes-ecs";
-import type { MultiQuery, PointQuery } from "../ecs/selectors/selector";
-import type { BiomesId } from "../ids";
+import type { MultiQuery, PointQuery } from "../../ecs/selectors/selector";
+import type { BiomesId } from "../../ids";
 
 export class ComponentSelectorQuery<C extends keyof Entity = "id"> {
   constructor(protected readonly components: C[]) {}

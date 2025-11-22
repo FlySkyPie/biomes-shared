@@ -1,24 +1,24 @@
-import { CheckIndex } from "../ecs/check_index";
+import { CheckIndex } from "../../ecs/check_index";
 import { Entity } from "@flyskypie/biomes-ecs";
-import type { KeyFn, KeyIndex } from "../ecs/key_index";
-import { KeyIndexQuery, SimpleKeyIndex } from "../ecs/key_index";
+import type { KeyFn, KeyIndex } from "../../ecs/key_index";
+import { KeyIndexQuery, SimpleKeyIndex } from "../../ecs/key_index";
 import {
   ComponentMultiQuery,
   ComponentPointQuery,
-} from "../ecs/selectors/components";
-import type { SimpleIndex } from "../ecs/simple_index";
-import { SimpleIndexQuery } from "../ecs/simple_index";
+} from "../../ecs/selectors/components";
+import type { SimpleIndex } from "../../ecs/simple_index";
+import { SimpleIndexQuery } from "../../ecs/simple_index";
 import {
   SpatialIndex,
   SpatialIndexQuery,
-} from "../ecs/spatial/spatial_index";
-import type { SpatialQueryOptions } from "../ecs/spatial/types";
-import type { BiomesId } from "../ids";
+} from "../../ecs/spatial/spatial_index";
+import type { SpatialQueryOptions } from "../../ecs/spatial/types";
+import type { BiomesId } from "../../ids";
 import type {
   ReadonlyAABB,
   ReadonlySphere,
   ReadonlyVec3,
-} from "../math/types";
+} from "../../math/types";
 
 export interface SpecifiedComponentSelector<
   I extends string,

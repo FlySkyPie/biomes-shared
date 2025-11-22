@@ -1,33 +1,33 @@
-import { EAGER_EXPIRATION_MS } from "../constants";
-import { using } from "../deletable";
-import { makeDisposable } from "../disposable";
-import type { IndexedEcsResourcePaths } from "../game/ecs_indexed_resources";
-import { addTensorWithBoundaryHash } from "../game/resources/tensor_boundary_hashes";
-import type { WaterOnlyResourcePaths } from "../game/resources/water";
-import { TerrainRestorationDiffReader } from "../game/restoration";
-import type { ShardId } from "../game/shard";
-import { SHARD_SHAPE } from "../game/shard";
-import { blockIsEmptyInTensor } from "../game/terrain_helper";
-import { add } from "../math/linear";
-import type { ReadonlyVec3 } from "../math/types";
-import type { BiomesResourcesBuilder } from "../resources/biomes";
-import type { PathDef } from "../resources/path_map";
+import { EAGER_EXPIRATION_MS } from "../../constants";
+import { using } from "../../deletable";
+import { makeDisposable } from "../../disposable";
+import type { IndexedEcsResourcePaths } from "../../game/ecs_indexed_resources";
+import { addTensorWithBoundaryHash } from "../../game/resources/tensor_boundary_hashes";
+import type { WaterOnlyResourcePaths } from "../../game/resources/water";
+import { TerrainRestorationDiffReader } from "../../game/restoration";
+import type { ShardId } from "../../game/shard";
+import { SHARD_SHAPE } from "../../game/shard";
+import { blockIsEmptyInTensor } from "../../game/terrain_helper";
+import { add } from "../../math/linear";
+import type { ReadonlyVec3 } from "../../math/types";
+import type { BiomesResourcesBuilder } from "../../resources/biomes";
+import type { PathDef } from "../../resources/path_map";
 import type {
   TypedResourceDeps,
   TypedResources,
-} from "../resources/types";
-import { Cval } from "../util/cvals";
-import type { Optional } from "../util/type_helpers";
-import { loadBlockWrapper } from "../wasm/biomes";
-import { Tensor } from "../wasm/tensors";
-import type { VoxelooModule } from "../wasm/types";
+} from "../../resources/types";
+import { Cval } from "../../util/cvals";
+import type { Optional } from "../../util/type_helpers";
+import { loadBlockWrapper } from "../../wasm/biomes";
+import { Tensor } from "../../wasm/tensors";
+import type { VoxelooModule } from "../../wasm/types";
 import type {
   BoxBlock,
   Material,
   SparseBlock,
   VolumeBlock,
-} from "../wasm/types/biomes";
-import type { TensorBoundaryHashes } from "../wasm/types/tensors";
+} from "../../wasm/types/biomes";
+import type { TensorBoundaryHashes } from "../../wasm/types/tensors";
 
 export interface EagerEdit {
   position: ReadonlyVec3;

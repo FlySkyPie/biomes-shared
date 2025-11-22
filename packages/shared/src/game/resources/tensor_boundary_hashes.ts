@@ -1,20 +1,20 @@
-import type * as Shards from "../game/shard";
-import { timeCode } from "../metrics/performance_timing";
-import type { BiomesResourcesBuilder } from "../resources/biomes";
-import type { PathMap } from "../resources/path_map";
+import type * as Shards from "../../game/shard";
+import { timeCode } from "../../metrics/performance_timing";
+import type { BiomesResourcesBuilder } from "../../resources/biomes";
+import type { PathMap } from "../../resources/path_map";
 import type {
   Args,
   CreateFn,
   Key,
   Ret,
   TypedResourceDeps,
-} from "../resources/types";
-import type { MaybePromise } from "../util/async";
-import { ifPromiseThen } from "../util/async";
-import type { Optional } from "../util/type_helpers";
-import type { DataType, Tensor } from "../wasm/tensors";
-import { Dir } from "../wasm/types/common";
-import type { TensorBoundaryHashes } from "../wasm/types/tensors";
+} from "../../resources/types";
+import type { MaybePromise } from "../../util/async";
+import { ifPromiseThen } from "../../util/async";
+import type { Optional } from "../../util/type_helpers";
+import type { DataType, Tensor } from "../../wasm/tensors";
+import { Dir } from "../../wasm/types/common";
+import type { TensorBoundaryHashes } from "../../wasm/types/tensors";
 import { ok } from "assert";
 
 function genTensorBoundaryHashes<

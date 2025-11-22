@@ -1,15 +1,15 @@
 import { shapeIDs } from "@/galois/assets/shapes";
-import { secondsSinceEpoch } from "../ecs/config";
-import { toShapeId } from "../game/ids";
+import { secondsSinceEpoch } from "../../ecs/config";
+import { toShapeId } from "../../game/ids";
 import type {
   BlockResourceDeps,
   BlockResources,
-} from "../game/resources/blocks";
-import { voxelShard } from "../game/shard";
-import { getTerrainIdAndIsomorphismAtPosition } from "../game/terrain_helper";
-import { add, dist, equals } from "../math/linear";
-import type { ReadonlyVec3, Vec3 } from "../math/types";
-import { zVec3f } from "../math/types";
+} from "../../game/resources/blocks";
+import { voxelShard } from "../../game/shard";
+import { getTerrainIdAndIsomorphismAtPosition } from "../../game/terrain_helper";
+import { add, dist, equals } from "../../math/linear";
+import type { ReadonlyVec3, Vec3 } from "../../math/types";
+import { zVec3f } from "../../math/types";
 import FastPriorityQueue from "fastpriorityqueue";
 import { z } from "zod";
 

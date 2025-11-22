@@ -2,7 +2,7 @@ import type { ReadonlyVec3i } from "@flyskypie/biomes-ecs";
 import {
   isEntryDomainAabb,
   type EntryDomain,
-} from "../ecs/spatial/types";
+} from "../../ecs/spatial/types";
 import {
   add,
   containsAABB,
@@ -10,13 +10,13 @@ import {
   distSqToAABB,
   intersectsAABB,
   mul,
-} from "../math/linear";
+} from "../../math/linear";
 import type {
   AABB,
   ReadonlyAABB,
   ReadonlySphere,
   ReadonlyVec3,
-} from "../math/types";
+} from "../../math/types";
 import { isEqual } from "lodash";
 
 export function entryDomainIntersectsSphereSq(
