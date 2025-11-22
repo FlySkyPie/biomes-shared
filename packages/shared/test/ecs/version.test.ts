@@ -1,5 +1,5 @@
 import { allComponentsAtTick, EntityVersion } from "../ecs/version";
-import type { BiomesId } from "../ids";
+import type { BiomesId } from "../../src/ecs/ids";
 import assert from "assert";
 
 const ID_A = 1 as BiomesId;

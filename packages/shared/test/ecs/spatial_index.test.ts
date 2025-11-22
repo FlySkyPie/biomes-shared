@@ -1,6 +1,6 @@
 import { SpatialIndex } from "../ecs/spatial/spatial_index";
 import { SHARD_DIM, shardEncode } from "../game/shard";
-import type { BiomesId } from "../ids";
+import type { BiomesId } from "../../src/ecs/ids";
 import { length } from "../math/linear";
 import type { Vec3 } from "../math/types";
 import assert from "assert";

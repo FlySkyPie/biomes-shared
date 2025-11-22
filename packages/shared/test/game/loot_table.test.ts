@@ -1,4 +1,4 @@
-import type { BiomesId } from "../ids";
+import type { BiomesId } from "../../src/game/ids";
 import assert from "assert";
 import type { LootTableEntry } from "../game/item_specs";
 import { countOf, createBag, rollLootTable } from "../game/items";

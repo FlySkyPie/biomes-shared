@@ -9,7 +9,7 @@ import type {
 import { VersionedTableImpl, createTable } from "../ecs/table";
 import type { EntityVersion } from "../ecs/version";
 import { EntityVersionStamper } from "../ecs/version";
-import type { BiomesId } from "../ids";
+import type { BiomesId } from "../../src/ecs/ids";
 import { generateTestId } from "../test_helpers";
 import assert from "assert";
 
