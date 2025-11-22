@@ -1,7 +1,9 @@
-import { ChatChannel } from "../chat/chat_channel";
-import type { ChatMessage } from "../chat/messages";
-import type { Envelope } from "../chat/types";
-import type { BiomesId } from "../ids";
+import { describe, it, } from 'vitest'
+
+import { ChatChannel } from "../../src/chat/chat_channel";
+import type { ChatMessage } from "../../src/chat/messages";
+import type { Envelope } from "../../src/chat/types";
+import type { BiomesId } from "../../src/ids";
 import { generateTestId } from "../test_helpers";
 import assert from "assert";
 import { omit } from "lodash";

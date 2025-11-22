@@ -3,7 +3,7 @@ import { terrainCollides } from "../asset_defs/quirk_helpers";
 import type { Isomorphism } from "../asset_defs/shapes";
 import type { TerrainID } from "../asset_defs/terrain";
 import { using } from "../deletable";
-import type { ShardId } from "@flyskypie/biomes-ecs";
+import type { ShardId } from "./shard";
 import {
   isBlockId,
   isFloraId,

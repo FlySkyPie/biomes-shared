@@ -1,4 +1,5 @@
-import { DisjointSet } from "../data_structures/disjoint_set";
+import { describe, it, } from 'vitest'
+import { DisjointSet } from "../../src/data_structures/disjoint_set";
 import assert from "assert";
 
 describe("Disjoint Set", () => {

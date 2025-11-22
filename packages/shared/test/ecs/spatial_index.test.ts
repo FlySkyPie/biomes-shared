@@ -1,8 +1,10 @@
-import { SpatialIndex } from "../ecs/spatial/spatial_index";
-import { SHARD_DIM, shardEncode } from "../game/shard";
+import { describe, it, } from 'vitest'
+
+import { SpatialIndex } from "../../src/ecs/spatial/spatial_index";
+import { SHARD_DIM, shardEncode } from "../../src/game/shard";
 import type { BiomesId } from "../../src/ecs/ids";
-import { length } from "../math/linear";
-import type { Vec3 } from "../math/types";
+import { length } from "../../src/math/linear";
+import type { Vec3 } from "../../src/math/types";
 import assert from "assert";
 
 function makeIdGenerator() {

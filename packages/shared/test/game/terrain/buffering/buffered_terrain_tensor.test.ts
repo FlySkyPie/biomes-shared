@@ -1,8 +1,10 @@
+import { describe, it, } from 'vitest'
+
 import { loadVoxeloo } from "@/server/shared/voxeloo";
-import { SHARD_SHAPE } from "../game/shard";
-import { BufferedTerrainTensor } from "../game/terrain/buffering/buffered_terrain_tensor";
-import { Tensor } from "../wasm/tensors";
-import type { VoxelooModule } from "../wasm/types";
+import { SHARD_SHAPE } from "../../../../src/game/shard";
+import { BufferedTerrainTensor } from "../../../../src/game/terrain/buffering/buffered_terrain_tensor";
+import { Tensor } from "../../../../src/wasm/tensors";
+import type { VoxelooModule } from "../../../../src/wasm/types";
 import assert from "assert";
 
 describe("Tests for buffered terrain tensor", () => {

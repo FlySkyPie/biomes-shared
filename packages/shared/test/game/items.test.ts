@@ -1,5 +1,7 @@
-import { BikkieIds } from "../bikkie/ids";
-import { anItem } from "../game/item";
+import { describe, it, } from 'vitest'
+
+import { BikkieIds } from "../../src/bikkie/ids";
+import { anItem } from "../../src/game/item";
 import {
   bagContains,
   bagCount,
@@ -10,7 +12,7 @@ import {
   isSplittableItem,
   itemPk,
   takeFromBag,
-} from "../game/items";
+} from "../../src/game/items";
 import assert from "assert";
 
 describe("Item helpers", () => {

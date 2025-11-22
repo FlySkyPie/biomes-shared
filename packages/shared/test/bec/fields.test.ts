@@ -1,3 +1,5 @@
+import { describe, it, } from 'vitest'
+
 import {
   decodeStruct,
   encodeStruct,
@@ -11,8 +13,8 @@ import {
   tupleFieldCoder,
   uint32FieldCoder,
   WireType,
-} from "../bec/fields";
-import type { BiomesId } from "../ids";
+} from "../../src/bec/fields";
+import type { BiomesId } from "../../src/ids";
 import { generateTestId } from "../test_helpers";
 import assert from "assert";
 

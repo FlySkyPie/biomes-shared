@@ -1,8 +1,10 @@
+import { describe, it, } from 'vitest'
+
 import { loadVoxeloo } from "@/server/shared/voxeloo";
-import { SHARD_SHAPE } from "../game/shard";
-import { BufferedSparseBlockU32 } from "../game/terrain/buffering/buffered_sparse_like";
-import type { VoxelooModule } from "../wasm/types";
-import type { SparseBlock } from "../wasm/types/biomes";
+import { SHARD_SHAPE } from "../../../../src/game/shard";
+import { BufferedSparseBlockU32 } from "../../../../src/game/terrain/buffering/buffered_sparse_like";
+import type { VoxelooModule } from "../../../../src/wasm/types";
+import type { SparseBlock } from "../../../../src/wasm/types/biomes";
 import assert from "assert";
 
 const FOO = 42;

@@ -1,6 +1,8 @@
-import type { ShardId } from "../game/shard";
-import { shardEncode, shardsForAABB, voxelShard } from "../game/shard";
-import type { Vec3 } from "../math/types";
+import { describe, it, } from 'vitest'
+
+import type { ShardId } from "../../src/game/shard";
+import { shardEncode, shardsForAABB, voxelShard } from "../../src/game/shard";
+import type { Vec3 } from "../../src/math/types";
 import assert from "assert";
 
 describe("Shards", () => {

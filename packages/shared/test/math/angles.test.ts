@@ -1,4 +1,6 @@
-import { diffAngle, normalizeAngle } from "../math/angles";
+import { describe, it, } from 'vitest'
+
+import { diffAngle, normalizeAngle } from "../../src/math/angles";
 import assert from "assert";
 
 describe("Angles", () => {

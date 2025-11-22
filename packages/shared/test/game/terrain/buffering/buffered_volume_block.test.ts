@@ -1,6 +1,8 @@
+import { describe, it, } from 'vitest'
+
 import { loadVoxeloo } from "@/server/shared/voxeloo";
-import { BufferedVolumeBlockU32 } from "../game/terrain/buffering/buffered_volume_block";
-import type { VoxelooModule } from "../wasm/types";
+import { BufferedVolumeBlockU32 } from "../../../../src/game/terrain/buffering/buffered_volume_block";
+import type { VoxelooModule } from "../../../../src/wasm/types";
 import assert from "assert";
 
 describe("Tests for buffered volume block", () => {

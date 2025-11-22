@@ -1,8 +1,10 @@
-import { BikkieRuntime } from "../bikkie/active";
-import type { Biscuit } from "../bikkie/schema/attributes";
-import { bikkie } from "../bikkie/schema/biomes";
-import type { BiomesId } from "../ids";
-import { INVALID_BIOMES_ID } from "../ids";
+import { describe, it, } from 'vitest'
+
+import { BikkieRuntime } from "../../src/bikkie/active";
+import type { Biscuit } from "../../src/bikkie/schema/attributes";
+import { bikkie } from "../../src/bikkie/schema/biomes";
+import type { BiomesId } from "../../src/ids";
+import { INVALID_BIOMES_ID } from "../../src/ids";
 import assert from "assert";
 
 const ID_A = 1 as BiomesId;

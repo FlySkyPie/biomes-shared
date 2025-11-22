@@ -1,15 +1,17 @@
+import { describe, it, } from 'vitest'
+
 import type { BiomesId } from "../../src/game/ids";
 import assert from "assert";
-import type { LootTableEntry } from "../game/item_specs";
-import { countOf, createBag, rollLootTable } from "../game/items";
-import type { GameStatePredicatedValues } from "../loot_tables/builder";
-import { constructGameStatePredicated } from "../loot_tables/builder";
+import type { LootTableEntry } from "../../src/game/item_specs";
+import { countOf, createBag, rollLootTable } from "../../src/game/items";
+import type { GameStatePredicatedValues } from "../../src/loot_tables/builder";
+import { constructGameStatePredicated } from "../../src/loot_tables/builder";
 import type {
   GameStatePredicated,
   GameStateContext,
-} from "../loot_tables/indexing";
+} from "../../src/loot_tables/indexing";
 
-import { sampleGameStatePredicated } from "../loot_tables/indexing";
+import { sampleGameStatePredicated } from "../../src/loot_tables/indexing";
 
 describe("Loot Tables", () => {
   const rangePredArr: GameStatePredicated<string> = {

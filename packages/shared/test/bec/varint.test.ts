@@ -1,3 +1,5 @@
+import { describe, it, } from 'vitest'
+
 import {
   decodeSignedVarint32,
   decodeSignedVarint64,
@@ -11,7 +13,7 @@ import {
   lengthSignedVarint64,
   lengthUnsignedVarint32,
   lengthUnsignedVarint64,
-} from "../bec/varint";
+} from "../../src/bec/varint";
 import assert from "assert";
 
 describe("Test varint", () => {

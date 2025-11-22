@@ -1,6 +1,8 @@
-import { BiomesResourcesBuilder } from "../resources/biomes";
-import type { PathDef } from "../resources/path_map";
-import type { TypedResourceDeps } from "../resources/types";
+import { describe, it, } from 'vitest'
+
+import { BiomesResourcesBuilder } from "../../src/resources/biomes";
+import type { PathDef } from "../../src/resources/path_map";
+import type { TypedResourceDeps } from "../../src/resources/types";
 import assert from "assert";
 
 interface TestResourcePaths {

@@ -1,6 +1,8 @@
-import { rotationToPermuteReflect, VoxelMask } from "../game/voxel_mask";
-import { sub } from "../math/linear";
-import type { ReadonlyVec3 } from "../math/types";
+import { describe, it, } from 'vitest'
+
+import { rotationToPermuteReflect, VoxelMask } from "../../src/game/voxel_mask";
+import { sub } from "../../src/math/linear";
+import type { ReadonlyVec3 } from "../../src/math/types";
 import assert from "assert";
 
 function normalizeOrder(array: ReadonlyVec3[]): ReadonlyVec3[] {

@@ -1,15 +1,16 @@
-import type { Change } from "../ecs/change";
+import { describe, it, } from 'vitest'
+import type { Change } from "../../src/ecs/change";
 import { Iced, Label, Position } from "@flyskypie/biomes-ecs";
 import type { ReadonlyEntity } from "@flyskypie/biomes-ecs";
 import { PositionSelector } from "@flyskypie/biomes-ecs";
-import type { EagerProposedChange, Layer } from "../ecs/layered_table";
-import { LayeredTable } from "../ecs/layered_table";
-import { MetaIndexTableImpl, VersionedTableImpl } from "../ecs/table";
+import type { EagerProposedChange, Layer } from "../../src/ecs/layered_table";
+import { LayeredTable } from "../../src/ecs/layered_table";
+import { MetaIndexTableImpl, VersionedTableImpl } from "../../src/ecs/table";
 import {
   attachTableEventRecorder,
   tableEventsTest,
-} from "../ecs/test/table.test";
-import { EntityVersionStamper } from "../ecs/version";
+} from "../ecs/table.test";
+import { EntityVersionStamper } from "../../src/ecs/version";
 import { generateTestId } from "../test_helpers";
 import assert from "assert";
 

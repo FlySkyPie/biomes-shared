@@ -1,17 +1,19 @@
-import { bakeAttributes, makeAttributeType } from "../bikkie/attributes";
-import type { SchemaPathsOf } from "../bikkie/core";
-import { Bikkie, normalizeToSchema } from "../bikkie/core";
-import { bikkieNumber, bikkieString } from "../bikkie/schema/types";
-import type { BiscuitDefinition } from "../bikkie/tray";
+import { describe, it, } from 'vitest'
+
+import { bakeAttributes, makeAttributeType } from "../../src/bikkie/attributes";
+import type { SchemaPathsOf } from "../../src/bikkie/core";
+import { Bikkie, normalizeToSchema } from "../../src/bikkie/core";
+import { bikkieNumber, bikkieString } from "../../src/bikkie/schema/types";
+import type { BiscuitDefinition } from "../../src/bikkie/tray";
 import {
   BiscuitTray,
   createTrayMetadata,
   zEncodedBiscuitTray,
-} from "../bikkie/tray";
-import type { BiomesId } from "../ids";
-import { definedOrThrow } from "../util/helpers";
-import { makeZodType } from "../zrpc/custom_types";
-import { zrpcWebDeserialize, zrpcWebSerialize } from "../zrpc/serde";
+} from "../../src/bikkie/tray";
+import type { BiomesId } from "../../src/ids";
+import { definedOrThrow } from "../../src/util/helpers";
+import { makeZodType } from "../../src/zrpc/custom_types";
+import { zrpcWebDeserialize, zrpcWebSerialize } from "../../src/zrpc/serde";
 import assert from "assert";
 
 export const migratedString = makeAttributeType({

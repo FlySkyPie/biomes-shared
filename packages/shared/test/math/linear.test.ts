@@ -1,3 +1,5 @@
+import { describe, it, } from 'vitest'
+
 import {
   intersectRayAabb,
   intersectsAABB,
@@ -5,8 +7,8 @@ import {
   makeYRotate,
   mulm4,
   viewProjFrustumIntersectsAABB,
-} from "../math/linear";
-import { assertNear, assertNearArray } from "../math/test";
+} from "../../src/math/linear";
+import { assertNear, assertNearArray } from "../../src/math/test";
 import assert from "assert";
 import * as THREE from "three";
 

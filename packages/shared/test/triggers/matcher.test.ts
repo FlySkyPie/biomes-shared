@@ -1,5 +1,7 @@
-import { matches } from "../triggers/matcher";
-import type { Matcher } from "../triggers/matcher_schema";
+import { describe, it, } from 'vitest'
+
+import { matches } from "../../src/triggers/matcher";
+import type { Matcher } from "../../src/triggers/matcher_schema";
 import assert from "assert";
 
 describe("Matcher tests", () => {

@@ -1,8 +1,10 @@
+import { describe, it, } from 'vitest'
+
 import type {
   AxisAngle,
   EulerAngles,
   Quaternion,
-} from "../math/quaternions";
+} from "../../src/math/quaternions";
 import {
   quatDot,
   quatFromAxisAngle,
@@ -15,9 +17,9 @@ import {
   quatToAxisAngle,
   quatToEuler,
   quatToMatrix,
-} from "../math/quaternions";
-import type { AssertNearOptions } from "../math/test";
-import { assertNear, assertNearArray } from "../math/test";
+} from "../../src/math/quaternions";
+import type { AssertNearOptions } from "../../src/math/test";
+import { assertNear, assertNearArray } from "../../src/math/test";
 import assert from "assert";
 
 function assertNearQuat(a: Quaternion, b: Quaternion) {

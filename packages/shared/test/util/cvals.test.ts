@@ -1,3 +1,5 @@
+import { describe, it, } from 'vitest'
+
 import {
   AccumulatorContext,
   collectAll,
@@ -6,7 +8,7 @@ import {
   Cval,
   makeCvalDatabase,
   makeCvalHook,
-} from "../util/cvals";
+} from "../../src/util/cvals";
 import assert from "assert";
 
 describe("Tests CvalDatabase snapshots work", () => {

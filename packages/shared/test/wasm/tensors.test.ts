@@ -1,8 +1,10 @@
+import { describe, it, } from 'vitest'
+
 import wasmLoader from "@/gen/shared/cpp_ext/voxeloo-simd/wasm";
-import { using } from "../deletable";
-import { makeWasmMemory } from "../wasm/memory";
-import { Tensor, TensorUpdate } from "../wasm/tensors";
-import type { VoxelooModule } from "../wasm/types";
+import { using } from "../../src/deletable";
+import { makeWasmMemory } from "../../src/wasm/memory";
+import { Tensor, TensorUpdate } from "../../src/wasm/tensors";
+import type { VoxelooModule } from "../../src/wasm/types";
 import assert from "assert";
 import { readFile } from "fs/promises";
 import { isEqual } from "lodash";

@@ -1,8 +1,10 @@
-import type { MetaState } from "../triggers/base_schema";
+import { describe, it, } from 'vitest'
+
+import type { MetaState } from "../../src/triggers/base_schema";
 import {
   deserializeTriggerState,
   serializeTriggerState,
-} from "../triggers/state";
+} from "../../src/triggers/state";
 import assert from "assert";
 import { z } from "zod";
 

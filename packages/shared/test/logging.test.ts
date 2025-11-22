@@ -1,3 +1,5 @@
+import { describe, it, } from 'vitest'
+
 import type { LogMessage, Sink } from "../src/logging";
 import { addSink, log, removeSink } from "../src/logging";
 import assert from "assert";

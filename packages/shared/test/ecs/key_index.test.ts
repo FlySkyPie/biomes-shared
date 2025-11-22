@@ -1,5 +1,6 @@
+import { describe, it, } from 'vitest'
 import type { EntityWith } from "@flyskypie/biomes-ecs";
-import { SimpleKeyIndex } from "../ecs/key_index";
+import { SimpleKeyIndex } from "../../src/ecs/key_index";
 import { generateTestId } from "../test_helpers";
 import assert from "assert";
 

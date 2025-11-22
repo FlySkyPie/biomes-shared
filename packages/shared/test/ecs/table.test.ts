@@ -1,14 +1,16 @@
-import type { ReadonlyChanges } from "../ecs/change";
+import { describe, it, } from 'vitest'
+
+import type { ReadonlyChanges } from "../../src/ecs/change";
 import { Label, Position } from "@flyskypie/biomes-ecs";
 import { PositionSelector } from "@flyskypie/biomes-ecs";
 import type {
   EntityState,
   VersionedTable,
   WriteableTable,
-} from "../ecs/table";
-import { VersionedTableImpl, createTable } from "../ecs/table";
-import type { EntityVersion } from "../ecs/version";
-import { EntityVersionStamper } from "../ecs/version";
+} from "../../src/ecs/table";
+import { VersionedTableImpl, createTable } from "../../src/ecs/table";
+import type { EntityVersion } from "../../src/ecs/version";
+import { EntityVersionStamper } from "../../src/ecs/version";
 import type { BiomesId } from "../../src/ecs/ids";
 import { generateTestId } from "../test_helpers";
 import assert from "assert";

@@ -1,4 +1,5 @@
-import { allComponentsAtTick, EntityVersion } from "../ecs/version";
+import { describe, it, } from 'vitest'
+import { allComponentsAtTick, EntityVersion } from "../../src/ecs/version";
 import type { BiomesId } from "../../src/ecs/ids";
 import assert from "assert";
 

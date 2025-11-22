@@ -1,6 +1,8 @@
-import { BikkieIds } from "../bikkie/ids";
+import { describe, it, } from 'vitest'
+
+import { BikkieIds } from "../../src/bikkie/ids";
 import { Inventory } from "@flyskypie/biomes-ecs";
-import type { OwnedItems } from "../game/inventory";
+import type { OwnedItems } from "../../src/game/inventory";
 import {
   createInventorySafeBag,
   determineGivePattern,
@@ -9,10 +11,10 @@ import {
   inventoryCount,
   isValidInventoryItemCount,
   maxInventoryStack,
-} from "../game/inventory";
-import { anItem } from "../game/item";
-import { bagContains, countOf, createBag } from "../game/items";
-import { permutations } from "../util/collections";
+} from "../../src/game/inventory";
+import { anItem } from "../../src/game/item";
+import { bagContains, countOf, createBag } from "../../src/game/items";
+import { permutations } from "../../src/util/collections";
 import assert from "assert";
 
 describe("Inventory helpers", () => {

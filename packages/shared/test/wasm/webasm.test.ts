@@ -1,12 +1,14 @@
+import { describe, it, } from 'vitest'
+
 import wasmLoader from "@/gen/shared/cpp_ext/voxeloo-simd/wasm";
-import { using, usingAll } from "../deletable";
-import { shardEncode } from "../game/shard";
-import type { Vec3 } from "../math/types";
-import { makeWasmMemory } from "../wasm/memory";
-import type { VoxelooModule } from "../wasm/types";
-import type { SparseTable } from "../wasm/types/biomes";
-import { Dir } from "../wasm/types/common";
-import type { CppTensor } from "../wasm/types/tensors";
+import { using, usingAll } from "../../src/deletable";
+import { shardEncode } from "../../src/game/shard";
+import type { Vec3 } from "../../src/math/types";
+import { makeWasmMemory } from "../../src/wasm/memory";
+import type { VoxelooModule } from "../../src/wasm/types";
+import type { SparseTable } from "../../src/wasm/types/biomes";
+import { Dir } from "../../src/wasm/types/common";
+import type { CppTensor } from "../../src/wasm/types/tensors";
 import assert from "assert";
 import { readFile } from "fs/promises";
 import path from "path";

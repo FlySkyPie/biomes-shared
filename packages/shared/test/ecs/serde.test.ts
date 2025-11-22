@@ -1,7 +1,9 @@
+import { describe, it, } from 'vitest'
+
 import type { Label, RigidBody } from "@flyskypie/biomes-ecs";
 import type { Entity } from "@flyskypie/biomes-ecs";
 import { EntitySerde, SerializeForServer } from "@flyskypie/biomes-ecs";
-import { ChangeSerde } from "../ecs/serde";
+import { ChangeSerde } from "../../src/ecs/serde";
 import { generateTestId } from "../test_helpers";
 import assert from "assert";
 import { Packr } from "msgpackr";

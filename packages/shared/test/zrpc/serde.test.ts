@@ -1,8 +1,10 @@
+import { describe, it, } from 'vitest'
+
 import {
   prepare,
   zrpcWebDeserialize,
   zrpcWebSerialize,
-} from "../zrpc/serde";
+} from "../../src/zrpc/serde";
 import assert from "assert";
 import { z } from "zod";
 

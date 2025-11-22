@@ -1,12 +1,14 @@
-import type { ResourceDeps } from "../resources/core";
+import { describe, it, } from 'vitest'
+
+import type { ResourceDeps } from "../../src/resources/core";
 import {
   DefaultNodeCollector,
   ResourcesBuilder,
-} from "../resources/core";
-import type { PathDef } from "../resources/path_map";
-import type { TypedResourceDeps } from "../resources/types";
-import { TypedResourcesBuilder } from "../resources/types";
-import { Latch } from "../util/async";
+} from "../../src/resources/core";
+import type { PathDef } from "../../src/resources/path_map";
+import type { TypedResourceDeps } from "../../src/resources/types";
+import { TypedResourcesBuilder } from "../../src/resources/types";
+import { Latch } from "../../src/util/async";
 import assert from "assert";
 
 function A() {

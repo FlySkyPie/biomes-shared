@@ -1,11 +1,14 @@
-import type { Change } from "../ecs/change";
+import { describe, it, } from 'vitest'
+
+import { SerializeForServer } from "@flyskypie/biomes-ecs";
+
+import type { Change } from "../../src/ecs/change";
 import {
   applyProposedChange,
   changedBiomesId,
   mergeChange,
-} from "../ecs/change";
-import { SerializeForServer } from "@flyskypie/biomes-ecs";
-import { ChangeSerde } from "../ecs/serde";
+} from "../../src/ecs/change";
+import { ChangeSerde } from "../../src/ecs/serde";
 import { generateTestId } from "../test_helpers";
 import assert from "assert";
 
