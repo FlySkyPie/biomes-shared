@@ -1,3 +1,4 @@
+import os
 from functools import cached_property
 from hashlib import md5
 from typing import Optional
@@ -207,6 +208,11 @@ class TsComponent(Component):
 
 AST_CONFIG = AstConfig({TypeDef: TsTypeDef, Component: TsComponent})
 
+def script_relative(path):
+    return os.path.abspath(
+        f"{os.path.dirname(os.path.abspath(__file__))}/{path}"
+    )
+
 
 def gen_ts(gen_types, gen_defs, path):
     types = gen_types(AST_CONFIG)
@@ -214,7 +220,7 @@ def gen_ts(gen_types, gen_defs, path):
 
     # Create the Jinja environment
     env = Environment(
-        loader=FileSystemLoader("ecs/templates"),
+        loader=FileSystemLoader(script_relative("templates")),
         trim_blocks=True,
         lstrip_blocks=True,
     )
@@ -240,7 +246,7 @@ def gen_ts(gen_types, gen_defs, path):
     render_template("components.ts.j2", f"{path}/components.ts")
     render_template("entities.ts.j2", f"{path}/entities.ts")
     render_template("delta.ts.j2", f"{path}/delta.ts")
-    render_template("lazy.ts.j2", f"src/server/shared/ecs/gen/lazy.ts")
+    render_template("lazy.ts.j2", f"{path}/lazy.ts")
     render_template("events.ts.j2", f"{path}/events.ts")
     render_template("json_serde.ts.j2", f"{path}/json_serde.ts")
     render_template("selectors.ts.j2", f"{path}/selectors.ts")

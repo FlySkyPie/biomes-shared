@@ -357,5 +357,4 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
 
-src/routines.ts
-src/types.ts
+src/*.ts

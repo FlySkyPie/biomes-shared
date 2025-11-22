@@ -2,15 +2,15 @@
 // Content Hash: $$OUTPUT_HASH$$
 
 import { LazyComponentData, LazyEntityLike, LazyLikeWith } from "@/server/shared/ecs/lazy_base";
-import * as c from "@/shared/ecs/gen/components";
-import { Delta, RawDelta, ReadonlyDelta } from "@/shared/ecs/gen/delta";
+import * as c from "./components";
+import { Delta, RawDelta, ReadonlyDelta } from "./delta";
 import {
   AsDelta,
   COMPONENT_PROP_NAME_TO_ID,
   Entity,
   ReadonlyEntity,
-} from "@/shared/ecs/gen/entities";
-import * as j from "@/shared/ecs/gen/json_serde";
+} from "./entities";
+import * as j from "./json_serde";
 import { BiomesId } from "@/shared/ids";
 import { removeNilishInPlace } from "@/shared/util/object";
 
