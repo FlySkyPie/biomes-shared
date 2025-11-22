@@ -11,8 +11,8 @@ import {
   ReadonlyEntity,
 } from "./entities";
 import * as j from "./json_serde";
-import { BiomesId } from "@/shared/ids";
-import { removeNilishInPlace } from "@/shared/util/object";
+import { BiomesId } from "@flyskypie/biomes-shared/ids";
+import { removeNilishInPlace } from "@flyskypie/biomes-shared/util/object";
 
 abstract class BaseLazyEntityDelta<SuperT, OutT> extends LazyEntityLike<SuperT, OutT> {
   protected decodeAny(componentId: number, value: LazyComponentData) {

@@ -10,11 +10,14 @@
     "test": "vitest"
   },
   "dependencies": {
-    "zod": "^3.25.76",
-    "lodash": "^4.17.21"
+    "@flyskypie/biomes-shared": "workspace:^",
+    "lodash": "^4.17.21",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
-    "@types/lodash": "^4.14.194"
+    "@types/lodash": "^4.14.194",
+    "tsdown": "^0.16.6",
+    "typescript": "^5.9.3"
   },
   "license": "MIT",
   "files": [

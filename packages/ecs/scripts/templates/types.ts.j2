@@ -3,25 +3,25 @@
 
 {% for type in types if type.external %}
 {% if type.kind == "BiomesId" %}
-import { ReadonlyBiomesId, BiomesId, zBiomesId } from "@/shared/ids";
+import { ReadonlyBiomesId, BiomesId, zBiomesId } from "@flyskypie/biomes-shared/ids";
 import {
   defaultBiomesId,
   serializeBiomesId,
   deserializeBiomesId
-} from "@/shared/ecs/extern";
+} from "@flyskypie/biomes-shared/ecs/extern";
 export {
   defaultBiomesId,
   serializeBiomesId,
   deserializeBiomesId
-} from "@/shared/ecs/extern";
+} from "@flyskypie/biomes-shared/ecs/extern";
 {% else %}
-export type { {{type.kind}}, Readonly{{type.kind}}, } from "@/shared/ecs/extern";
+export type { {{type.kind}}, Readonly{{type.kind}}, } from "@flyskypie/biomes-shared/ecs/extern";
 export {
   z{{type.kind}},
   default{{type.kind}},
   serialize{{type.kind}},
   deserialize{{type.kind}}
-} from "@/shared/ecs/extern";
+} from "@flyskypie/biomes-shared/ecs/extern";
 import {
   {{type.kind}},
   Readonly{{type.kind}},
@@ -29,7 +29,7 @@ import {
   default{{type.kind}},
   serialize{{type.kind}},
   deserialize{{type.kind}}
-} from "@/shared/ecs/extern";
+} from "@flyskypie/biomes-shared/ecs/extern";
 {% endif %}
 {% endfor %}
 import { z } from "zod";

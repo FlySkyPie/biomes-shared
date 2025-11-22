@@ -20,7 +20,7 @@ def gen_defs(ast_config, types):
     return g.defs
 
 
-def main(ids_path="ecs/ecs.ids.json", path="src/"):
+def main(ids_path="ecs/ecs.ids.json", path="src/gen"):
     gen_ts(gen_types, gen_defs, path)
 
 

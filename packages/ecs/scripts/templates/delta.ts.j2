@@ -8,8 +8,8 @@ import {
   Entity,
   ReadonlyEntity,
 } from "./entities";
-import { BiomesId } from "@/shared/ids";
-import { removeNilishInPlace } from "@/shared/util/object";
+import { BiomesId } from "@flyskypie/biomes-shared/ids";
+import { removeNilishInPlace } from "@flyskypie/biomes-shared/util/object";
 import { entriesIn } from "lodash";
 
 export type RawDelta = Omit<AsDelta<Entity>, "id">;

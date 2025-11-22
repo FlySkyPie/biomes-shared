@@ -357,4 +357,4 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
 
-src/*.ts
+src/gen/*.ts
