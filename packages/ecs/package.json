@@ -1,0 +1,27 @@
+{
+  "name": "@flyskypie/biomes-ecs",
+  "version": "0.1.0",
+  "description": "Biomes ecs module",
+  "type": "module",
+  "main": "dist/index.mjs",
+  "types": "dist/index.d.mts",
+  "scripts": {
+    "build": "tsdown",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "zod": "^3.25.76",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.14.194"
+  },
+  "license": "MIT",
+  "files": [
+    "dist",
+    "LICENSE",
+    "package.json",
+    "README.md"
+  ],
+  "packageManager": "pnpm@10.22.0"
+}

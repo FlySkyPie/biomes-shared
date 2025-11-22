@@ -1,0 +1,15 @@
+[project]
+name = "ts-generate-script"
+version = "0.1.0"
+description = "Used to generate Typescript for Biomes's ECS module"
+authors = [{ name = "Wei Ji (FlySkyPie)", email = "c445dj544@gmail.com" }]
+dependencies = ["Jinja2==3.0.3"]
+requires-python = "==3.12.*"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.pdm]
+distribution = false
+
+[tool.pdm.scripts]
+gen = "python scripts/gen.py"
